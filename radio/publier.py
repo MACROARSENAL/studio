@@ -12,6 +12,10 @@ Variables : SUPABASE_URL et SUPABASE_SERVICE_ROLE_KEY (secrets du dépôt). Sans
 - Durée de vie (décision de Kévin, 18/10/2026) : la matinale reste à l'antenne jusqu'à la sortie de la suivante, puis elle
   est supprimée. Le site n'affiche que la dernière matinale sortie ; ici, on retire les fiches et les sons des précédentes.
 - Ordre sûr : envoi des sons, puis fiche, puis ménage. Le site ne pointe jamais vers un son effacé.
+- Podcasts et interviews réservés aux abonnés (11/12/2026, docs/radio-methode.md du terminal) : « site.access »: "subs" et
+  « site.format »: "podcast" ou "interview". Le son part dans le dossier PRIVÉ « radio-abonnes » (migration 014), la fiche
+  porte kind "special", access "subs", format, et audio « prive:<fichier>.mp3 » ; le site fabrique un lien temporaire pour
+  les seuls abonnés. Ces émissions ne sont jamais retirées avec les anciennes matinales.
 """
 import hashlib
 import json
@@ -64,6 +68,8 @@ def nature(k):
     return f'un texte qui ne ressemble pas à une clé Supabase ({len(k)} caractères)'
 ICI = os.path.dirname(os.path.abspath(__file__))
 PUBLIC = '/storage/v1/object/public/radio/'
+PRIVE = 'prive:'
+ABONNES = 'radio-abonnes'
 
 
 def note(level, msg):
@@ -107,6 +113,10 @@ def nom_objet(url):
     return url.split(PUBLIC, 1)[1] if PUBLIC in url else None
 
 
+def nom_prive(url):
+    return url[len(PRIVE):] if isinstance(url, str) and url.startswith(PRIVE) else None
+
+
 def verifier():
     """Contrôle des secrets, sans rien publier ni rien créer : lecture du dossier « radio » du stockage et de la fiche
     market_stats « radio ». Sert une fois les secrets rangés (Kévin, 18/10/2026), avant le redémarrage de la radio."""
@@ -137,6 +147,11 @@ def main():
     S = E.get('site') or {}
     ID, jour = E['id'], E['date']
     genre = S.get('genre', 'matinale')
+    abonnes = S.get('access') == 'subs'
+    if abonnes:
+        genre = 'special'
+        if S.get('format') not in ('podcast', 'interview'):
+            raise Refus('émission abonnés : « site.format » doit valoir "podcast" ou "interview"')
     if S.get('sortie'):
         sortie = iso(instant(S['sortie']))
     else:
@@ -169,6 +184,9 @@ def main():
         'audio': {}, 'duration': {l: round(sec) for l, (_, sec, _) in sons.items()},
         'hash': hashlib.sha1('|'.join(h for _, _, h in sons.values()).encode()).hexdigest()[:10],
     }
+    if abonnes:
+        fiche['access'] = 'subs'
+        fiche['format'] = S['format']
     hp = instant(sortie).astimezone(ZoneInfo('Europe/Paris'))
     heure = f'{hp.day:02d}/{hp.month:02d} à {hp.hour} h {hp.minute:02d}'
     resume = ', '.join(f'{l} {divmod(round(sec), 60)[0]} min {divmod(round(sec), 60)[1]:02d}' for l, (_, sec, _) in sons.items())
@@ -179,11 +197,23 @@ def main():
         return
 
     # 1. sons
-    code, _ = appel('GET', '/storage/v1/bucket/radio', accepte=(400, 404))
+    if abonnes:
+        code, _ = appel('GET', f'/storage/v1/bucket/{ABONNES}', accepte=(400, 404))
+        if code != 200:
+            raise Refus(f'dossier privé « {ABONNES} » introuvable : migration 014 du terminal à appliquer')
+        for l, (data, _, h) in sons.items():
+            nom = f'{ID}-{l}-{h}.mp3'
+            appel('POST', f'/storage/v1/object/{ABONNES}/{nom}', data, {'Content-Type': 'audio/mpeg', 'x-upsert': 'true'})
+            # le son doit exister avant d'être annoncé (lecture avec la clé de service : le dossier n'est pas public)
+            code, _ = appel('HEAD', f'/storage/v1/object/{ABONNES}/{nom}', accepte=(400, 404))
+            if code != 200:
+                raise Refus(f'{nom} absent du dossier « {ABONNES} » après envoi (HTTP {code})')
+            fiche['audio'][l] = PRIVE + nom
+    code, _ = (200, None) if abonnes else appel('GET', '/storage/v1/bucket/radio', accepte=(400, 404))
     if code != 200:
         appel('POST', '/storage/v1/bucket', {'id': 'radio', 'name': 'radio', 'public': True, 'allowed_mime_types': ['audio/mpeg'],
                                              'file_size_limit': 20 * 1024 * 1024}, accepte=(409,))
-    for l, (data, _, h) in sons.items():
+    for l, (data, _, h) in ({} if abonnes else sons).items():
         nom = f'{ID}-{l}-{h}.mp3'
         appel('POST', f'/storage/v1/object/radio/{nom}', data,
               {'Content-Type': 'audio/mpeg', 'x-upsert': 'true', 'cache-control': 'max-age=31536000'})
@@ -214,6 +244,11 @@ def main():
                       if (n := nom_objet(u)) and n not in gardes})
     if effaces:
         appel('DELETE', '/storage/v1/object/radio', {'prefixes': effaces})
+    gardes_p = {nom_prive(u) for x in eps for u in (x.get('audio') or {}).values()}
+    effaces_p = sorted({n for u in ((ancienne or {}).get('audio') or {}).values() if (n := nom_prive(u)) and n not in gardes_p})
+    if effaces_p:
+        appel('DELETE', f'/storage/v1/object/{ABONNES}', {'prefixes': effaces_p})
+        effaces += effaces_p
 
     note('notice', f"{ID} à l'antenne le {heure} (heure de Paris) : {resume}. "
                    f"{len(retirees)} matinale(s) retirée(s), {len(effaces)} son(s) effacé(s), {len(eps)} émission(s) en ligne.")
