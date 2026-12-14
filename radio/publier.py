@@ -242,6 +242,11 @@ def main():
     gardes = {nom_objet(u) for x in eps for u in (x.get('audio') or {}).values()}
     effaces = sorted({n for x in retirees + ([ancienne] if ancienne else []) for u in (x.get('audio') or {}).values()
                       if (n := nom_objet(u)) and n not in gardes})
+    # Kévin, 14/12/2026 : « chaque jour, quand la nouvelle matinale sort, l'ancienne tu peux vraiment tout supprimer ».
+    # On efface aussi tout son resté dans le dossier sans émission en ligne (fiches retirées à la main, essais).
+    _, objets = appel('POST', '/storage/v1/object/list/radio', {'prefix': '', 'limit': 1000, 'offset': 0})
+    orphelins = sorted({o['name'] for o in (objets or []) if o.get('name') and o.get('id') and o['name'] not in gardes} - set(effaces))
+    effaces = effaces + orphelins
     if effaces:
         appel('DELETE', '/storage/v1/object/radio', {'prefixes': effaces})
     gardes_p = {nom_prive(u) for x in eps for u in (x.get('audio') or {}).values()}
