@@ -1,0 +1,284 @@
+{
+ "id": "2026-12-16-matinale",
+ "_": "Matinale du mercredi 16 décembre 2026, préparée le 16/12 vers 6 h 30 (Paris). Matière : Radar du 16/12 (point « Le monde des actions ce matin » : Wall Street et Paris du 15/12, Oracle, Nvidia, TotalEnergies, LVMH) ; calendrier publié du 16/12 (inflation britannique, PMI flash, ventes au détail américaines) ; nouvelles publiques vérifiées : AP via ClickOnDetroit (Wall Street du 15/12, Tokyo et Hong Kong le 16/12, euro-dollar), Reuters via Business Recorder (or, dollar au plus haut de 21 mois, FedWatch 82 % pour une hausse en janvier). Brief du 16/12 (publié vers 6 h 40) : Asie qui plonge puis réduit ses pertes, Sydney et ses banques, agenda. Biais du 16/12 pas encore publié à 6 h 45 : Biais évoqué sans citer de marché. Souvenir de salle (mercredi) : 16/12/2014, la Banque de Russie relève son taux de 10,5 % à 17 % dans la nuit, le rouble chute d'environ 20 % dans la journée, près de 80 roubles par dollar (Irish Times / Reuters, RFE/RL, NPR). Rien de la Conviction, aucun niveau d'entrée, de stop ou d'objectif, aucun pourcentage de confiance. Aucune heure dite, sauf les signatures.",
+ "date": "2026-12-16",
+ "site": {
+  "genre": "matinale",
+  "titre": {
+   "fr": "Wall Street recule, la Fed dans toutes les têtes",
+   "en": "Wall Street slides, the Fed on every mind",
+   "es": "Wall Street retrocede, la Fed en todas las cabezas"
+  },
+  "resume": {
+   "fr": "Le Dow Jones efface ses gains de l'année après des prix à la production plus chauds que prévu, Oracle bondit, le dollar reste au plus haut depuis 21 mois, et les ventes au détail américaines sont le rendez-vous du jour.",
+   "en": "The Dow erases its gains for the year after hotter-than-expected producer prices, Oracle jumps, the dollar stays at a 21-month high, and US retail sales are today's big moment.",
+   "es": "El Dow Jones borra sus ganancias del año tras unos precios de producción más altos de lo previsto, Oracle se dispara, el dólar sigue en máximos de 21 meses y las ventas minoristas de Estados Unidos son la cita del día."
+  }
+ },
+ "voix": {
+  "fr": "victor-fr",
+  "en": "victor-en",
+  "es": "victor-es"
+ },
+ "parties": 5,
+ "prononciation": {
+  "fr": {
+   "la Fed ": "la Fède ",
+   "S&P": "S et P",
+   "Nvidia": "Ènvidia",
+   "FedWatch": "Fède Watch",
+   "TotalEnergies": "Total Énergies",
+   "Meta": "Méta"
+  },
+  "en": {
+   "S&P": "S and P",
+   "TotalEnergies": "Total Energies"
+  },
+  "es": {
+   "S&P": "ese y pe",
+   "Nvidia": "Envidia",
+   "FedWatch": "Fed Uotch",
+   "TotalEnergies": "Total Énerchis",
+   "Dow Jones": "Dau Yons"
+  }
+ },
+ "blocs": {
+  "fr": [
+   {
+    "son": "intro",
+    "rubrique": "ouverture",
+    "ton": "energique",
+    "texte": "Huit heures, les marchés se réveillent. Bonjour la salle ! Ici Victor Castel, et vous écoutez MACROARSENAL Radio. Café serré, écrans allumés : on fait le tour du monde en trois minutes. Mercredi seize décembre : Wall Street encaisse une nouvelle journée difficile, et tout le marché pense à la Fed."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "Wall Street, d'abord. Hier, nouvelle baisse : le Dow Jones perd un virgule six pour cent. C'est sa cinquième baisse d'affilée, et il efface ses gains de l'année. Le S&P cinq cents recule d'un virgule trois pour cent, le Nasdaq de zéro virgule neuf."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "En cause, les prix à la production américains de novembre. Hors alimentation et énergie, ils montent de zéro virgule quatre pour cent sur le mois, deux fois plus que prévu. Selon l'outil FedWatch, cité par Reuters, le marché voit désormais plus de huit chances sur dix d'une nouvelle hausse des taux de la Fed en janvier."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "Cette nuit, l'Asie a d'abord plongé, avant de réduire ses pertes. Séoul et Taïwan, en chute d'environ trois pour cent à l'ouverture, se sont nettement redressées. Tokyo perd encore un virgule trois pour cent, Hong Kong zéro virgule neuf, et Sydney environ un virgule cinq, plombée par ses banques."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "Le dollar se tient tout près de son plus haut depuis vingt et un mois, selon Reuters. L'euro-dollar glisse sous un virgule zéro huit. Et l'or recule d'un demi pour cent, freiné par la perspective de taux plus élevés."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "chiffre",
+    "ton": "pose",
+    "texte": "Le chiffre du matin : quarante-deux milliards de dollars. C'est le montant des nouveaux contrats signés par Oracle avec de grands clients du cloud, dont Google et Meta. Résultat : plus de neuf pour cent de hausse pour le titre hier, en pleine journée de baisse. Même un marché qui recule sait saluer une bonne nouvelle."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "biais",
+    "ton": "net",
+    "texte": "Le Biais du jour. Celui de ce mercredi arrive dans le terminal, avec ses trois marchés offerts à tous. Le fil rouge de la semaine est connu : les banques centrales, avec la BCE et la Banque d'Angleterre jeudi. Les quarante lectures complètes attendent les membres."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "actions",
+    "ton": "net",
+    "texte": "Le monde des actions. Hier à Paris, le CAC quarante perd un virgule un pour cent. TotalEnergies recule avec le pétrole, tombé au plus bas depuis quatre mois. À New York, Nvidia perd trois virgule six pour cent, après avoir suspendu des livraisons de puces d'intelligence artificielle à des clients chinois."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "rendez-vous",
+    "ton": "pose",
+    "texte": "Le rendez-vous du jour : les ventes au détail américaines de novembre, en début d'après-midi. Le marché attend une stabilité, après une hausse de zéro virgule deux pour cent le mois précédent. Des ventes plus fortes que prévu soutiennent habituellement le dollar et les taux : elles donnent à la Fed une raison de plus de monter les siens. Avant cela, l'inflation britannique, attendue à trois virgule sept pour cent sur un an."
+   },
+   {
+    "son": "souvenir",
+    "rubrique": "souvenir",
+    "ton": "complice",
+    "texte": "Souvenir de salle. Seize décembre deux mille quatorze, il y a douze ans jour pour jour. En pleine nuit, la banque centrale de Russie relève son taux directeur de dix virgule cinq à dix-sept pour cent, pour sauver le rouble. Au matin, la salle espère que l'incendie est éteint. Dans la journée, c'est l'inverse : le rouble s'effondre, jusqu'à près de quatre-vingts roubles pour un dollar. Environ vingt pour cent de chute en une séance."
+   },
+   {
+    "rubrique": "souvenir",
+    "ton": "pose",
+    "texte": "La leçon : même la décision la plus spectaculaire d'une banque centrale ne garantit pas la direction du marché. Une décision n'est pas un plan. Le plan, c'est votre taille de position et votre stop, fixés avant. Je n'ai jamais prévu une nouvelle. Je m'y suis toujours préparé."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "terminal",
+    "ton": "chaleureux",
+    "texte": "Ce matin dans le terminal, les membres Arsenal ont reçu la Conviction du jour : une idée étudiée dans le moindre détail. Pour tous, le calendrier mondial affiche chaque chiffre du jour avec son précédent et son consensus. Et le calculateur Arsenal vous aide à fixer votre taille de position avant la publication."
+   },
+   {
+    "son": "fin",
+    "rubrique": "cloture",
+    "ton": "chaleureux",
+    "texte": "Le marché sera encore là demain. Votre capital aussi, si vous le protégez. C'était Victor Castel. À demain matin, même heure."
+   }
+  ],
+  "en": [
+   {
+    "son": "intro",
+    "rubrique": "ouverture",
+    "ton": "energique",
+    "texte": "Eight o'clock, and the markets are waking up. Good morning, trading floor! This is Victor Castel, and you're listening to MACROARSENAL Radio. Strong coffee, screens on: three minutes around the world. Wednesday the sixteenth of December: another tough day for Wall Street, and the whole market is thinking about the Fed."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "Wall Street first. Yesterday, another fall: the Dow lost one point six per cent. That's its fifth drop in a row, and it has now wiped out its gains for the year. The S and P five hundred fell one point three per cent, the Nasdaq zero point nine."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "The trigger: American producer prices for November. Excluding food and energy, they rose zero point four per cent on the month, twice what was expected. According to the FedWatch tool, quoted by Reuters, the market now sees better than an eight in ten chance of another Fed rate hike in January."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "Overnight, Asia first plunged, then cut its losses. Seoul and Taiwan, down around three per cent at the open, recovered sharply. Tokyo is still down one point three per cent, Hong Kong zero point nine, and Sydney around one point five, dragged down by its banks."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "The dollar is holding close to a twenty-one-month high, according to Reuters. The euro slipped below one dollar eight cents. And gold fell half a per cent, held back by the prospect of higher rates."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "chiffre",
+    "ton": "pose",
+    "texte": "The morning number: forty-two billion dollars. That's the value of new contracts Oracle signed with big cloud customers, including Google and Meta. The result: the stock jumped more than nine per cent yesterday, on a day when the market was falling. Even a falling market knows how to reward good news."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "biais",
+    "ton": "net",
+    "texte": "Today's Bias. Wednesday's edition is on its way to the terminal, with its three markets offered to everyone. The theme of the week is no secret: central banks, with the European Central Bank and the Bank of England on Thursday. All forty full readings are waiting for members."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "actions",
+    "ton": "net",
+    "texte": "The world of stocks. Yesterday in Paris, the CAC forty lost one point one per cent. TotalEnergies fell with oil, which hit a four-month low. In New York, Nvidia lost three point six per cent, after suspending shipments of some artificial intelligence chips to Chinese customers."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "rendez-vous",
+    "ton": "pose",
+    "texte": "Today's big moment: American retail sales for November, in the early afternoon in Europe. The market expects them to be flat, after a rise of zero point two per cent the month before. Stronger sales than expected usually support the dollar and yields: they give the Fed one more reason to raise rates. Before that, British inflation, expected at three point seven per cent over a year."
+   },
+   {
+    "son": "souvenir",
+    "rubrique": "souvenir",
+    "ton": "complice",
+    "texte": "From the floor. The sixteenth of December, twenty fourteen, twelve years ago today. In the middle of the night, Russia's central bank raised its key rate from ten and a half to seventeen per cent, to rescue the rouble. In the morning, the floor hoped the fire was out. During the day, the opposite happened: the rouble collapsed, to nearly eighty roubles to the dollar. Around twenty per cent down in a single session."
+   },
+   {
+    "rubrique": "souvenir",
+    "ton": "pose",
+    "texte": "The lesson: even the most spectacular central bank decision does not guarantee the market's direction. A decision is not a plan. The plan is your position size and your stop, set beforehand. I never predicted a headline. I always prepared for one."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "terminal",
+    "ton": "chaleureux",
+    "texte": "This morning in the terminal, Arsenal members received today's Conviction: an idea studied down to the last detail. For everyone, the world calendar shows each of today's numbers with its previous reading and its consensus. And the Arsenal calculator helps you set your position size before the release."
+   },
+   {
+    "son": "fin",
+    "rubrique": "cloture",
+    "ton": "chaleureux",
+    "texte": "The market will still be here tomorrow. So will your capital, if you protect it. This was Victor Castel. See you tomorrow morning, same time."
+   }
+  ],
+  "es": [
+   {
+    "son": "intro",
+    "rubrique": "ouverture",
+    "ton": "energique",
+    "texte": "Son las ocho, los mercados se despiertan. ¡Buenos días, sala de mercados! Les habla Víctor Castel y esto es MACROARSENAL Radio. Café cargado, pantallas encendidas: la vuelta al mundo en tres minutos. Miércoles dieciséis de diciembre: otra jornada difícil para Wall Street, y todo el mercado piensa en la Fed."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "Wall Street, primero. Ayer, nueva caída: el Dow Jones pierde un uno coma seis por ciento. Es su quinto descenso seguido, y ya borra sus ganancias del año. El S&P quinientos retrocede un uno coma tres por ciento, el Nasdaq un cero coma nueve."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "La causa: los precios de producción de Estados Unidos en noviembre. Sin alimentos ni energía, suben un cero coma cuatro por ciento en el mes, el doble de lo previsto. Según la herramienta FedWatch, citada por Reuters, el mercado ve ahora más de ocho posibilidades sobre diez de una nueva subida de tipos de la Fed en enero."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "Esta noche, Asia se desplomó primero y luego redujo sus pérdidas. Seúl y Taiwán, que caían cerca de un tres por ciento en la apertura, se recuperaron con fuerza. Tokio aún pierde un uno coma tres por ciento, Hong Kong un cero coma nueve y Sídney cerca de un uno coma cinco, lastrada por sus bancos."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "El dólar se mantiene muy cerca de sus máximos de veintiún meses, según Reuters. El euro-dólar baja de uno coma cero ocho. Y el oro cede medio punto porcentual, frenado por la perspectiva de tipos más altos."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "chiffre",
+    "ton": "pose",
+    "texte": "La cifra de la mañana: cuarenta y dos mil millones de dólares. Es el importe de los nuevos contratos firmados por Oracle con grandes clientes de la nube, entre ellos Google y Meta. Resultado: la acción sube más de un nueve por ciento ayer, en plena jornada de caídas. Incluso un mercado que baja sabe premiar una buena noticia."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "biais",
+    "ton": "net",
+    "texte": "El Sesgo del día. El de este miércoles llega al terminal, con sus tres mercados abiertos a todos. El hilo conductor de la semana es conocido: los bancos centrales, con el Banco Central Europeo y el Banco de Inglaterra el jueves. Las cuarenta lecturas completas esperan a los miembros."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "actions",
+    "ton": "net",
+    "texte": "El mundo de las acciones. Ayer en París, el CAC cuarenta pierde un uno coma uno por ciento. TotalEnergies retrocede con el petróleo, que toca mínimos de cuatro meses. En Nueva York, Nvidia pierde un tres coma seis por ciento, tras suspender envíos de chips de inteligencia artificial a clientes chinos."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "rendez-vous",
+    "ton": "pose",
+    "texte": "La cita del día: las ventas minoristas de Estados Unidos en noviembre, a primera hora de la tarde en España. El mercado espera estabilidad, tras una subida del cero coma dos por ciento el mes anterior. Unas ventas más fuertes de lo previsto suelen apoyar al dólar y a los tipos: dan a la Fed un motivo más para subirlos. Antes, la inflación británica, esperada en el tres coma siete por ciento interanual."
+   },
+   {
+    "son": "souvenir",
+    "rubrique": "souvenir",
+    "ton": "complice",
+    "texte": "Recuerdo de la sala. Dieciséis de diciembre de dos mil catorce, hace doce años exactos. En plena noche, el banco central de Rusia sube su tipo de referencia del diez coma cinco al diecisiete por ciento, para salvar el rublo. Por la mañana, la sala espera que el incendio esté apagado. A lo largo del día, ocurre lo contrario: el rublo se hunde, hasta casi ochenta rublos por dólar. Cerca de un veinte por ciento de caída en una sola sesión."
+   },
+   {
+    "rubrique": "souvenir",
+    "ton": "pose",
+    "texte": "La lección: ni la decisión más espectacular de un banco central garantiza la dirección del mercado. Una decisión no es un plan. El plan es el tamaño de su posición y su stop, fijados antes. Nunca adiviné una noticia. Siempre me preparé para ella."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "terminal",
+    "ton": "chaleureux",
+    "texte": "Esta mañana en el terminal, los miembros Arsenal han recibido la Convicción del día: una idea estudiada hasta el último detalle. Para todos, el calendario mundial muestra cada cifra del día con su dato anterior y su consenso. Y la calculadora Arsenal les ayuda a fijar el tamaño de su posición antes de la publicación."
+   },
+   {
+    "son": "fin",
+    "rubrique": "cloture",
+    "ton": "chaleureux",
+    "texte": "El mercado seguirá aquí mañana. Su capital también, si lo protegen. Les habló Víctor Castel. Hasta mañana, a la misma hora."
+   }
+  ]
+ }
+}
