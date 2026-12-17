@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-17-matinale",
+ "langue": "en",
+ "seconds": 228.19,
+ "lufs": -16.1,
+ "peak_dbtp": -1.0,
+ "blocs": [
+  {
+   "bloc": 0,
+   "rubrique": "ouverture",
+   "start": 3.65,
+   "end": 16.21
+  },
+  {
+   "bloc": 1,
+   "rubrique": "titres",
+   "start": 17.64,
+   "end": 29.45
+  },
+  {
+   "bloc": 2,
+   "rubrique": "monde",
+   "start": 30.88,
+   "end": 56.43
+  },
+  {
+   "bloc": 3,
+   "rubrique": "ecrans",
+   "start": 57.33,
+   "end": 72.85
+  },
+  {
+   "bloc": 4,
+   "rubrique": "ecrans",
+   "start": 73.75,
+   "end": 90.47
+  },
+  {
+   "bloc": 5,
+   "rubrique": "ecrans",
+   "start": 91.37,
+   "end": 101.61
+  },
+  {
+   "bloc": 6,
+   "rubrique": "ecrans",
+   "start": 102.51,
+   "end": 109.79
+  },
+  {
+   "bloc": 7,
+   "rubrique": "rendez-vous",
+   "start": 111.22,
+   "end": 135.28
+  },
+  {
+   "bloc": 8,
+   "rubrique": "biais",
+   "start": 136.71,
+   "end": 144.95
+  },
+  {
+   "bloc": 9,
+   "rubrique": "resultats",
+   "start": 146.38,
+   "end": 157.77
+  },
+  {
+   "bloc": 10,
+   "rubrique": "mise-en-garde",
+   "start": 159.2,
+   "end": 175.45
+  },
+  {
+   "bloc": 11,
+   "rubrique": "mot",
+   "start": 176.88,
+   "end": 192.31
+  },
+  {
+   "bloc": 12,
+   "rubrique": "terminal",
+   "start": 193.74,
+   "end": 207.01
+  },
+  {
+   "bloc": 13,
+   "rubrique": "cloture",
+   "start": 207.56,
+   "end": 220.35
+  }
+ ]
+}

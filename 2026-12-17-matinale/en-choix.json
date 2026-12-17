@@ -1,0 +1,9353 @@
+{
+ "langue": "en",
+ "phrases": {
+  "00-00": {
+   "id": "00-00",
+   "bloc": 0,
+   "ton": "energique",
+   "text": "Eight o'clock, and the markets are waking up. Good morning, trading floor! This is Victor Castel, and you're listening to MACROARSENAL Radio.",
+   "tts": "Eight o'clock, and the markets are waking up. Good morning, trading floor! This is Victor Castel, and you're listening to Macro Arsenal Radio.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "en-00-00-p1.wav",
+    "seconds": 8.16,
+    "compute": 81,
+    "heard": "Eight o'clock and the markets are waking up. Good morning, trading floor. This is Victor Castel and you're listening to MACROARSENAL Radio.",
+    "wer": 0.0,
+    "extra": 0,
+    "speech": [
+     0.0,
+     8.0
+    ],
+    "rate": 17.8,
+    "mots": [
+     [
+      "Eight",
+      0.0,
+      0.34,
+      0.36
+     ],
+     [
+      "o",
+      0.34,
+      0.52,
+      0.97
+     ],
+     [
+      "'clock",
+      0.52,
+      0.76,
+      0.99
+     ],
+     [
+      "and",
+      0.76,
+      1.14,
+      0.62
+     ],
+     [
+      "the",
+      1.14,
+      1.32,
+      1.0
+     ],
+     [
+      "markets",
+      1.32,
+      1.66,
+      0.99
+     ],
+     [
+      "are",
+      1.66,
+      2.0,
+      1.0
+     ],
+     [
+      "waking",
+      2.0,
+      2.24,
+      1.0
+     ],
+     [
+      "up.",
+      2.24,
+      2.74,
+      1.0
+     ],
+     [
+      "Good",
+      2.98,
+      3.08,
+      0.99
+     ],
+     [
+      "morning,",
+      3.08,
+      3.4,
+      0.99
+     ],
+     [
+      "trading",
+      3.62,
+      3.74,
+      0.43
+     ],
+     [
+      "floor.",
+      3.74,
+      4.04,
+      1.0
+     ],
+     [
+      "This",
+      4.52,
+      4.7,
+      1.0
+     ],
+     [
+      "is",
+      4.7,
+      4.88,
+      1.0
+     ],
+     [
+      "Victor",
+      4.88,
+      5.16,
+      0.99
+     ],
+     [
+      "Castel",
+      5.16,
+      5.7,
+      0.48
+     ],
+     [
+      "and",
+      5.7,
+      6.06,
+      0.65
+     ],
+     [
+      "you're",
+      6.06,
+      6.22,
+      0.97
+     ],
+     [
+      "listening",
+      6.22,
+      6.52,
+      1.0
+     ],
+     [
+      "to",
+      6.52,
+      6.9,
+      1.0
+     ],
+     [
+      "MACROARSENAL",
+      6.9,
+      7.72,
+      0.59
+     ],
+     [
+      "Radio.",
+      7.72,
+      8.0,
+      0.04
+     ]
+    ],
+    "clarte": 0.04,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "en-00-00-p1.wav",
+     "seconds": 8.16,
+     "compute": 81,
+     "heard": "Eight o'clock and the markets are waking up. Good morning, trading floor. This is Victor Castel and you're listening to MACROARSENAL Radio.",
+     "wer": 0.0,
+     "extra": 0,
+     "speech": [
+      0.0,
+      8.0
+     ],
+     "rate": 17.8,
+     "mots": [
+      [
+       "Eight",
+       0.0,
+       0.34,
+       0.36
+      ],
+      [
+       "o",
+       0.34,
+       0.52,
+       0.97
+      ],
+      [
+       "'clock",
+       0.52,
+       0.76,
+       0.99
+      ],
+      [
+       "and",
+       0.76,
+       1.14,
+       0.62
+      ],
+      [
+       "the",
+       1.14,
+       1.32,
+       1.0
+      ],
+      [
+       "markets",
+       1.32,
+       1.66,
+       0.99
+      ],
+      [
+       "are",
+       1.66,
+       2.0,
+       1.0
+      ],
+      [
+       "waking",
+       2.0,
+       2.24,
+       1.0
+      ],
+      [
+       "up.",
+       2.24,
+       2.74,
+       1.0
+      ],
+      [
+       "Good",
+       2.98,
+       3.08,
+       0.99
+      ],
+      [
+       "morning,",
+       3.08,
+       3.4,
+       0.99
+      ],
+      [
+       "trading",
+       3.62,
+       3.74,
+       0.43
+      ],
+      [
+       "floor.",
+       3.74,
+       4.04,
+       1.0
+      ],
+      [
+       "This",
+       4.52,
+       4.7,
+       1.0
+      ],
+      [
+       "is",
+       4.7,
+       4.88,
+       1.0
+      ],
+      [
+       "Victor",
+       4.88,
+       5.16,
+       0.99
+      ],
+      [
+       "Castel",
+       5.16,
+       5.7,
+       0.48
+      ],
+      [
+       "and",
+       5.7,
+       6.06,
+       0.65
+      ],
+      [
+       "you're",
+       6.06,
+       6.22,
+       0.97
+      ],
+      [
+       "listening",
+       6.22,
+       6.52,
+       1.0
+      ],
+      [
+       "to",
+       6.52,
+       6.9,
+       1.0
+      ],
+      [
+       "MACROARSENAL",
+       6.9,
+       7.72,
+       0.59
+      ],
+      [
+       "Radio.",
+       7.72,
+       8.0,
+       0.04
+      ]
+     ],
+     "clarte": 0.04,
+     "ok": true
+    }
+   ]
+  },
+  "00-01": {
+   "id": "00-01",
+   "bloc": 0,
+   "ton": "energique",
+   "text": "Strong coffee, screens on: three minutes around the world.",
+   "tts": "Strong coffee, screens on: three minutes around the world.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "en-00-01-p1.wav",
+    "seconds": 4.0,
+    "compute": 48,
+    "heard": "Strong Coffee screens on three minutes around the world.",
+    "wer": 0.0,
+    "extra": 0,
+    "speech": [
+     0.0,
+     3.92
+    ],
+    "rate": 14.8,
+    "mots": [
+     [
+      "Strong",
+      0.0,
+      0.64,
+      0.92
+     ],
+     [
+      "Coffee",
+      0.64,
+      1.12,
+      0.9
+     ],
+     [
+      "screens",
+      1.12,
+      1.6,
+      0.82
+     ],
+     [
+      "on",
+      1.6,
+      2.02,
+      1.0
+     ],
+     [
+      "three",
+      2.02,
+      2.6,
+      0.52
+     ],
+     [
+      "minutes",
+      2.6,
+      3.04,
+      0.99
+     ],
+     [
+      "around",
+      3.04,
+      3.44,
+      1.0
+     ],
+     [
+      "the",
+      3.44,
+      3.68,
+      1.0
+     ],
+     [
+      "world.",
+      3.68,
+      3.92,
+      1.0
+     ]
+    ],
+    "clarte": 0.52,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "en-00-01-p1.wav",
+     "seconds": 4.0,
+     "compute": 48,
+     "heard": "Strong Coffee screens on three minutes around the world.",
+     "wer": 0.0,
+     "extra": 0,
+     "speech": [
+      0.0,
+      3.92
+     ],
+     "rate": 14.8,
+     "mots": [
+      [
+       "Strong",
+       0.0,
+       0.64,
+       0.92
+      ],
+      [
+       "Coffee",
+       0.64,
+       1.12,
+       0.9
+      ],
+      [
+       "screens",
+       1.12,
+       1.6,
+       0.82
+      ],
+      [
+       "on",
+       1.6,
+       2.02,
+       1.0
+      ],
+      [
+       "three",
+       2.02,
+       2.6,
+       0.52
+      ],
+      [
+       "minutes",
+       2.6,
+       3.04,
+       0.99
+      ],
+      [
+       "around",
+       3.04,
+       3.44,
+       1.0
+      ],
+      [
+       "the",
+       3.44,
+       3.68,
+       1.0
+      ],
+      [
+       "world.",
+       3.68,
+       3.92,
+       1.0
+      ]
+     ],
+     "clarte": 0.52,
+     "ok": true
+    }
+   ]
+  },
+  "01-00": {
+   "id": "01-00",
+   "bloc": 1,
+   "ton": "net",
+   "text": "Thursday's headlines. The ECB and the Bank of England decide on rates. Oil climbs after attacks on tankers in the Gulf.",
+   "tts": "Thursday's headlines. The ECB and the Bank of England decide on rates. Oil climbs after attacks on tankers in the Gulf.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "en-01-00-p1.wav",
+    "seconds": 8.4,
+    "compute": 78,
+    "heard": "Thursday's headlines. The ECB and the Bank of England decide on rates. Oil climbs after attacks on tankers in the Gulf.",
+    "wer": 0.0,
+    "extra": 0,
+    "speech": [
+     0.0,
+     8.2
+    ],
+    "rate": 14.5,
+    "mots": [
+     [
+      "Thursday's",
+      0.0,
+      0.9,
+      0.92
+     ],
+     [
+      "headlines.",
+      0.9,
+      1.36,
+      0.97
+     ],
+     [
+      "The",
+      1.88,
+      2.02,
+      0.88
+     ],
+     [
+      "ECB",
+      2.02,
+      2.66,
+      0.99
+     ],
+     [
+      "and",
+      2.66,
+      2.86,
+      0.99
+     ],
+     [
+      "the",
+      2.86,
+      3.02,
+      0.97
+     ],
+     [
+      "Bank",
+      3.02,
+      3.16,
+      0.99
+     ],
+     [
+      "of",
+      3.16,
+      3.4,
+      1.0
+     ],
+     [
+      "England",
+      3.4,
+      3.7,
+      1.0
+     ],
+     [
+      "decide",
+      3.7,
+      4.2,
+      0.98
+     ],
+     [
+      "on",
+      4.2,
+      4.5,
+      1.0
+     ],
+     [
+      "rates.",
+      4.5,
+      4.8,
+      1.0
+     ],
+     [
+      "Oil",
+      5.42,
+      5.7,
+      0.99
+     ],
+     [
+      "climbs",
+      5.7,
+      6.16,
+      0.98
+     ],
+     [
+      "after",
+      6.16,
+      6.62,
+      1.0
+     ],
+     [
+      "attacks",
+      6.62,
+      6.96,
+      0.79
+     ],
+     [
+      "on",
+      6.96,
+      7.34,
+      1.0
+     ],
+     [
+      "tankers",
+      7.34,
+      7.68,
+      1.0
+     ],
+     [
+      "in",
+      7.68,
+      7.84,
+      1.0
+     ],
+     [
+      "the",
+      7.84,
+      7.98,
+      1.0
+     ],
+     [
+      "Gulf.",
+      7.98,
+      8.2,
+      0.94
+     ]
+    ],
+    "clarte": 0.79,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "en-01-00-p1.wav",
+     "seconds": 8.4,
+     "compute": 78,
+     "heard": "Thursday's headlines. The ECB and the Bank of England decide on rates. Oil climbs after attacks on tankers in the Gulf.",
+     "wer": 0.0,
+     "extra": 0,
+     "speech": [
+      0.0,
+      8.2
+     ],
+     "rate": 14.5,
+     "mots": [
+      [
+       "Thursday's",
+       0.0,
+       0.9,
+       0.92
+      ],
+      [
+       "headlines.",
+       0.9,
+       1.36,
+       0.97
+      ],
+      [
+       "The",
+       1.88,
+       2.02,
+       0.88
+      ],
+      [
+       "ECB",
+       2.02,
+       2.66,
+       0.99
+      ],
+      [
+       "and",
+       2.66,
+       2.86,
+       0.99
+      ],
+      [
+       "the",
+       2.86,
+       3.02,
+       0.97
+      ],
+      [
+       "Bank",
+       3.02,
+       3.16,
+       0.99
+      ],
+      [
+       "of",
+       3.16,
+       3.4,
+       1.0
+      ],
+      [
+       "England",
+       3.4,
+       3.7,
+       1.0
+      ],
+      [
+       "decide",
+       3.7,
+       4.2,
+       0.98
+      ],
+      [
+       "on",
+       4.2,
+       4.5,
+       1.0
+      ],
+      [
+       "rates.",
+       4.5,
+       4.8,
+       1.0
+      ],
+      [
+       "Oil",
+       5.42,
+       5.7,
+       0.99
+      ],
+      [
+       "climbs",
+       5.7,
+       6.16,
+       0.98
+      ],
+      [
+       "after",
+       6.16,
+       6.62,
+       1.0
+      ],
+      [
+       "attacks",
+       6.62,
+       6.96,
+       0.79
+      ],
+      [
+       "on",
+       6.96,
+       7.34,
+       1.0
+      ],
+      [
+       "tankers",
+       7.34,
+       7.68,
+       1.0
+      ],
+      [
+       "in",
+       7.68,
+       7.84,
+       1.0
+      ],
+      [
+       "the",
+       7.84,
+       7.98,
+       1.0
+      ],
+      [
+       "Gulf.",
+       7.98,
+       8.2,
+       0.94
+      ]
+     ],
+     "clarte": 0.79,
+     "ok": true
+    }
+   ]
+  },
+  "01-01": {
+   "id": "01-01",
+   "bloc": 1,
+   "ton": "net",
+   "text": "And Wall Street bounces back with chipmakers.",
+   "tts": "And Wall Street bounces back with chipmakers.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "en-01-01-p1.wav",
+    "seconds": 3.12,
+    "compute": 34,
+    "heard": "And Wall Street bounces back with chipmakers.",
+    "wer": 0.0,
+    "extra": 0,
+    "speech": [
+     0.0,
+     2.78
+    ],
+    "rate": 16.2,
+    "mots": [
+     [
+      "And",
+      0.0,
+      0.54,
+      0.25
+     ],
+     [
+      "Wall",
+      0.54,
+      0.8,
+      0.98
+     ],
+     [
+      "Street",
+      0.8,
+      1.06,
+      0.98
+     ],
+     [
+      "bounces",
+      1.06,
+      1.5,
+      0.99
+     ],
+     [
+      "back",
+      1.5,
+      1.92,
+      1.0
+     ],
+     [
+      "with",
+      1.92,
+      2.2,
+      1.0
+     ],
+     [
+      "chipmakers.",
+      2.2,
+      2.78,
+      0.76
+     ]
+    ],
+    "clarte": 0.25,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "en-01-01-p1.wav",
+     "seconds": 3.12,
+     "compute": 34,
+     "heard": "And Wall Street bounces back with chipmakers.",
+     "wer": 0.0,
+     "extra": 0,
+     "speech": [
+      0.0,
+      2.78
+     ],
+     "rate": 16.2,
+     "mots": [
+      [
+       "And",
+       0.0,
+       0.54,
+       0.25
+      ],
+      [
+       "Wall",
+       0.54,
+       0.8,
+       0.98
+      ],
+      [
+       "Street",
+       0.8,
+       1.06,
+       0.98
+      ],
+      [
+       "bounces",
+       1.06,
+       1.5,
+       0.99
+      ],
+      [
+       "back",
+       1.5,
+       1.92,
+       1.0
+      ],
+      [
+       "with",
+       1.92,
+       2.2,
+       1.0
+      ],
+      [
+       "chipmakers.",
+       2.2,
+       2.78,
+       0.76
+      ]
+     ],
+     "clarte": 0.25,
+     "ok": true
+    }
+   ]
+  },
+  "02-00": {
+   "id": "02-00",
+   "bloc": 2,
+   "ton": "pose",
+   "text": "The world this morning. Near Basra, in Iraq, two tankers were hit by drones, according to officials quoted by Reuters; the crews were evacuated.",
+   "tts": "The world this morning. Near Basra, in Iraq, two tankers were hit by drones, according to officials quoted by Reuters; the crews were evacuated.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "en-02-00-p1.wav",
+    "seconds": 9.92,
+    "compute": 89,
+    "heard": "The world this morning. Near Basra, in Iraq, two tankers were hit by drones. According to officials quoted by Reuters, the crews were evacuated.",
+    "wer": 0.0,
+    "extra": 0,
+    "speech": [
+     0.0,
+     9.7
+    ],
+    "rate": 14.8,
+    "mots": [
+     [
+      "The",
+      0.0,
+      0.38,
+      0.39
+     ],
+     [
+      "world",
+      0.38,
+      0.76,
+      0.8
+     ],
+     [
+      "this",
+      0.76,
+      1.06,
+      0.99
+     ],
+     [
+      "morning.",
+      1.06,
+      1.5,
+      1.0
+     ],
+     [
+      "Near",
+      2.0,
+      2.2,
+      0.99
+     ],
+     [
+      "Basra,",
+      2.2,
+      2.7,
+      0.94
+     ],
+     [
+      "in",
+      2.82,
+      2.96,
+      0.98
+     ],
+     [
+      "Iraq,",
+      2.96,
+      3.26,
+      0.98
+     ],
+     [
+      "two",
+      3.66,
+      3.84,
+      0.97
+     ],
+     [
+      "tankers",
+      3.84,
+      4.28,
+      1.0
+     ],
+     [
+      "were",
+      4.28,
+      4.42,
+      1.0
+     ],
+     [
+      "hit",
+      4.42,
+      4.58,
+      1.0
+     ],
+     [
+      "by",
+      4.58,
+      4.86,
+      1.0
+     ],
+     [
+      "drones.",
+      4.86,
+      5.28,
+      1.0
+     ],
+     [
+      "According",
+      5.8,
+      6.0,
+      1.0
+     ],
+     [
+      "to",
+      6.0,
+      6.3,
+      1.0
+     ],
+     [
+      "officials",
+      6.3,
+      6.66,
+      0.99
+     ],
+     [
+      "quoted",
+      6.66,
+      7.06,
+      1.0
+     ],
+     [
+      "by",
+      7.06,
+      7.4,
+      1.0
+     ],
+     [
+      "Reuters,",
+      7.4,
+      7.8,
+      0.99
+     ],
+     [
+      "the",
+      8.42,
+      8.58,
+      0.97
+     ],
+     [
+      "crews",
+      8.58,
+      8.8,
+      0.99
+     ],
+     [
+      "were",
+      8.8,
+      9.08,
+      1.0
+     ],
+     [
+      "evacuated.",
+      9.08,
+      9.7,
+      1.0
+     ]
+    ],
+    "clarte": 0.39,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "en-02-00-p1.wav",
+     "seconds": 9.92,
+     "compute": 89,
+     "heard": "The world this morning. Near Basra, in Iraq, two tankers were hit by drones. According to officials quoted by Reuters, the crews were evacuated.",
+     "wer": 0.0,
+     "extra": 0,
+     "speech": [
+      0.0,
+      9.7
+     ],
+     "rate": 14.8,
+     "mots": [
+      [
+       "The",
+       0.0,
+       0.38,
+       0.39
+      ],
+      [
+       "world",
+       0.38,
+       0.76,
+       0.8
+      ],
+      [
+       "this",
+       0.76,
+       1.06,
+       0.99
+      ],
+      [
+       "morning.",
+       1.06,
+       1.5,
+       1.0
+      ],
+      [
+       "Near",
+       2.0,
+       2.2,
+       0.99
+      ],
+      [
+       "Basra,",
+       2.2,
+       2.7,
+       0.94
+      ],
+      [
+       "in",
+       2.82,
+       2.96,
+       0.98
+      ],
+      [
+       "Iraq,",
+       2.96,
+       3.26,
+       0.98
+      ],
+      [
+       "two",
+       3.66,
+       3.84,
+       0.97
+      ],
+      [
+       "tankers",
+       3.84,
+       4.28,
+       1.0
+      ],
+      [
+       "were",
+       4.28,
+       4.42,
+       1.0
+      ],
+      [
+       "hit",
+       4.42,
+       4.58,
+       1.0
+      ],
+      [
+       "by",
+       4.58,
+       4.86,
+       1.0
+      ],
+      [
+       "drones.",
+       4.86,
+       5.28,
+       1.0
+      ],
+      [
+       "According",
+       5.8,
+       6.0,
+       1.0
+      ],
+      [
+       "to",
+       6.0,
+       6.3,
+       1.0
+      ],
+      [
+       "officials",
+       6.3,
+       6.66,
+       0.99
+      ],
+      [
+       "quoted",
+       6.66,
+       7.06,
+       1.0
+      ],
+      [
+       "by",
+       7.06,
+       7.4,
+       1.0
+      ],
+      [
+       "Reuters,",
+       7.4,
+       7.8,
+       0.99
+      ],
+      [
+       "the",
+       8.42,
+       8.58,
+       0.97
+      ],
+      [
+       "crews",
+       8.58,
+       8.8,
+       0.99
+      ],
+      [
+       "were",
+       8.8,
+       9.08,
+       1.0
+      ],
+      [
+       "evacuated.",
+       9.08,
+       9.7,
+       1.0
+      ]
+     ],
+     "clarte": 0.39,
+     "ok": true
+    }
+   ]
+  },
+  "02-01": {
+   "id": "02-01",
+   "bloc": 2,
+   "ton": "pose",
+   "text": "Iran says four tankers are on fire in the Strait of Hormuz, a claim Reuters could not verify. News like this usually supports oil and safe havens.",
+   "tts": "Iran says four tankers are on fire in the Strait of Hormuz, a claim Reuters could not verify. News like this usually supports oil and safe havens.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "en-02-01-p1.wav",
+    "seconds": 9.52,
+    "compute": 86,
+    "heard": "Iran says four tankers are on fire in the Strait of Hormuz, a claim Reuters could not verify. News like this usually supports oil and safe havens.",
+    "wer": 0.0,
+    "extra": 0,
+    "speech": [
+     0.0,
+     9.4
+    ],
+    "rate": 15.5,
+    "mots": [
+     [
+      "Iran",
+      0.0,
+      0.62,
+      0.95
+     ],
+     [
+      "says",
+      0.62,
+      0.94,
+      1.0
+     ],
+     [
+      "four",
+      0.94,
+      1.26,
+      0.92
+     ],
+     [
+      "tankers",
+      1.26,
+      1.7,
+      1.0
+     ],
+     [
+      "are",
+      1.7,
+      1.86,
+      1.0
+     ],
+     [
+      "on",
+      1.86,
+      2.1,
+      1.0
+     ],
+     [
+      "fire",
+      2.1,
+      2.36,
+      0.99
+     ],
+     [
+      "in",
+      2.36,
+      2.54,
+      0.99
+     ],
+     [
+      "the",
+      2.54,
+      2.72,
+      1.0
+     ],
+     [
+      "Strait",
+      2.72,
+      2.9,
+      0.99
+     ],
+     [
+      "of",
+      2.9,
+      3.04,
+      1.0
+     ],
+     [
+      "Hormuz,",
+      3.04,
+      3.74,
+      1.0
+     ],
+     [
+      "a",
+      4.06,
+      4.06,
+      0.98
+     ],
+     [
+      "claim",
+      4.06,
+      4.24,
+      1.0
+     ],
+     [
+      "Reuters",
+      4.24,
+      4.66,
+      1.0
+     ],
+     [
+      "could",
+      4.66,
+      4.92,
+      1.0
+     ],
+     [
+      "not",
+      4.92,
+      5.16,
+      1.0
+     ],
+     [
+      "verify.",
+      5.16,
+      5.82,
+      1.0
+     ],
+     [
+      "News",
+      6.44,
+      6.6,
+      0.99
+     ],
+     [
+      "like",
+      6.6,
+      6.86,
+      1.0
+     ],
+     [
+      "this",
+      6.86,
+      7.08,
+      1.0
+     ],
+     [
+      "usually",
+      7.08,
+      7.42,
+      1.0
+     ],
+     [
+      "supports",
+      7.42,
+      7.88,
+      0.99
+     ],
+     [
+      "oil",
+      7.88,
+      8.3,
+      1.0
+     ],
+     [
+      "and",
+      8.3,
+      8.66,
+      0.99
+     ],
+     [
+      "safe",
+      8.66,
+      8.86,
+      1.0
+     ],
+     [
+      "havens.",
+      8.86,
+      9.4,
+      0.99
+     ]
+    ],
+    "clarte": 0.92,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "en-02-01-p1.wav",
+     "seconds": 9.52,
+     "compute": 86,
+     "heard": "Iran says four tankers are on fire in the Strait of Hormuz, a claim Reuters could not verify. News like this usually supports oil and safe havens.",
+     "wer": 0.0,
+     "extra": 0,
+     "speech": [
+      0.0,
+      9.4
+     ],
+     "rate": 15.5,
+     "mots": [
+      [
+       "Iran",
+       0.0,
+       0.62,
+       0.95
+      ],
+      [
+       "says",
+       0.62,
+       0.94,
+       1.0
+      ],
+      [
+       "four",
+       0.94,
+       1.26,
+       0.92
+      ],
+      [
+       "tankers",
+       1.26,
+       1.7,
+       1.0
+      ],
+      [
+       "are",
+       1.7,
+       1.86,
+       1.0
+      ],
+      [
+       "on",
+       1.86,
+       2.1,
+       1.0
+      ],
+      [
+       "fire",
+       2.1,
+       2.36,
+       0.99
+      ],
+      [
+       "in",
+       2.36,
+       2.54,
+       0.99
+      ],
+      [
+       "the",
+       2.54,
+       2.72,
+       1.0
+      ],
+      [
+       "Strait",
+       2.72,
+       2.9,
+       0.99
+      ],
+      [
+       "of",
+       2.9,
+       3.04,
+       1.0
+      ],
+      [
+       "Hormuz,",
+       3.04,
+       3.74,
+       1.0
+      ],
+      [
+       "a",
+       4.06,
+       4.06,
+       0.98
+      ],
+      [
+       "claim",
+       4.06,
+       4.24,
+       1.0
+      ],
+      [
+       "Reuters",
+       4.24,
+       4.66,
+       1.0
+      ],
+      [
+       "could",
+       4.66,
+       4.92,
+       1.0
+      ],
+      [
+       "not",
+       4.92,
+       5.16,
+       1.0
+      ],
+      [
+       "verify.",
+       5.16,
+       5.82,
+       1.0
+      ],
+      [
+       "News",
+       6.44,
+       6.6,
+       0.99
+      ],
+      [
+       "like",
+       6.6,
+       6.86,
+       1.0
+      ],
+      [
+       "this",
+       6.86,
+       7.08,
+       1.0
+      ],
+      [
+       "usually",
+       7.08,
+       7.42,
+       1.0
+      ],
+      [
+       "supports",
+       7.42,
+       7.88,
+       0.99
+      ],
+      [
+       "oil",
+       7.88,
+       8.3,
+       1.0
+      ],
+      [
+       "and",
+       8.3,
+       8.66,
+       0.99
+      ],
+      [
+       "safe",
+       8.66,
+       8.86,
+       1.0
+      ],
+      [
+       "havens.",
+       8.86,
+       9.4,
+       0.99
+      ]
+     ],
+     "clarte": 0.92,
+     "ok": true
+    }
+   ]
+  },
+  "02-02": {
+   "id": "02-02",
+   "bloc": 2,
+   "ton": "pose",
+   "text": "This morning, Brent is up about two per cent, close to eighty-eight dollars a barrel.",
+   "tts": "This morning, Brent is up about two per cent, close to eighty-eight dollars a barrel.",
+   "gen": {},
+   "prise": {
+    "prise": 3,
+    "file": "en-02-02-p3.wav",
+    "seconds": 5.52,
+    "compute": 35,
+    "heard": "This morning, Brent is up about 2%, close to $88 a barrel.",
+    "wer": 0.188,
+    "extra": 1,
+    "speech": [
+     0.0,
+     5.3
+    ],
+    "rate": 16.0,
+    "mots": [
+     [
+      "This",
+      0.0,
+      0.44,
+      0.81
+     ],
+     [
+      "morning,",
+      0.44,
+      1.04,
+      0.99
+     ],
+     [
+      "Brent",
+      1.38,
+      1.48,
+      0.99
+     ],
+     [
+      "is",
+      1.48,
+      1.76,
+      1.0
+     ],
+     [
+      "up",
+      1.76,
+      1.92,
+      1.0
+     ],
+     [
+      "about",
+      1.92,
+      2.24,
+      0.98
+     ],
+     [
+      "2%,",
+      2.24,
+      3.34,
+      0.72
+     ],
+     [
+      "close",
+      3.34,
+      3.64,
+      0.99
+     ],
+     [
+      "to",
+      3.64,
+      3.88,
+      1.0
+     ],
+     [
+      "$88",
+      3.88,
+      4.28,
+      0.91
+     ],
+     [
+      "a",
+      4.28,
+      5.04,
+      0.91
+     ],
+     [
+      "barrel.",
+      5.04,
+      5.3,
+      1.0
+     ]
+    ],
+    "clarte": 0.72,
+    "ok": false
+   },
+   "toutes": [
+    {
+     "prise": 2,
+     "file": "en-02-02-p2.wav",
+     "seconds": 4.64,
+     "compute": 30,
+     "heard": "This morning Brent is up about 2%, close to $88 a barrel.",
+     "wer": 0.188,
+     "extra": 1,
+     "speech": [
+      0.0,
+      4.34
+     ],
+     "rate": 19.6,
+     "mots": [
+      [
+       "This",
+       0.0,
+       0.5,
+       0.91
+      ],
+      [
+       "morning",
+       0.5,
+       0.84,
+       1.0
+      ],
+      [
+       "Brent",
+       0.84,
+       1.1,
+       0.89
+      ],
+      [
+       "is",
+       1.1,
+       1.28,
+       1.0
+      ],
+      [
+       "up",
+       1.28,
+       1.42,
+       1.0
+      ],
+      [
+       "about",
+       1.42,
+       1.72,
+       0.98
+      ],
+      [
+       "2%,",
+       1.72,
+       2.64,
+       0.65
+      ],
+      [
+       "close",
+       2.64,
+       2.96,
+       0.99
+      ],
+      [
+       "to",
+       2.96,
+       3.22,
+       1.0
+      ],
+      [
+       "$88",
+       3.22,
+       3.56,
+       0.86
+      ],
+      [
+       "a",
+       3.56,
+       4.12,
+       0.9
+      ],
+      [
+       "barrel.",
+       4.12,
+       4.34,
+       1.0
+      ]
+     ],
+     "clarte": 0.65,
+     "ok": false
+    },
+    {
+     "prise": 3,
+     "file": "en-02-02-p3.wav",
+     "seconds": 5.52,
+     "compute": 35,
+     "heard": "This morning, Brent is up about 2%, close to $88 a barrel.",
+     "wer": 0.188,
+     "extra": 1,
+     "speech": [
+      0.0,
+      5.3
+     ],
+     "rate": 16.0,
+     "mots": [
+      [
+       "This",
+       0.0,
+       0.44,
+       0.81
+      ],
+      [
+       "morning,",
+       0.44,
+       1.04,
+       0.99
+      ],
+      [
+       "Brent",
+       1.38,
+       1.48,
+       0.99
+      ],
+      [
+       "is",
+       1.48,
+       1.76,
+       1.0
+      ],
+      [
+       "up",
+       1.76,
+       1.92,
+       1.0
+      ],
+      [
+       "about",
+       1.92,
+       2.24,
+       0.98
+      ],
+      [
+       "2%,",
+       2.24,
+       3.34,
+       0.72
+      ],
+      [
+       "close",
+       3.34,
+       3.64,
+       0.99
+      ],
+      [
+       "to",
+       3.64,
+       3.88,
+       1.0
+      ],
+      [
+       "$88",
+       3.88,
+       4.28,
+       0.91
+      ],
+      [
+       "a",
+       4.28,
+       5.04,
+       0.91
+      ],
+      [
+       "barrel.",
+       5.04,
+       5.3,
+       1.0
+      ]
+     ],
+     "clarte": 0.72,
+     "ok": false
+    },
+    {
+     "prise": 4,
+     "file": "en-02-02-p4.wav",
+     "seconds": 4.64,
+     "compute": 29,
+     "heard": "This morning, Brent is up about 2%, close to $88 a barrel.",
+     "wer": 0.188,
+     "extra": 1,
+     "speech": [
+      0.0,
+      4.44
+     ],
+     "rate": 19.1,
+     "mots": [
+      [
+       "This",
+       0.0,
+       0.58,
+       0.9
+      ],
+      [
+       "morning,",
+       0.58,
+       0.98,
+       0.99
+      ],
+      [
+       "Brent",
+       1.2,
+       1.28,
+       0.99
+      ],
+      [
+       "is",
+       1.28,
+       1.48,
+       1.0
+      ],
+      [
+       "up",
+       1.48,
+       1.62,
+       1.0
+      ],
+      [
+       "about",
+       1.62,
+       1.88,
+       0.98
+      ],
+      [
+       "2%,",
+       1.88,
+       2.78,
+       0.63
+      ],
+      [
+       "close",
+       2.78,
+       3.06,
+       0.99
+      ],
+      [
+       "to",
+       3.06,
+       3.3,
+       1.0
+      ],
+      [
+       "$88",
+       3.3,
+       3.68,
+       0.9
+      ],
+      [
+       "a",
+       3.68,
+       4.24,
+       0.93
+      ],
+      [
+       "barrel.",
+       4.24,
+       4.44,
+       1.0
+      ]
+     ],
+     "clarte": 0.63,
+     "ok": false
+    },
+    {
+     "prise": 5,
+     "file": "en-02-02-p5.wav",
+     "seconds": 5.36,
+     "compute": 33,
+     "heard": "This morning Brent is up about 2%, close to $88 a barrel.",
+     "wer": 0.188,
+     "extra": 1,
+     "speech": [
+      0.0,
+      5.2
+     ],
+     "rate": 16.3,
+     "mots": [
+      [
+       "This",
+       0.0,
+       0.44,
+       0.88
+      ],
+      [
+       "morning",
+       0.44,
+       0.92,
+       0.99
+      ],
+      [
+       "Brent",
+       0.92,
+       1.26,
+       0.76
+      ],
+      [
+       "is",
+       1.26,
+       1.56,
+       1.0
+      ],
+      [
+       "up",
+       1.56,
+       1.76,
+       1.0
+      ],
+      [
+       "about",
+       1.76,
+       2.12,
+       0.99
+      ],
+      [
+       "2%,",
+       2.12,
+       3.26,
+       0.67
+      ],
+      [
+       "close",
+       3.26,
+       3.62,
+       0.99
+      ],
+      [
+       "to",
+       3.62,
+       3.88,
+       1.0
+      ],
+      [
+       "$88",
+       3.88,
+       4.2,
+       0.88
+      ],
+      [
+       "a",
+       4.2,
+       4.92,
+       0.88
+      ],
+      [
+       "barrel.",
+       4.92,
+       5.2,
+       1.0
+      ]
+     ],
+     "clarte": 0.67,
+     "ok": false
+    },
+    {
+     "prise": 1,
+     "file": "en-02-02-p1.wav",
+     "seconds": 4.64,
+     "compute": 30,
+     "heard": "This morning Brent is up about 2%, close to $88 a barrel.",
+     "wer": 0.188,
+     "extra": 1,
+     "speech": [
+      0.0,
+      4.44
+     ],
+     "rate": 19.1,
+     "mots": [
+      [
+       "This",
+       0.0,
+       0.5,
+       0.88
+      ],
+      [
+       "morning",
+       0.5,
+       0.9,
+       1.0
+      ],
+      [
+       "Brent",
+       0.9,
+       1.18,
+       0.78
+      ],
+      [
+       "is",
+       1.18,
+       1.4,
+       0.99
+      ],
+      [
+       "up",
+       1.4,
+       1.58,
+       1.0
+      ],
+      [
+       "about",
+       1.58,
+       1.88,
+       0.98
+      ],
+      [
+       "2%,",
+       1.88,
+       2.84,
+       0.56
+      ],
+      [
+       "close",
+       2.84,
+       3.08,
+       1.0
+      ],
+      [
+       "to",
+       3.08,
+       3.32,
+       1.0
+      ],
+      [
+       "$88",
+       3.32,
+       3.66,
+       0.87
+      ],
+      [
+       "a",
+       3.66,
+       4.24,
+       0.9
+      ],
+      [
+       "barrel.",
+       4.24,
+       4.44,
+       1.0
+      ]
+     ],
+     "clarte": 0.56,
+     "ok": false
+    }
+   ]
+  },
+  "03-00": {
+   "id": "03-00",
+   "bloc": 3,
+   "ton": "net",
+   "text": "Wall Street bounces back after five straight declines for the Dow: the S and P five hundred gained one point two per cent.",
+   "tts": "Wall Street bounces back after five straight declines for the Dow: the S and P five hundred gained one point two per cent.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "en-03-00-p1.wav",
+    "seconds": 7.68,
+    "compute": 47,
+    "heard": "Wall Street bounces back after five straight declines for the Dow. The S&P 500 gained 1.2 percent.",
+    "wer": 0.13,
+    "extra": 1,
+    "speech": [
+     0.0,
+     7.58
+    ],
+    "rate": 16.1,
+    "mots": [
+     [
+      "Wall",
+      0.0,
+      0.52,
+      0.9
+     ],
+     [
+      "Street",
+      0.52,
+      0.76,
+      0.97
+     ],
+     [
+      "bounces",
+      0.76,
+      1.2,
+      0.98
+     ],
+     [
+      "back",
+      1.2,
+      1.6,
+      1.0
+     ],
+     [
+      "after",
+      1.6,
+      1.96,
+      1.0
+     ],
+     [
+      "five",
+      1.96,
+      2.42,
+      0.83
+     ],
+     [
+      "straight",
+      2.42,
+      2.7,
+      1.0
+     ],
+     [
+      "declines",
+      2.7,
+      3.26,
+      1.0
+     ],
+     [
+      "for",
+      3.26,
+      3.44,
+      0.99
+     ],
+     [
+      "the",
+      3.44,
+      3.64,
+      0.98
+     ],
+     [
+      "Dow.",
+      3.64,
+      3.88,
+      0.97
+     ],
+     [
+      "The",
+      4.28,
+      4.58,
+      0.98
+     ],
+     [
+      "S",
+      4.58,
+      4.78,
+      0.99
+     ],
+     [
+      "&P",
+      4.78,
+      5.34,
+      0.95
+     ],
+     [
+      "500",
+      5.34,
+      5.82,
+      0.98
+     ],
+     [
+      "gained",
+      5.82,
+      6.18,
+      1.0
+     ],
+     [
+      "1",
+      6.18,
+      6.62,
+      0.98
+     ],
+     [
+      ".2",
+      6.62,
+      7.14,
+      1.0
+     ],
+     [
+      "percent.",
+      7.14,
+      7.58,
+      0.47
+     ]
+    ],
+    "clarte": 0.47,
+    "ok": false
+   },
+   "toutes": [
+    {
+     "prise": 2,
+     "file": "en-03-00-p2.wav",
+     "seconds": 7.2,
+     "compute": 44,
+     "heard": "Wall Street bounces back after five straight declines for the Dow, the S&P 500 gained 1.2%.",
+     "wer": 0.13,
+     "extra": 1,
+     "speech": [
+      0.0,
+      7.0
+     ],
+     "rate": 17.4,
+     "mots": [
+      [
+       "Wall",
+       0.0,
+       0.46,
+       0.83
+      ],
+      [
+       "Street",
+       0.46,
+       0.68,
+       0.95
+      ],
+      [
+       "bounces",
+       0.68,
+       1.12,
+       0.97
+      ],
+      [
+       "back",
+       1.12,
+       1.52,
+       1.0
+      ],
+      [
+       "after",
+       1.52,
+       1.9,
+       0.95
+      ],
+      [
+       "five",
+       1.9,
+       2.3,
+       0.76
+      ],
+      [
+       "straight",
+       2.3,
+       2.56,
+       1.0
+      ],
+      [
+       "declines",
+       2.56,
+       3.08,
+       1.0
+      ],
+      [
+       "for",
+       3.08,
+       3.26,
+       0.86
+      ],
+      [
+       "the",
+       3.26,
+       3.46,
+       0.98
+      ],
+      [
+       "Dow,",
+       3.46,
+       3.66,
+       0.93
+      ],
+      [
+       "the",
+       4.02,
+       4.28,
+       0.98
+      ],
+      [
+       "S",
+       4.28,
+       4.44,
+       0.98
+      ],
+      [
+       "&P",
+       4.44,
+       4.84,
+       0.98
+      ],
+      [
+       "500",
+       4.84,
+       5.32,
+       0.99
+      ],
+      [
+       "gained",
+       5.32,
+       5.68,
+       1.0
+      ],
+      [
+       "1",
+       5.68,
+       6.1,
+       0.97
+      ],
+      [
+       ".2%.",
+       6.1,
+       7.0,
+       0.86
+      ]
+     ],
+     "clarte": 0.76,
+     "ok": false
+    },
+    {
+     "prise": 3,
+     "file": "en-03-00-p3.wav",
+     "seconds": 7.52,
+     "compute": 46,
+     "heard": "Wall Street bounces back after five straight declines for the Dow. The S&P 500 gained 1.2%.",
+     "wer": 0.13,
+     "extra": 1,
+     "speech": [
+      0.0,
+      7.5
+     ],
+     "rate": 16.3,
+     "mots": [
+      [
+       "Wall",
+       0.0,
+       0.68,
+       0.87
+      ],
+      [
+       "Street",
+       0.68,
+       0.88,
+       0.93
+      ],
+      [
+       "bounces",
+       0.88,
+       1.32,
+       0.98
+      ],
+      [
+       "back",
+       1.32,
+       1.74,
+       1.0
+      ],
+      [
+       "after",
+       1.74,
+       2.12,
+       0.91
+      ],
+      [
+       "five",
+       2.12,
+       2.56,
+       0.7
+      ],
+      [
+       "straight",
+       2.56,
+       2.82,
+       1.0
+      ],
+      [
+       "declines",
+       2.82,
+       3.34,
+       1.0
+      ],
+      [
+       "for",
+       3.34,
+       3.54,
+       0.99
+      ],
+      [
+       "the",
+       3.54,
+       3.72,
+       0.98
+      ],
+      [
+       "Dow.",
+       3.72,
+       3.94,
+       0.95
+      ],
+      [
+       "The",
+       4.36,
+       4.62,
+       0.98
+      ],
+      [
+       "S",
+       4.62,
+       4.78,
+       0.99
+      ],
+      [
+       "&P",
+       4.78,
+       5.18,
+       0.99
+      ],
+      [
+       "500",
+       5.18,
+       5.7,
+       0.98
+      ],
+      [
+       "gained",
+       5.7,
+       6.04,
+       1.0
+      ],
+      [
+       "1",
+       6.04,
+       6.52,
+       0.98
+      ],
+      [
+       ".2%.",
+       6.52,
+       7.5,
+       0.84
+      ]
+     ],
+     "clarte": 0.7,
+     "ok": false
+    },
+    {
+     "prise": 4,
+     "file": "en-03-00-p4.wav",
+     "seconds": 7.28,
+     "compute": 44,
+     "heard": "Wall Street bounces back after five straight declines for the Dow, the S&P 500 gained 1.2%.",
+     "wer": 0.13,
+     "extra": 1,
+     "speech": [
+      0.0,
+      7.18
+     ],
+     "rate": 17.0,
+     "mots": [
+      [
+       "Wall",
+       0.0,
+       0.62,
+       0.94
+      ],
+      [
+       "Street",
+       0.62,
+       0.8,
+       0.95
+      ],
+      [
+       "bounces",
+       0.8,
+       1.2,
+       0.98
+      ],
+      [
+       "back",
+       1.2,
+       1.58,
+       1.0
+      ],
+      [
+       "after",
+       1.58,
+       1.94,
+       0.98
+      ],
+      [
+       "five",
+       1.94,
+       2.36,
+       0.76
+      ],
+      [
+       "straight",
+       2.36,
+       2.6,
+       1.0
+      ],
+      [
+       "declines",
+       2.6,
+       3.12,
+       1.0
+      ],
+      [
+       "for",
+       3.12,
+       3.32,
+       0.95
+      ],
+      [
+       "the",
+       3.32,
+       3.52,
+       0.98
+      ],
+      [
+       "Dow,",
+       3.52,
+       3.72,
+       0.94
+      ],
+      [
+       "the",
+       4.08,
+       4.32,
+       0.98
+      ],
+      [
+       "S",
+       4.32,
+       4.46,
+       0.99
+      ],
+      [
+       "&P",
+       4.46,
+       4.86,
+       0.99
+      ],
+      [
+       "500",
+       4.86,
+       5.46,
+       0.99
+      ],
+      [
+       "gained",
+       5.46,
+       5.96,
+       0.95
+      ],
+      [
+       "1",
+       5.96,
+       6.34,
+       0.98
+      ],
+      [
+       ".2%.",
+       6.34,
+       7.18,
+       0.85
+      ]
+     ],
+     "clarte": 0.76,
+     "ok": false
+    },
+    {
+     "prise": 5,
+     "file": "en-03-00-p5.wav",
+     "seconds": 7.44,
+     "compute": 45,
+     "heard": "Wall Street bounces back after five straight declines for the Dow. The S&P 500 gained 1.2%.",
+     "wer": 0.13,
+     "extra": 1,
+     "speech": [
+      0.0,
+      7.38
+     ],
+     "rate": 16.5,
+     "mots": [
+      [
+       "Wall",
+       0.0,
+       0.56,
+       0.88
+      ],
+      [
+       "Street",
+       0.56,
+       0.82,
+       0.95
+      ],
+      [
+       "bounces",
+       0.82,
+       1.24,
+       0.98
+      ],
+      [
+       "back",
+       1.24,
+       1.66,
+       1.0
+      ],
+      [
+       "after",
+       1.66,
+       2.02,
+       0.99
+      ],
+      [
+       "five",
+       2.02,
+       2.46,
+       0.78
+      ],
+      [
+       "straight",
+       2.46,
+       2.74,
+       1.0
+      ],
+      [
+       "declines",
+       2.74,
+       3.28,
+       1.0
+      ],
+      [
+       "for",
+       3.28,
+       3.48,
+       0.99
+      ],
+      [
+       "the",
+       3.48,
+       3.66,
+       0.98
+      ],
+      [
+       "Dow.",
+       3.66,
+       3.88,
+       0.95
+      ],
+      [
+       "The",
+       4.28,
+       4.56,
+       0.98
+      ],
+      [
+       "S",
+       4.56,
+       4.72,
+       0.99
+      ],
+      [
+       "&P",
+       4.72,
+       5.14,
+       0.99
+      ],
+      [
+       "500",
+       5.14,
+       5.62,
+       0.98
+      ],
+      [
+       "gained",
+       5.62,
+       5.98,
+       1.0
+      ],
+      [
+       "1",
+       5.98,
+       6.42,
+       0.98
+      ],
+      [
+       ".2%.",
+       6.42,
+       7.38,
+       0.86
+      ]
+     ],
+     "clarte": 0.78,
+     "ok": false
+    },
+    {
+     "prise": 1,
+     "file": "en-03-00-p1.wav",
+     "seconds": 7.68,
+     "compute": 47,
+     "heard": "Wall Street bounces back after five straight declines for the Dow. The S&P 500 gained 1.2 percent.",
+     "wer": 0.13,
+     "extra": 1,
+     "speech": [
+      0.0,
+      7.58
+     ],
+     "rate": 16.1,
+     "mots": [
+      [
+       "Wall",
+       0.0,
+       0.52,
+       0.9
+      ],
+      [
+       "Street",
+       0.52,
+       0.76,
+       0.97
+      ],
+      [
+       "bounces",
+       0.76,
+       1.2,
+       0.98
+      ],
+      [
+       "back",
+       1.2,
+       1.6,
+       1.0
+      ],
+      [
+       "after",
+       1.6,
+       1.96,
+       1.0
+      ],
+      [
+       "five",
+       1.96,
+       2.42,
+       0.83
+      ],
+      [
+       "straight",
+       2.42,
+       2.7,
+       1.0
+      ],
+      [
+       "declines",
+       2.7,
+       3.26,
+       1.0
+      ],
+      [
+       "for",
+       3.26,
+       3.44,
+       0.99
+      ],
+      [
+       "the",
+       3.44,
+       3.64,
+       0.98
+      ],
+      [
+       "Dow.",
+       3.64,
+       3.88,
+       0.97
+      ],
+      [
+       "The",
+       4.28,
+       4.58,
+       0.98
+      ],
+      [
+       "S",
+       4.58,
+       4.78,
+       0.99
+      ],
+      [
+       "&P",
+       4.78,
+       5.34,
+       0.95
+      ],
+      [
+       "500",
+       5.34,
+       5.82,
+       0.98
+      ],
+      [
+       "gained",
+       5.82,
+       6.18,
+       1.0
+      ],
+      [
+       "1",
+       6.18,
+       6.62,
+       0.98
+      ],
+      [
+       ".2",
+       6.62,
+       7.14,
+       1.0
+      ],
+      [
+       "percent.",
+       7.14,
+       7.58,
+       0.47
+      ]
+     ],
+     "clarte": 0.47,
+     "ok": false
+    }
+   ]
+  },
+  "03-01": {
+   "id": "03-01",
+   "bloc": 3,
+   "ton": "net",
+   "text": "Chipmakers led the way: Micron jumped nearly eight per cent after an eight and a half billion dollar deal with Apple.",
+   "tts": "Chipmakers led the way: Micron jumped nearly eight per cent after an eight and a half billion dollar deal with Apple.",
+   "gen": {},
+   "prise": {
+    "prise": 2,
+    "file": "en-03-01-p2.wav",
+    "seconds": 7.44,
+    "compute": 45,
+    "heard": "Chipmakers led the way. Micron jumped nearly 8% after an $8.5 billion deal with Apple.",
+    "wer": 0.286,
+    "extra": 3,
+    "speech": [
+     0.0,
+     7.3
+    ],
+    "rate": 16.0,
+    "mots": [
+     [
+      "Chipmakers",
+      0.0,
+      0.86,
+      0.79
+     ],
+     [
+      "led",
+      0.86,
+      1.1,
+      0.89
+     ],
+     [
+      "the",
+      1.1,
+      1.34,
+      1.0
+     ],
+     [
+      "way.",
+      1.34,
+      1.96,
+      1.0
+     ],
+     [
+      "Micron",
+      2.46,
+      2.8,
+      0.99
+     ],
+     [
+      "jumped",
+      2.8,
+      3.14,
+      1.0
+     ],
+     [
+      "nearly",
+      3.14,
+      3.5,
+      1.0
+     ],
+     [
+      "8",
+      3.5,
+      3.9,
+      0.86
+     ],
+     [
+      "%",
+      3.9,
+      4.38,
+      0.81
+     ],
+     [
+      "after",
+      4.38,
+      4.7,
+      0.99
+     ],
+     [
+      "an",
+      4.7,
+      5.0,
+      0.98
+     ],
+     [
+      "$8",
+      5.0,
+      5.22,
+      0.76
+     ],
+     [
+      ".5",
+      5.22,
+      5.66,
+      0.96
+     ],
+     [
+      "billion",
+      5.66,
+      6.36,
+      0.92
+     ],
+     [
+      "deal",
+      6.36,
+      6.74,
+      0.91
+     ],
+     [
+      "with",
+      6.74,
+      7.0,
+      1.0
+     ],
+     [
+      "Apple.",
+      7.0,
+      7.3,
+      1.0
+     ]
+    ],
+    "clarte": 0.76,
+    "ok": false
+   },
+   "toutes": [
+    {
+     "prise": 2,
+     "file": "en-03-01-p2.wav",
+     "seconds": 7.44,
+     "compute": 45,
+     "heard": "Chipmakers led the way. Micron jumped nearly 8% after an $8.5 billion deal with Apple.",
+     "wer": 0.286,
+     "extra": 3,
+     "speech": [
+      0.0,
+      7.3
+     ],
+     "rate": 16.0,
+     "mots": [
+      [
+       "Chipmakers",
+       0.0,
+       0.86,
+       0.79
+      ],
+      [
+       "led",
+       0.86,
+       1.1,
+       0.89
+      ],
+      [
+       "the",
+       1.1,
+       1.34,
+       1.0
+      ],
+      [
+       "way.",
+       1.34,
+       1.96,
+       1.0
+      ],
+      [
+       "Micron",
+       2.46,
+       2.8,
+       0.99
+      ],
+      [
+       "jumped",
+       2.8,
+       3.14,
+       1.0
+      ],
+      [
+       "nearly",
+       3.14,
+       3.5,
+       1.0
+      ],
+      [
+       "8",
+       3.5,
+       3.9,
+       0.86
+      ],
+      [
+       "%",
+       3.9,
+       4.38,
+       0.81
+      ],
+      [
+       "after",
+       4.38,
+       4.7,
+       0.99
+      ],
+      [
+       "an",
+       4.7,
+       5.0,
+       0.98
+      ],
+      [
+       "$8",
+       5.0,
+       5.22,
+       0.76
+      ],
+      [
+       ".5",
+       5.22,
+       5.66,
+       0.96
+      ],
+      [
+       "billion",
+       5.66,
+       6.36,
+       0.92
+      ],
+      [
+       "deal",
+       6.36,
+       6.74,
+       0.91
+      ],
+      [
+       "with",
+       6.74,
+       7.0,
+       1.0
+      ],
+      [
+       "Apple.",
+       7.0,
+       7.3,
+       1.0
+      ]
+     ],
+     "clarte": 0.76,
+     "ok": false
+    },
+    {
+     "prise": 3,
+     "file": "en-03-01-p3.wav",
+     "seconds": 6.48,
+     "compute": 39,
+     "heard": "Chipmakers led the way. Micron jumped nearly 8% after an $8.5 billion deal with Apple.",
+     "wer": 0.286,
+     "extra": 3,
+     "speech": [
+      0.0,
+      6.36
+     ],
+     "rate": 18.4,
+     "mots": [
+      [
+       "Chipmakers",
+       0.0,
+       0.78,
+       0.89
+      ],
+      [
+       "led",
+       0.78,
+       1.04,
+       0.88
+      ],
+      [
+       "the",
+       1.04,
+       1.26,
+       1.0
+      ],
+      [
+       "way.",
+       1.26,
+       1.58,
+       1.0
+      ],
+      [
+       "Micron",
+       2.0,
+       2.26,
+       0.99
+      ],
+      [
+       "jumped",
+       2.26,
+       2.58,
+       1.0
+      ],
+      [
+       "nearly",
+       2.58,
+       2.98,
+       1.0
+      ],
+      [
+       "8",
+       2.98,
+       3.3,
+       0.83
+      ],
+      [
+       "%",
+       3.3,
+       3.72,
+       0.79
+      ],
+      [
+       "after",
+       3.72,
+       4.0,
+       0.99
+      ],
+      [
+       "an",
+       4.0,
+       4.26,
+       0.99
+      ],
+      [
+       "$8",
+       4.26,
+       4.42,
+       0.75
+      ],
+      [
+       ".5",
+       4.42,
+       4.8,
+       0.97
+      ],
+      [
+       "billion",
+       4.8,
+       5.46,
+       0.94
+      ],
+      [
+       "deal",
+       5.46,
+       5.82,
+       0.9
+      ],
+      [
+       "with",
+       5.82,
+       6.08,
+       1.0
+      ],
+      [
+       "Apple.",
+       6.08,
+       6.36,
+       1.0
+      ]
+     ],
+     "clarte": 0.75,
+     "ok": false
+    },
+    {
+     "prise": 4,
+     "file": "en-03-01-p4.wav",
+     "seconds": 6.8,
+     "compute": 41,
+     "heard": "Chipmakers led the way. Micron jumped nearly 8% after an $8.5 billion deal with Apple.",
+     "wer": 0.286,
+     "extra": 3,
+     "speech": [
+      0.0,
+      6.72
+     ],
+     "rate": 17.4,
+     "mots": [
+      [
+       "Chipmakers",
+       0.0,
+       0.76,
+       0.87
+      ],
+      [
+       "led",
+       0.76,
+       1.02,
+       0.89
+      ],
+      [
+       "the",
+       1.02,
+       1.26,
+       1.0
+      ],
+      [
+       "way.",
+       1.26,
+       1.62,
+       1.0
+      ],
+      [
+       "Micron",
+       2.12,
+       2.44,
+       0.99
+      ],
+      [
+       "jumped",
+       2.44,
+       2.78,
+       1.0
+      ],
+      [
+       "nearly",
+       2.78,
+       3.2,
+       1.0
+      ],
+      [
+       "8",
+       3.2,
+       3.52,
+       0.83
+      ],
+      [
+       "%",
+       3.52,
+       3.98,
+       0.79
+      ],
+      [
+       "after",
+       3.98,
+       4.3,
+       0.99
+      ],
+      [
+       "an",
+       4.3,
+       4.56,
+       0.99
+      ],
+      [
+       "$8",
+       4.56,
+       4.76,
+       0.77
+      ],
+      [
+       ".5",
+       4.76,
+       5.18,
+       0.97
+      ],
+      [
+       "billion",
+       5.18,
+       5.86,
+       0.95
+      ],
+      [
+       "deal",
+       5.86,
+       6.22,
+       0.87
+      ],
+      [
+       "with",
+       6.22,
+       6.48,
+       1.0
+      ],
+      [
+       "Apple.",
+       6.48,
+       6.72,
+       1.0
+      ]
+     ],
+     "clarte": 0.77,
+     "ok": false
+    },
+    {
+     "prise": 5,
+     "file": "en-03-01-p5.wav",
+     "seconds": 6.72,
+     "compute": 40,
+     "heard": "Chipmakers led the way. Micron jumped nearly 8% after an $8.5 billion deal with Apple.",
+     "wer": 0.286,
+     "extra": 3,
+     "speech": [
+      0.0,
+      6.58
+     ],
+     "rate": 17.8,
+     "mots": [
+      [
+       "Chipmakers",
+       0.0,
+       0.7,
+       0.88
+      ],
+      [
+       "led",
+       0.7,
+       1.0,
+       0.86
+      ],
+      [
+       "the",
+       1.0,
+       1.24,
+       1.0
+      ],
+      [
+       "way.",
+       1.24,
+       1.6,
+       1.0
+      ],
+      [
+       "Micron",
+       2.12,
+       2.42,
+       0.99
+      ],
+      [
+       "jumped",
+       2.42,
+       2.78,
+       1.0
+      ],
+      [
+       "nearly",
+       2.78,
+       3.14,
+       1.0
+      ],
+      [
+       "8",
+       3.14,
+       3.44,
+       0.85
+      ],
+      [
+       "%",
+       3.44,
+       3.84,
+       0.8
+      ],
+      [
+       "after",
+       3.84,
+       4.16,
+       0.99
+      ],
+      [
+       "an",
+       4.16,
+       4.4,
+       0.99
+      ],
+      [
+       "$8",
+       4.4,
+       4.56,
+       0.79
+      ],
+      [
+       ".5",
+       4.56,
+       4.94,
+       0.97
+      ],
+      [
+       "billion",
+       4.94,
+       5.6,
+       0.94
+      ],
+      [
+       "deal",
+       5.6,
+       6.0,
+       0.91
+      ],
+      [
+       "with",
+       6.0,
+       6.28,
+       1.0
+      ],
+      [
+       "Apple.",
+       6.28,
+       6.58,
+       1.0
+      ]
+     ],
+     "clarte": 0.79,
+     "ok": false
+    },
+    {
+     "prise": 1,
+     "file": "en-03-01-p1.wav",
+     "seconds": 7.04,
+     "compute": 43,
+     "heard": "Chipmakers led the way. Micron jumped nearly 8% after an $8.5 billion deal with Apple.",
+     "wer": 0.286,
+     "extra": 3,
+     "speech": [
+      0.0,
+      6.96
+     ],
+     "rate": 16.8,
+     "mots": [
+      [
+       "Chipmakers",
+       0.0,
+       0.84,
+       0.87
+      ],
+      [
+       "led",
+       0.84,
+       1.12,
+       0.9
+      ],
+      [
+       "the",
+       1.12,
+       1.34,
+       1.0
+      ],
+      [
+       "way.",
+       1.34,
+       1.76,
+       1.0
+      ],
+      [
+       "Micron",
+       2.22,
+       2.54,
+       0.99
+      ],
+      [
+       "jumped",
+       2.54,
+       2.88,
+       1.0
+      ],
+      [
+       "nearly",
+       2.88,
+       3.24,
+       1.0
+      ],
+      [
+       "8",
+       3.24,
+       3.6,
+       0.84
+      ],
+      [
+       "%",
+       3.6,
+       4.18,
+       0.81
+      ],
+      [
+       "after",
+       4.18,
+       4.6,
+       0.99
+      ],
+      [
+       "an",
+       4.6,
+       4.88,
+       0.99
+      ],
+      [
+       "$8",
+       4.88,
+       5.04,
+       0.78
+      ],
+      [
+       ".5",
+       5.04,
+       5.46,
+       0.97
+      ],
+      [
+       "billion",
+       5.46,
+       6.08,
+       0.93
+      ],
+      [
+       "deal",
+       6.08,
+       6.48,
+       0.93
+      ],
+      [
+       "with",
+       6.48,
+       6.74,
+       1.0
+      ],
+      [
+       "Apple.",
+       6.74,
+       6.96,
+       1.0
+      ]
+     ],
+     "clarte": 0.78,
+     "ok": false
+    }
+   ]
+  },
+  "04-00": {
+   "id": "04-00",
+   "bloc": 4,
+   "ton": "net",
+   "text": "Europe, on the other hand, fell: the CAC forty lost one point four per cent, its fifth drop in a row, and luxury stocks hit a four-year low.",
+   "tts": "Europe, on the other hand, fell: the CAC forty lost one point four per cent, its fifth drop in a row, and luxury stocks hit a four-year low.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "en-04-00-p1.wav",
+    "seconds": 8.88,
+    "compute": 53,
+    "heard": "Europe, on the other hand, fell. The CAC 40 lost 1.4%, its fifth drop in a row, and luxury stocks hit a four-year low.",
+    "wer": 0.069,
+    "extra": 1,
+    "speech": [
+     0.0,
+     8.68
+    ],
+    "rate": 16.1,
+    "mots": [
+     [
+      "Europe,",
+      0.0,
+      0.52,
+      0.97
+     ],
+     [
+      "on",
+      0.56,
+      0.82,
+      1.0
+     ],
+     [
+      "the",
+      0.82,
+      0.94,
+      1.0
+     ],
+     [
+      "other",
+      0.94,
+      1.14,
+      1.0
+     ],
+     [
+      "hand,",
+      1.14,
+      1.4,
+      1.0
+     ],
+     [
+      "fell.",
+      1.62,
+      1.82,
+      1.0
+     ],
+     [
+      "The",
+      2.12,
+      2.3,
+      0.99
+     ],
+     [
+      "CAC",
+      2.3,
+      2.54,
+      0.92
+     ],
+     [
+      "40",
+      2.54,
+      2.84,
+      0.81
+     ],
+     [
+      "lost",
+      2.84,
+      3.22,
+      0.99
+     ],
+     [
+      "1",
+      3.22,
+      3.6,
+      0.99
+     ],
+     [
+      ".4%,",
+      3.6,
+      4.68,
+      0.85
+     ],
+     [
+      "its",
+      4.68,
+      5.1,
+      0.94
+     ],
+     [
+      "fifth",
+      5.1,
+      5.38,
+      0.84
+     ],
+     [
+      "drop",
+      5.38,
+      5.68,
+      1.0
+     ],
+     [
+      "in",
+      5.68,
+      5.94,
+      1.0
+     ],
+     [
+      "a",
+      5.94,
+      6.02,
+      1.0
+     ],
+     [
+      "row,",
+      6.02,
+      6.26,
+      1.0
+     ],
+     [
+      "and",
+      6.64,
+      6.72,
+      1.0
+     ],
+     [
+      "luxury",
+      6.72,
+      7.18,
+      0.89
+     ],
+     [
+      "stocks",
+      7.18,
+      7.58,
+      1.0
+     ],
+     [
+      "hit",
+      7.58,
+      7.76,
+      1.0
+     ],
+     [
+      "a",
+      7.76,
+      7.96,
+      1.0
+     ],
+     [
+      "four",
+      7.96,
+      8.2,
+      0.86
+     ],
+     [
+      "-year",
+      8.2,
+      8.38,
+      0.93
+     ],
+     [
+      "low.",
+      8.38,
+      8.68,
+      0.99
+     ]
+    ],
+    "clarte": 0.81,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "en-04-00-p1.wav",
+     "seconds": 8.88,
+     "compute": 53,
+     "heard": "Europe, on the other hand, fell. The CAC 40 lost 1.4%, its fifth drop in a row, and luxury stocks hit a four-year low.",
+     "wer": 0.069,
+     "extra": 1,
+     "speech": [
+      0.0,
+      8.68
+     ],
+     "rate": 16.1,
+     "mots": [
+      [
+       "Europe,",
+       0.0,
+       0.52,
+       0.97
+      ],
+      [
+       "on",
+       0.56,
+       0.82,
+       1.0
+      ],
+      [
+       "the",
+       0.82,
+       0.94,
+       1.0
+      ],
+      [
+       "other",
+       0.94,
+       1.14,
+       1.0
+      ],
+      [
+       "hand,",
+       1.14,
+       1.4,
+       1.0
+      ],
+      [
+       "fell.",
+       1.62,
+       1.82,
+       1.0
+      ],
+      [
+       "The",
+       2.12,
+       2.3,
+       0.99
+      ],
+      [
+       "CAC",
+       2.3,
+       2.54,
+       0.92
+      ],
+      [
+       "40",
+       2.54,
+       2.84,
+       0.81
+      ],
+      [
+       "lost",
+       2.84,
+       3.22,
+       0.99
+      ],
+      [
+       "1",
+       3.22,
+       3.6,
+       0.99
+      ],
+      [
+       ".4%,",
+       3.6,
+       4.68,
+       0.85
+      ],
+      [
+       "its",
+       4.68,
+       5.1,
+       0.94
+      ],
+      [
+       "fifth",
+       5.1,
+       5.38,
+       0.84
+      ],
+      [
+       "drop",
+       5.38,
+       5.68,
+       1.0
+      ],
+      [
+       "in",
+       5.68,
+       5.94,
+       1.0
+      ],
+      [
+       "a",
+       5.94,
+       6.02,
+       1.0
+      ],
+      [
+       "row,",
+       6.02,
+       6.26,
+       1.0
+      ],
+      [
+       "and",
+       6.64,
+       6.72,
+       1.0
+      ],
+      [
+       "luxury",
+       6.72,
+       7.18,
+       0.89
+      ],
+      [
+       "stocks",
+       7.18,
+       7.58,
+       1.0
+      ],
+      [
+       "hit",
+       7.58,
+       7.76,
+       1.0
+      ],
+      [
+       "a",
+       7.76,
+       7.96,
+       1.0
+      ],
+      [
+       "four",
+       7.96,
+       8.2,
+       0.86
+      ],
+      [
+       "-year",
+       8.2,
+       8.38,
+       0.93
+      ],
+      [
+       "low.",
+       8.38,
+       8.68,
+       0.99
+      ]
+     ],
+     "clarte": 0.81,
+     "ok": true
+    }
+   ]
+  },
+  "04-01": {
+   "id": "04-01",
+   "bloc": 4,
+   "ton": "net",
+   "text": "Overnight, Asia followed Wall Street, led by Tokyo and Taiwan, with gains of around three per cent or more.",
+   "tts": "Overnight, Asia followed Wall Street, led by Tokyo and Taiwan, with gains of around three per cent or more.",
+   "gen": {},
+   "prise": {
+    "prise": 2,
+    "file": "en-04-01-p2.wav",
+    "seconds": 7.44,
+    "compute": 44,
+    "heard": "Overnight, Asia followed Wall Street, led by Tokyo and Taiwan, with gains of around 3% or more.",
+    "wer": 0.105,
+    "extra": 1,
+    "speech": [
+     0.0,
+     7.34
+    ],
+    "rate": 14.6,
+    "mots": [
+     [
+      "Overnight,",
+      0.0,
+      0.98,
+      0.99
+     ],
+     [
+      "Asia",
+      1.4,
+      1.46,
+      0.99
+     ],
+     [
+      "followed",
+      1.46,
+      1.92,
+      0.99
+     ],
+     [
+      "Wall",
+      1.92,
+      2.32,
+      0.98
+     ],
+     [
+      "Street,",
+      2.32,
+      2.7,
+      0.97
+     ],
+     [
+      "led",
+      3.0,
+      3.1,
+      0.98
+     ],
+     [
+      "by",
+      3.1,
+      3.42,
+      1.0
+     ],
+     [
+      "Tokyo",
+      3.42,
+      3.86,
+      1.0
+     ],
+     [
+      "and",
+      3.86,
+      4.22,
+      0.99
+     ],
+     [
+      "Taiwan,",
+      4.22,
+      4.68,
+      1.0
+     ],
+     [
+      "with",
+      5.06,
+      5.22,
+      1.0
+     ],
+     [
+      "gains",
+      5.22,
+      5.5,
+      1.0
+     ],
+     [
+      "of",
+      5.5,
+      5.78,
+      0.99
+     ],
+     [
+      "around",
+      5.78,
+      6.04,
+      1.0
+     ],
+     [
+      "3",
+      6.04,
+      6.38,
+      0.82
+     ],
+     [
+      "%",
+      6.38,
+      6.86,
+      0.71
+     ],
+     [
+      "or",
+      6.86,
+      7.1,
+      1.0
+     ],
+     [
+      "more.",
+      7.1,
+      7.34,
+      1.0
+     ]
+    ],
+    "clarte": 0.71,
+    "ok": false
+   },
+   "toutes": [
+    {
+     "prise": 2,
+     "file": "en-04-01-p2.wav",
+     "seconds": 7.44,
+     "compute": 44,
+     "heard": "Overnight, Asia followed Wall Street, led by Tokyo and Taiwan, with gains of around 3% or more.",
+     "wer": 0.105,
+     "extra": 1,
+     "speech": [
+      0.0,
+      7.34
+     ],
+     "rate": 14.6,
+     "mots": [
+      [
+       "Overnight,",
+       0.0,
+       0.98,
+       0.99
+      ],
+      [
+       "Asia",
+       1.4,
+       1.46,
+       0.99
+      ],
+      [
+       "followed",
+       1.46,
+       1.92,
+       0.99
+      ],
+      [
+       "Wall",
+       1.92,
+       2.32,
+       0.98
+      ],
+      [
+       "Street,",
+       2.32,
+       2.7,
+       0.97
+      ],
+      [
+       "led",
+       3.0,
+       3.1,
+       0.98
+      ],
+      [
+       "by",
+       3.1,
+       3.42,
+       1.0
+      ],
+      [
+       "Tokyo",
+       3.42,
+       3.86,
+       1.0
+      ],
+      [
+       "and",
+       3.86,
+       4.22,
+       0.99
+      ],
+      [
+       "Taiwan,",
+       4.22,
+       4.68,
+       1.0
+      ],
+      [
+       "with",
+       5.06,
+       5.22,
+       1.0
+      ],
+      [
+       "gains",
+       5.22,
+       5.5,
+       1.0
+      ],
+      [
+       "of",
+       5.5,
+       5.78,
+       0.99
+      ],
+      [
+       "around",
+       5.78,
+       6.04,
+       1.0
+      ],
+      [
+       "3",
+       6.04,
+       6.38,
+       0.82
+      ],
+      [
+       "%",
+       6.38,
+       6.86,
+       0.71
+      ],
+      [
+       "or",
+       6.86,
+       7.1,
+       1.0
+      ],
+      [
+       "more.",
+       7.1,
+       7.34,
+       1.0
+      ]
+     ],
+     "clarte": 0.71,
+     "ok": false
+    },
+    {
+     "prise": 3,
+     "file": "en-04-01-p3.wav",
+     "seconds": 8.4,
+     "compute": 50,
+     "heard": "Overnight, Asia followed Wall Street, led by Tokyo and Taiwan, with gains of around 3% or more.",
+     "wer": 0.105,
+     "extra": 1,
+     "speech": [
+      0.96,
+      8.2
+     ],
+     "rate": 14.8,
+     "mots": [
+      [
+       "Overnight,",
+       0.96,
+       1.6,
+       0.97
+      ],
+      [
+       "Asia",
+       2.08,
+       2.16,
+       0.99
+      ],
+      [
+       "followed",
+       2.16,
+       2.6,
+       1.0
+      ],
+      [
+       "Wall",
+       2.6,
+       2.98,
+       0.97
+      ],
+      [
+       "Street,",
+       2.98,
+       3.34,
+       0.98
+      ],
+      [
+       "led",
+       3.58,
+       3.74,
+       0.98
+      ],
+      [
+       "by",
+       3.74,
+       4.06,
+       1.0
+      ],
+      [
+       "Tokyo",
+       4.06,
+       4.5,
+       1.0
+      ],
+      [
+       "and",
+       4.5,
+       4.82,
+       0.99
+      ],
+      [
+       "Taiwan,",
+       4.82,
+       5.28,
+       0.99
+      ],
+      [
+       "with",
+       5.74,
+       5.94,
+       1.0
+      ],
+      [
+       "gains",
+       5.94,
+       6.26,
+       1.0
+      ],
+      [
+       "of",
+       6.26,
+       6.54,
+       0.99
+      ],
+      [
+       "around",
+       6.54,
+       6.84,
+       1.0
+      ],
+      [
+       "3",
+       6.84,
+       7.22,
+       0.84
+      ],
+      [
+       "%",
+       7.22,
+       7.66,
+       0.66
+      ],
+      [
+       "or",
+       7.66,
+       7.94,
+       1.0
+      ],
+      [
+       "more.",
+       7.94,
+       8.2,
+       1.0
+      ]
+     ],
+     "clarte": 0.66,
+     "ok": false
+    },
+    {
+     "prise": 4,
+     "file": "en-04-01-p4.wav",
+     "seconds": 7.44,
+     "compute": 43,
+     "heard": "Overnight, Asia followed Wall Street, led by Tokyo and Taiwan, with gains of around 3% or more.",
+     "wer": 0.105,
+     "extra": 1,
+     "speech": [
+      0.0,
+      7.28
+     ],
+     "rate": 14.7,
+     "mots": [
+      [
+       "Overnight,",
+       0.0,
+       0.98,
+       0.98
+      ],
+      [
+       "Asia",
+       1.4,
+       1.48,
+       0.98
+      ],
+      [
+       "followed",
+       1.48,
+       1.94,
+       0.98
+      ],
+      [
+       "Wall",
+       1.94,
+       2.3,
+       0.95
+      ],
+      [
+       "Street,",
+       2.3,
+       2.68,
+       0.97
+      ],
+      [
+       "led",
+       2.96,
+       3.08,
+       0.98
+      ],
+      [
+       "by",
+       3.08,
+       3.42,
+       1.0
+      ],
+      [
+       "Tokyo",
+       3.42,
+       3.82,
+       1.0
+      ],
+      [
+       "and",
+       3.82,
+       4.14,
+       0.99
+      ],
+      [
+       "Taiwan,",
+       4.14,
+       4.6,
+       1.0
+      ],
+      [
+       "with",
+       4.96,
+       5.1,
+       1.0
+      ],
+      [
+       "gains",
+       5.1,
+       5.44,
+       1.0
+      ],
+      [
+       "of",
+       5.44,
+       5.74,
+       0.99
+      ],
+      [
+       "around",
+       5.74,
+       6.04,
+       1.0
+      ],
+      [
+       "3",
+       6.04,
+       6.36,
+       0.84
+      ],
+      [
+       "%",
+       6.36,
+       6.8,
+       0.74
+      ],
+      [
+       "or",
+       6.8,
+       7.06,
+       1.0
+      ],
+      [
+       "more.",
+       7.06,
+       7.28,
+       1.0
+      ]
+     ],
+     "clarte": 0.74,
+     "ok": false
+    },
+    {
+     "prise": 5,
+     "file": "en-04-01-p5.wav",
+     "seconds": 7.84,
+     "compute": 47,
+     "heard": "Overnight, Asia followed Wall Street, led by Tokyo and Taiwan, with gains of around 3% or more.",
+     "wer": 0.105,
+     "extra": 1,
+     "speech": [
+      0.7,
+      7.74
+     ],
+     "rate": 15.2,
+     "mots": [
+      [
+       "Overnight,",
+       0.7,
+       1.32,
+       0.98
+      ],
+      [
+       "Asia",
+       1.82,
+       1.92,
+       0.99
+      ],
+      [
+       "followed",
+       1.92,
+       2.36,
+       0.99
+      ],
+      [
+       "Wall",
+       2.36,
+       2.74,
+       0.98
+      ],
+      [
+       "Street,",
+       2.74,
+       3.14,
+       0.98
+      ],
+      [
+       "led",
+       3.56,
+       3.66,
+       0.97
+      ],
+      [
+       "by",
+       3.66,
+       3.94,
+       1.0
+      ],
+      [
+       "Tokyo",
+       3.94,
+       4.32,
+       1.0
+      ],
+      [
+       "and",
+       4.32,
+       4.58,
+       0.99
+      ],
+      [
+       "Taiwan,",
+       4.58,
+       5.04,
+       0.99
+      ],
+      [
+       "with",
+       5.52,
+       5.66,
+       1.0
+      ],
+      [
+       "gains",
+       5.66,
+       5.94,
+       1.0
+      ],
+      [
+       "of",
+       5.94,
+       6.2,
+       0.99
+      ],
+      [
+       "around",
+       6.2,
+       6.48,
+       1.0
+      ],
+      [
+       "3",
+       6.48,
+       6.82,
+       0.83
+      ],
+      [
+       "%",
+       6.82,
+       7.28,
+       0.7
+      ],
+      [
+       "or",
+       7.28,
+       7.52,
+       1.0
+      ],
+      [
+       "more.",
+       7.52,
+       7.74,
+       1.0
+      ]
+     ],
+     "clarte": 0.7,
+     "ok": false
+    },
+    {
+     "prise": 1,
+     "file": "en-04-01-p1.wav",
+     "seconds": 7.28,
+     "compute": 44,
+     "heard": "Overnight. Asia followed Wall Street, led by Tokyo and Taiwan, with gains of around 3% or more.",
+     "wer": 0.105,
+     "extra": 1,
+     "speech": [
+      0.0,
+      7.16
+     ],
+     "rate": 14.9,
+     "mots": [
+      [
+       "Overnight.",
+       0.0,
+       1.1,
+       0.96
+      ],
+      [
+       "Asia",
+       1.6,
+       1.64,
+       0.98
+      ],
+      [
+       "followed",
+       1.64,
+       2.1,
+       0.98
+      ],
+      [
+       "Wall",
+       2.1,
+       2.46,
+       0.96
+      ],
+      [
+       "Street,",
+       2.46,
+       2.84,
+       0.98
+      ],
+      [
+       "led",
+       3.06,
+       3.2,
+       0.98
+      ],
+      [
+       "by",
+       3.2,
+       3.54,
+       1.0
+      ],
+      [
+       "Tokyo",
+       3.54,
+       3.92,
+       1.0
+      ],
+      [
+       "and",
+       3.92,
+       4.24,
+       0.99
+      ],
+      [
+       "Taiwan,",
+       4.24,
+       4.68,
+       1.0
+      ],
+      [
+       "with",
+       5.06,
+       5.24,
+       1.0
+      ],
+      [
+       "gains",
+       5.24,
+       5.52,
+       1.0
+      ],
+      [
+       "of",
+       5.52,
+       5.8,
+       0.99
+      ],
+      [
+       "around",
+       5.8,
+       6.08,
+       1.0
+      ],
+      [
+       "3",
+       6.08,
+       6.42,
+       0.82
+      ],
+      [
+       "%",
+       6.42,
+       6.76,
+       0.75
+      ],
+      [
+       "or",
+       6.76,
+       6.96,
+       1.0
+      ],
+      [
+       "more.",
+       6.96,
+       7.16,
+       1.0
+      ]
+     ],
+     "clarte": 0.75,
+     "ok": false
+    }
+   ]
+  },
+  "05-00": {
+   "id": "05-00",
+   "bloc": 5,
+   "ton": "net",
+   "text": "The macro. American retail sales were flat in November, as expected. In Britain, inflation held at three point six per cent, a tenth below forecasts.",
+   "tts": "The macro. American retail sales were flat in November, as expected. In Britain, inflation held at three point six per cent, a tenth below forecasts.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "en-05-00-p1.wav",
+    "seconds": 10.24,
+    "compute": 60,
+    "heard": "The macro. American retail sales were flat in November, as expected. In Britain, inflation held at 3.6%, a tenth below forecasts.",
+    "wer": 0.08,
+    "extra": 1,
+    "speech": [
+     0.0,
+     10.08
+    ],
+    "rate": 14.8,
+    "mots": [
+     [
+      "The",
+      0.0,
+      0.36,
+      0.75
+     ],
+     [
+      "macro.",
+      0.36,
+      0.84,
+      0.46
+     ],
+     [
+      "American",
+      1.54,
+      1.9,
+      0.99
+     ],
+     [
+      "retail",
+      1.9,
+      2.34,
+      0.99
+     ],
+     [
+      "sales",
+      2.34,
+      2.74,
+      1.0
+     ],
+     [
+      "were",
+      2.74,
+      3.04,
+      1.0
+     ],
+     [
+      "flat",
+      3.04,
+      3.32,
+      1.0
+     ],
+     [
+      "in",
+      3.32,
+      3.6,
+      1.0
+     ],
+     [
+      "November,",
+      3.6,
+      3.88,
+      1.0
+     ],
+     [
+      "as",
+      4.1,
+      4.26,
+      1.0
+     ],
+     [
+      "expected.",
+      4.26,
+      4.74,
+      1.0
+     ],
+     [
+      "In",
+      5.34,
+      5.4,
+      1.0
+     ],
+     [
+      "Britain,",
+      5.4,
+      5.76,
+      1.0
+     ],
+     [
+      "inflation",
+      6.32,
+      6.62,
+      1.0
+     ],
+     [
+      "held",
+      6.62,
+      6.96,
+      1.0
+     ],
+     [
+      "at",
+      6.96,
+      7.34,
+      1.0
+     ],
+     [
+      "3",
+      7.34,
+      7.56,
+      0.97
+     ],
+     [
+      ".6%,",
+      7.56,
+      8.64,
+      0.85
+     ],
+     [
+      "a",
+      8.64,
+      8.9,
+      0.91
+     ],
+     [
+      "tenth",
+      8.9,
+      9.1,
+      0.91
+     ],
+     [
+      "below",
+      9.1,
+      9.46,
+      0.99
+     ],
+     [
+      "forecasts.",
+      9.46,
+      10.08,
+      0.9
+     ]
+    ],
+    "clarte": 0.46,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "en-05-00-p1.wav",
+     "seconds": 10.24,
+     "compute": 60,
+     "heard": "The macro. American retail sales were flat in November, as expected. In Britain, inflation held at 3.6%, a tenth below forecasts.",
+     "wer": 0.08,
+     "extra": 1,
+     "speech": [
+      0.0,
+      10.08
+     ],
+     "rate": 14.8,
+     "mots": [
+      [
+       "The",
+       0.0,
+       0.36,
+       0.75
+      ],
+      [
+       "macro.",
+       0.36,
+       0.84,
+       0.46
+      ],
+      [
+       "American",
+       1.54,
+       1.9,
+       0.99
+      ],
+      [
+       "retail",
+       1.9,
+       2.34,
+       0.99
+      ],
+      [
+       "sales",
+       2.34,
+       2.74,
+       1.0
+      ],
+      [
+       "were",
+       2.74,
+       3.04,
+       1.0
+      ],
+      [
+       "flat",
+       3.04,
+       3.32,
+       1.0
+      ],
+      [
+       "in",
+       3.32,
+       3.6,
+       1.0
+      ],
+      [
+       "November,",
+       3.6,
+       3.88,
+       1.0
+      ],
+      [
+       "as",
+       4.1,
+       4.26,
+       1.0
+      ],
+      [
+       "expected.",
+       4.26,
+       4.74,
+       1.0
+      ],
+      [
+       "In",
+       5.34,
+       5.4,
+       1.0
+      ],
+      [
+       "Britain,",
+       5.4,
+       5.76,
+       1.0
+      ],
+      [
+       "inflation",
+       6.32,
+       6.62,
+       1.0
+      ],
+      [
+       "held",
+       6.62,
+       6.96,
+       1.0
+      ],
+      [
+       "at",
+       6.96,
+       7.34,
+       1.0
+      ],
+      [
+       "3",
+       7.34,
+       7.56,
+       0.97
+      ],
+      [
+       ".6%,",
+       7.56,
+       8.64,
+       0.85
+      ],
+      [
+       "a",
+       8.64,
+       8.9,
+       0.91
+      ],
+      [
+       "tenth",
+       8.9,
+       9.1,
+       0.91
+      ],
+      [
+       "below",
+       9.1,
+       9.46,
+       0.99
+      ],
+      [
+       "forecasts.",
+       9.46,
+       10.08,
+       0.9
+      ]
+     ],
+     "clarte": 0.46,
+     "ok": true
+    }
+   ]
+  },
+  "06-00": {
+   "id": "06-00",
+   "bloc": 6,
+   "ton": "net",
+   "text": "The dollar is holding at a twenty-one-month high, according to Reuters. The euro-dollar stays around one point zero seven.",
+   "tts": "The dollar is holding at a twenty-one-month high, according to Reuters. The euro-dollar stays around one point zero seven.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "en-06-00-p1.wav",
+    "seconds": 7.28,
+    "compute": 75,
+    "heard": "The dollar is holding at a 21-month high, according to Reuters. The euro dollar stays around 1.07.",
+    "wer": 0.045,
+    "extra": 0,
+    "speech": [
+     0.0,
+     6.94
+    ],
+    "rate": 17.6,
+    "mots": [
+     [
+      "The",
+      0.0,
+      0.28,
+      0.83
+     ],
+     [
+      "dollar",
+      0.28,
+      0.56,
+      0.96
+     ],
+     [
+      "is",
+      0.56,
+      0.82,
+      1.0
+     ],
+     [
+      "holding",
+      0.82,
+      1.04,
+      1.0
+     ],
+     [
+      "at",
+      1.04,
+      1.3,
+      0.99
+     ],
+     [
+      "a",
+      1.3,
+      1.48,
+      0.99
+     ],
+     [
+      "21",
+      1.48,
+      1.78,
+      0.94
+     ],
+     [
+      "-month",
+      1.78,
+      2.1,
+      0.86
+     ],
+     [
+      "high,",
+      2.1,
+      2.56,
+      0.98
+     ],
+     [
+      "according",
+      2.96,
+      3.24,
+      1.0
+     ],
+     [
+      "to",
+      3.24,
+      3.5,
+      1.0
+     ],
+     [
+      "Reuters.",
+      3.5,
+      3.82,
+      1.0
+     ],
+     [
+      "The",
+      4.26,
+      4.4,
+      0.99
+     ],
+     [
+      "euro",
+      4.4,
+      4.68,
+      0.43
+     ],
+     [
+      "dollar",
+      4.68,
+      4.98,
+      0.47
+     ],
+     [
+      "stays",
+      4.98,
+      5.28,
+      1.0
+     ],
+     [
+      "around",
+      5.28,
+      5.8,
+      1.0
+     ],
+     [
+      "1",
+      5.8,
+      6.14,
+      0.99
+     ],
+     [
+      ".07.",
+      6.14,
+      6.94,
+      1.0
+     ]
+    ],
+    "clarte": 0.43,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "en-06-00-p1.wav",
+     "seconds": 7.28,
+     "compute": 75,
+     "heard": "The dollar is holding at a 21-month high, according to Reuters. The euro dollar stays around 1.07.",
+     "wer": 0.045,
+     "extra": 0,
+     "speech": [
+      0.0,
+      6.94
+     ],
+     "rate": 17.6,
+     "mots": [
+      [
+       "The",
+       0.0,
+       0.28,
+       0.83
+      ],
+      [
+       "dollar",
+       0.28,
+       0.56,
+       0.96
+      ],
+      [
+       "is",
+       0.56,
+       0.82,
+       1.0
+      ],
+      [
+       "holding",
+       0.82,
+       1.04,
+       1.0
+      ],
+      [
+       "at",
+       1.04,
+       1.3,
+       0.99
+      ],
+      [
+       "a",
+       1.3,
+       1.48,
+       0.99
+      ],
+      [
+       "21",
+       1.48,
+       1.78,
+       0.94
+      ],
+      [
+       "-month",
+       1.78,
+       2.1,
+       0.86
+      ],
+      [
+       "high,",
+       2.1,
+       2.56,
+       0.98
+      ],
+      [
+       "according",
+       2.96,
+       3.24,
+       1.0
+      ],
+      [
+       "to",
+       3.24,
+       3.5,
+       1.0
+      ],
+      [
+       "Reuters.",
+       3.5,
+       3.82,
+       1.0
+      ],
+      [
+       "The",
+       4.26,
+       4.4,
+       0.99
+      ],
+      [
+       "euro",
+       4.4,
+       4.68,
+       0.43
+      ],
+      [
+       "dollar",
+       4.68,
+       4.98,
+       0.47
+      ],
+      [
+       "stays",
+       4.98,
+       5.28,
+       1.0
+      ],
+      [
+       "around",
+       5.28,
+       5.8,
+       1.0
+      ],
+      [
+       "1",
+       5.8,
+       6.14,
+       0.99
+      ],
+      [
+       ".07.",
+       6.14,
+       6.94,
+       1.0
+      ]
+     ],
+     "clarte": 0.43,
+     "ok": true
+    }
+   ]
+  },
+  "07-00": {
+   "id": "07-00",
+   "bloc": 7,
+   "ton": "pose",
+   "text": "Today's big moment: two central banks. The Bank of England first: the market expects a quarter-point hike, to four point two five per cent, but some economists call it a very close call.",
+   "tts": "Today's big moment: two central banks. The Bank of England first: the market expects a quarter-point hike, to four point two five per cent, but some economists call it a very close call.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "en-07-00-p1.wav",
+    "seconds": 11.36,
+    "compute": 109,
+    "heard": "Today's big moment, two central banks. The Bank of England first, the market expects a quarter point hike to 4.25 percent, but some economists call it a very close call.",
+    "wer": 0.086,
+    "extra": 2,
+    "speech": [
+     0.0,
+     11.12
+    ],
+    "rate": 16.7,
+    "mots": [
+     [
+      "Today's",
+      0.0,
+      0.84,
+      0.77
+     ],
+     [
+      "big",
+      0.84,
+      1.02,
+      0.88
+     ],
+     [
+      "moment,",
+      1.02,
+      1.4,
+      1.0
+     ],
+     [
+      "two",
+      1.68,
+      1.78,
+      0.9
+     ],
+     [
+      "central",
+      1.78,
+      2.1,
+      0.93
+     ],
+     [
+      "banks.",
+      2.1,
+      2.52,
+      1.0
+     ],
+     [
+      "The",
+      3.06,
+      3.18,
+      0.98
+     ],
+     [
+      "Bank",
+      3.18,
+      3.3,
+      0.98
+     ],
+     [
+      "of",
+      3.3,
+      3.46,
+      0.99
+     ],
+     [
+      "England",
+      3.46,
+      3.76,
+      1.0
+     ],
+     [
+      "first,",
+      3.76,
+      4.16,
+      0.9
+     ],
+     [
+      "the",
+      4.64,
+      4.76,
+      0.97
+     ],
+     [
+      "market",
+      4.76,
+      5.04,
+      1.0
+     ],
+     [
+      "expects",
+      5.04,
+      5.48,
+      0.99
+     ],
+     [
+      "a",
+      5.48,
+      5.74,
+      0.98
+     ],
+     [
+      "quarter",
+      5.74,
+      5.98,
+      0.89
+     ],
+     [
+      "point",
+      5.98,
+      6.18,
+      0.58
+     ],
+     [
+      "hike",
+      6.18,
+      6.5,
+      1.0
+     ],
+     [
+      "to",
+      6.5,
+      7.06,
+      0.9
+     ],
+     [
+      "4",
+      7.06,
+      7.38,
+      0.96
+     ],
+     [
+      ".25",
+      7.38,
+      7.98,
+      1.0
+     ],
+     [
+      "percent,",
+      7.98,
+      8.48,
+      0.34
+     ],
+     [
+      "but",
+      8.82,
+      9.02,
+      1.0
+     ],
+     [
+      "some",
+      9.02,
+      9.28,
+      1.0
+     ],
+     [
+      "economists",
+      9.28,
+      9.74,
+      0.99
+     ],
+     [
+      "call",
+      9.74,
+      10.04,
+      1.0
+     ],
+     [
+      "it",
+      10.04,
+      10.24,
+      1.0
+     ],
+     [
+      "a",
+      10.24,
+      10.34,
+      0.99
+     ],
+     [
+      "very",
+      10.34,
+      10.6,
+      0.99
+     ],
+     [
+      "close",
+      10.6,
+      10.82,
+      1.0
+     ],
+     [
+      "call.",
+      10.82,
+      11.12,
+      1.0
+     ]
+    ],
+    "clarte": 0.34,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "en-07-00-p1.wav",
+     "seconds": 11.36,
+     "compute": 109,
+     "heard": "Today's big moment, two central banks. The Bank of England first, the market expects a quarter point hike to 4.25 percent, but some economists call it a very close call.",
+     "wer": 0.086,
+     "extra": 2,
+     "speech": [
+      0.0,
+      11.12
+     ],
+     "rate": 16.7,
+     "mots": [
+      [
+       "Today's",
+       0.0,
+       0.84,
+       0.77
+      ],
+      [
+       "big",
+       0.84,
+       1.02,
+       0.88
+      ],
+      [
+       "moment,",
+       1.02,
+       1.4,
+       1.0
+      ],
+      [
+       "two",
+       1.68,
+       1.78,
+       0.9
+      ],
+      [
+       "central",
+       1.78,
+       2.1,
+       0.93
+      ],
+      [
+       "banks.",
+       2.1,
+       2.52,
+       1.0
+      ],
+      [
+       "The",
+       3.06,
+       3.18,
+       0.98
+      ],
+      [
+       "Bank",
+       3.18,
+       3.3,
+       0.98
+      ],
+      [
+       "of",
+       3.3,
+       3.46,
+       0.99
+      ],
+      [
+       "England",
+       3.46,
+       3.76,
+       1.0
+      ],
+      [
+       "first,",
+       3.76,
+       4.16,
+       0.9
+      ],
+      [
+       "the",
+       4.64,
+       4.76,
+       0.97
+      ],
+      [
+       "market",
+       4.76,
+       5.04,
+       1.0
+      ],
+      [
+       "expects",
+       5.04,
+       5.48,
+       0.99
+      ],
+      [
+       "a",
+       5.48,
+       5.74,
+       0.98
+      ],
+      [
+       "quarter",
+       5.74,
+       5.98,
+       0.89
+      ],
+      [
+       "point",
+       5.98,
+       6.18,
+       0.58
+      ],
+      [
+       "hike",
+       6.18,
+       6.5,
+       1.0
+      ],
+      [
+       "to",
+       6.5,
+       7.06,
+       0.9
+      ],
+      [
+       "4",
+       7.06,
+       7.38,
+       0.96
+      ],
+      [
+       ".25",
+       7.38,
+       7.98,
+       1.0
+      ],
+      [
+       "percent,",
+       7.98,
+       8.48,
+       0.34
+      ],
+      [
+       "but",
+       8.82,
+       9.02,
+       1.0
+      ],
+      [
+       "some",
+       9.02,
+       9.28,
+       1.0
+      ],
+      [
+       "economists",
+       9.28,
+       9.74,
+       0.99
+      ],
+      [
+       "call",
+       9.74,
+       10.04,
+       1.0
+      ],
+      [
+       "it",
+       10.04,
+       10.24,
+       1.0
+      ],
+      [
+       "a",
+       10.24,
+       10.34,
+       0.99
+      ],
+      [
+       "very",
+       10.34,
+       10.6,
+       0.99
+      ],
+      [
+       "close",
+       10.6,
+       10.82,
+       1.0
+      ],
+      [
+       "call.",
+       10.82,
+       11.12,
+       1.0
+      ]
+     ],
+     "clarte": 0.34,
+     "ok": true
+    }
+   ]
+  },
+  "07-01": {
+   "id": "07-01",
+   "bloc": 7,
+   "ton": "pose",
+   "text": "Then the ECB: a hike to two point seven five per cent is widely expected. The real story will be Christine Lagarde's tone. A firm message usually supports the euro; a cautious one can weigh on it.",
+   "tts": "Then the ECB: a hike to two point seven five per cent is widely expected. The real story will be Christine Lagarde's tone. A firm message usually supports the euro; a cautious one can weigh on it.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "en-07-01-p1.wav",
+    "seconds": 12.48,
+    "compute": 120,
+    "heard": "Then the ECB, a hike to 2.75% is widely expected. The real story will be Christine Lagarde's tone. A firm message usually supports the euro. A cautious one can weigh on it.",
+    "wer": 0.079,
+    "extra": 2,
+    "speech": [
+     0.0,
+     12.4
+    ],
+    "rate": 15.8,
+    "mots": [
+     [
+      "Then",
+      0.0,
+      0.4,
+      0.69
+     ],
+     [
+      "the",
+      0.4,
+      0.7,
+      0.93
+     ],
+     [
+      "ECB,",
+      0.7,
+      1.36,
+      0.98
+     ],
+     [
+      "a",
+      1.6,
+      1.72,
+      0.99
+     ],
+     [
+      "hike",
+      1.72,
+      1.84,
+      1.0
+     ],
+     [
+      "to",
+      1.84,
+      2.1,
+      0.99
+     ],
+     [
+      "2",
+      2.1,
+      2.32,
+      0.99
+     ],
+     [
+      ".75",
+      2.32,
+      2.98,
+      0.99
+     ],
+     [
+      "%",
+      2.98,
+      3.5,
+      0.42
+     ],
+     [
+      "is",
+      3.5,
+      3.8,
+      0.98
+     ],
+     [
+      "widely",
+      3.8,
+      4.18,
+      1.0
+     ],
+     [
+      "expected.",
+      4.18,
+      4.68,
+      1.0
+     ],
+     [
+      "The",
+      5.32,
+      5.46,
+      0.99
+     ],
+     [
+      "real",
+      5.46,
+      5.72,
+      1.0
+     ],
+     [
+      "story",
+      5.72,
+      6.06,
+      1.0
+     ],
+     [
+      "will",
+      6.06,
+      6.3,
+      1.0
+     ],
+     [
+      "be",
+      6.3,
+      6.54,
+      1.0
+     ],
+     [
+      "Christine",
+      6.54,
+      6.8,
+      0.98
+     ],
+     [
+      "Lagarde's",
+      6.8,
+      7.4,
+      0.97
+     ],
+     [
+      "tone.",
+      7.4,
+      7.64,
+      0.99
+     ],
+     [
+      "A",
+      8.24,
+      8.38,
+      0.95
+     ],
+     [
+      "firm",
+      8.38,
+      8.54,
+      1.0
+     ],
+     [
+      "message",
+      8.54,
+      8.98,
+      1.0
+     ],
+     [
+      "usually",
+      8.98,
+      9.44,
+      1.0
+     ],
+     [
+      "supports",
+      9.44,
+      9.86,
+      1.0
+     ],
+     [
+      "the",
+      9.86,
+      10.14,
+      1.0
+     ],
+     [
+      "euro.",
+      10.14,
+      10.38,
+      0.84
+     ],
+     [
+      "A",
+      10.9,
+      11.12,
+      1.0
+     ],
+     [
+      "cautious",
+      11.12,
+      11.42,
+      1.0
+     ],
+     [
+      "one",
+      11.42,
+      11.66,
+      1.0
+     ],
+     [
+      "can",
+      11.66,
+      11.88,
+      1.0
+     ],
+     [
+      "weigh",
+      11.88,
+      12.04,
+      0.98
+     ],
+     [
+      "on",
+      12.04,
+      12.26,
+      1.0
+     ],
+     [
+      "it.",
+      12.26,
+      12.4,
+      1.0
+     ]
+    ],
+    "clarte": 0.42,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "en-07-01-p1.wav",
+     "seconds": 12.48,
+     "compute": 120,
+     "heard": "Then the ECB, a hike to 2.75% is widely expected. The real story will be Christine Lagarde's tone. A firm message usually supports the euro. A cautious one can weigh on it.",
+     "wer": 0.079,
+     "extra": 2,
+     "speech": [
+      0.0,
+      12.4
+     ],
+     "rate": 15.8,
+     "mots": [
+      [
+       "Then",
+       0.0,
+       0.4,
+       0.69
+      ],
+      [
+       "the",
+       0.4,
+       0.7,
+       0.93
+      ],
+      [
+       "ECB,",
+       0.7,
+       1.36,
+       0.98
+      ],
+      [
+       "a",
+       1.6,
+       1.72,
+       0.99
+      ],
+      [
+       "hike",
+       1.72,
+       1.84,
+       1.0
+      ],
+      [
+       "to",
+       1.84,
+       2.1,
+       0.99
+      ],
+      [
+       "2",
+       2.1,
+       2.32,
+       0.99
+      ],
+      [
+       ".75",
+       2.32,
+       2.98,
+       0.99
+      ],
+      [
+       "%",
+       2.98,
+       3.5,
+       0.42
+      ],
+      [
+       "is",
+       3.5,
+       3.8,
+       0.98
+      ],
+      [
+       "widely",
+       3.8,
+       4.18,
+       1.0
+      ],
+      [
+       "expected.",
+       4.18,
+       4.68,
+       1.0
+      ],
+      [
+       "The",
+       5.32,
+       5.46,
+       0.99
+      ],
+      [
+       "real",
+       5.46,
+       5.72,
+       1.0
+      ],
+      [
+       "story",
+       5.72,
+       6.06,
+       1.0
+      ],
+      [
+       "will",
+       6.06,
+       6.3,
+       1.0
+      ],
+      [
+       "be",
+       6.3,
+       6.54,
+       1.0
+      ],
+      [
+       "Christine",
+       6.54,
+       6.8,
+       0.98
+      ],
+      [
+       "Lagarde's",
+       6.8,
+       7.4,
+       0.97
+      ],
+      [
+       "tone.",
+       7.4,
+       7.64,
+       0.99
+      ],
+      [
+       "A",
+       8.24,
+       8.38,
+       0.95
+      ],
+      [
+       "firm",
+       8.38,
+       8.54,
+       1.0
+      ],
+      [
+       "message",
+       8.54,
+       8.98,
+       1.0
+      ],
+      [
+       "usually",
+       8.98,
+       9.44,
+       1.0
+      ],
+      [
+       "supports",
+       9.44,
+       9.86,
+       1.0
+      ],
+      [
+       "the",
+       9.86,
+       10.14,
+       1.0
+      ],
+      [
+       "euro.",
+       10.14,
+       10.38,
+       0.84
+      ],
+      [
+       "A",
+       10.9,
+       11.12,
+       1.0
+      ],
+      [
+       "cautious",
+       11.12,
+       11.42,
+       1.0
+      ],
+      [
+       "one",
+       11.42,
+       11.66,
+       1.0
+      ],
+      [
+       "can",
+       11.66,
+       11.88,
+       1.0
+      ],
+      [
+       "weigh",
+       11.88,
+       12.04,
+       0.98
+      ],
+      [
+       "on",
+       12.04,
+       12.26,
+       1.0
+      ],
+      [
+       "it.",
+       12.26,
+       12.4,
+       1.0
+      ]
+     ],
+     "clarte": 0.42,
+     "ok": true
+    }
+   ]
+  },
+  "08-00": {
+   "id": "08-00",
+   "bloc": 8,
+   "ton": "net",
+   "text": "Today's Bias is arriving in the terminal, with its three markets open to everyone. The full forty readings are waiting for members.",
+   "tts": "Today's Bias is arriving in the terminal, with its three markets open to everyone. The full forty readings are waiting for members.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "en-08-00-p1.wav",
+    "seconds": 8.24,
+    "compute": 57,
+    "heard": "Today's BIAS is arriving in the terminal with its three markets open to everyone. The full 40 readings are waiting for members.",
+    "wer": 0.0,
+    "extra": 0,
+    "speech": [
+     0.0,
+     7.96
+    ],
+    "rate": 16.5,
+    "mots": [
+     [
+      "Today's",
+      0.0,
+      0.7,
+      0.95
+     ],
+     [
+      "BIAS",
+      0.7,
+      1.12,
+      0.57
+     ],
+     [
+      "is",
+      1.12,
+      1.4,
+      0.99
+     ],
+     [
+      "arriving",
+      1.4,
+      1.78,
+      1.0
+     ],
+     [
+      "in",
+      1.78,
+      1.98,
+      0.99
+     ],
+     [
+      "the",
+      1.98,
+      2.16,
+      1.0
+     ],
+     [
+      "terminal",
+      2.16,
+      2.52,
+      0.9
+     ],
+     [
+      "with",
+      2.52,
+      3.0,
+      0.71
+     ],
+     [
+      "its",
+      3.0,
+      3.28,
+      0.92
+     ],
+     [
+      "three",
+      3.28,
+      3.56,
+      0.86
+     ],
+     [
+      "markets",
+      3.56,
+      3.94,
+      0.99
+     ],
+     [
+      "open",
+      3.94,
+      4.34,
+      0.99
+     ],
+     [
+      "to",
+      4.34,
+      4.74,
+      1.0
+     ],
+     [
+      "everyone.",
+      4.74,
+      5.14,
+      0.99
+     ],
+     [
+      "The",
+      5.64,
+      5.76,
+      0.99
+     ],
+     [
+      "full",
+      5.76,
+      6.06,
+      0.99
+     ],
+     [
+      "40",
+      6.06,
+      6.4,
+      0.84
+     ],
+     [
+      "readings",
+      6.4,
+      6.8,
+      0.98
+     ],
+     [
+      "are",
+      6.8,
+      7.06,
+      1.0
+     ],
+     [
+      "waiting",
+      7.06,
+      7.34,
+      1.0
+     ],
+     [
+      "for",
+      7.34,
+      7.62,
+      1.0
+     ],
+     [
+      "members.",
+      7.62,
+      7.96,
+      0.98
+     ]
+    ],
+    "clarte": 0.57,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "en-08-00-p1.wav",
+     "seconds": 8.24,
+     "compute": 57,
+     "heard": "Today's BIAS is arriving in the terminal with its three markets open to everyone. The full 40 readings are waiting for members.",
+     "wer": 0.0,
+     "extra": 0,
+     "speech": [
+      0.0,
+      7.96
+     ],
+     "rate": 16.5,
+     "mots": [
+      [
+       "Today's",
+       0.0,
+       0.7,
+       0.95
+      ],
+      [
+       "BIAS",
+       0.7,
+       1.12,
+       0.57
+      ],
+      [
+       "is",
+       1.12,
+       1.4,
+       0.99
+      ],
+      [
+       "arriving",
+       1.4,
+       1.78,
+       1.0
+      ],
+      [
+       "in",
+       1.78,
+       1.98,
+       0.99
+      ],
+      [
+       "the",
+       1.98,
+       2.16,
+       1.0
+      ],
+      [
+       "terminal",
+       2.16,
+       2.52,
+       0.9
+      ],
+      [
+       "with",
+       2.52,
+       3.0,
+       0.71
+      ],
+      [
+       "its",
+       3.0,
+       3.28,
+       0.92
+      ],
+      [
+       "three",
+       3.28,
+       3.56,
+       0.86
+      ],
+      [
+       "markets",
+       3.56,
+       3.94,
+       0.99
+      ],
+      [
+       "open",
+       3.94,
+       4.34,
+       0.99
+      ],
+      [
+       "to",
+       4.34,
+       4.74,
+       1.0
+      ],
+      [
+       "everyone.",
+       4.74,
+       5.14,
+       0.99
+      ],
+      [
+       "The",
+       5.64,
+       5.76,
+       0.99
+      ],
+      [
+       "full",
+       5.76,
+       6.06,
+       0.99
+      ],
+      [
+       "40",
+       6.06,
+       6.4,
+       0.84
+      ],
+      [
+       "readings",
+       6.4,
+       6.8,
+       0.98
+      ],
+      [
+       "are",
+       6.8,
+       7.06,
+       1.0
+      ],
+      [
+       "waiting",
+       7.06,
+       7.34,
+       1.0
+      ],
+      [
+       "for",
+       7.34,
+       7.62,
+       1.0
+      ],
+      [
+       "members.",
+       7.62,
+       7.96,
+       0.98
+      ]
+     ],
+     "clarte": 0.57,
+     "ok": true
+    }
+   ]
+  },
+  "09-00": {
+   "id": "09-00",
+   "bloc": 9,
+   "ton": "net",
+   "text": "Our results from yesterday. Every finished call, winner or loser, is on the public Our results page, dated and measured in R. Past performance is no guarantee of future results.",
+   "tts": "Our results from yesterday. Every finished call, winner or loser, is on the public Our results page, dated and measured in R. Past performance is no guarantee of future results.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "en-09-00-p1.wav",
+    "seconds": 11.52,
+    "compute": 78,
+    "heard": "Our results from yesterday. Every finished call, winner or loser, is on the public. Our results page, dated and measured in our past performance, is no guarantee of future results.",
+    "wer": 0.033,
+    "extra": 1,
+    "speech": [
+     0.0,
+     11.38
+    ],
+    "rate": 15.6,
+    "mots": [
+     [
+      "Our",
+      0.0,
+      0.58,
+      0.72
+     ],
+     [
+      "results",
+      0.58,
+      0.96,
+      0.64
+     ],
+     [
+      "from",
+      0.96,
+      1.22,
+      1.0
+     ],
+     [
+      "yesterday.",
+      1.22,
+      1.84,
+      0.99
+     ],
+     [
+      "Every",
+      2.56,
+      2.76,
+      0.99
+     ],
+     [
+      "finished",
+      2.76,
+      3.08,
+      0.96
+     ],
+     [
+      "call,",
+      3.08,
+      3.52,
+      1.0
+     ],
+     [
+      "winner",
+      3.64,
+      3.88,
+      0.98
+     ],
+     [
+      "or",
+      3.88,
+      4.18,
+      0.97
+     ],
+     [
+      "loser,",
+      4.18,
+      4.48,
+      0.99
+     ],
+     [
+      "is",
+      4.72,
+      4.78,
+      1.0
+     ],
+     [
+      "on",
+      4.78,
+      4.94,
+      1.0
+     ],
+     [
+      "the",
+      4.94,
+      5.1,
+      0.98
+     ],
+     [
+      "public.",
+      5.1,
+      5.38,
+      0.86
+     ],
+     [
+      "Our",
+      5.8,
+      5.98,
+      1.0
+     ],
+     [
+      "results",
+      5.98,
+      6.34,
+      0.9
+     ],
+     [
+      "page,",
+      6.34,
+      6.78,
+      1.0
+     ],
+     [
+      "dated",
+      7.28,
+      7.36,
+      0.99
+     ],
+     [
+      "and",
+      7.36,
+      7.7,
+      1.0
+     ],
+     [
+      "measured",
+      7.7,
+      7.94,
+      1.0
+     ],
+     [
+      "in",
+      7.94,
+      8.24,
+      1.0
+     ],
+     [
+      "our",
+      8.24,
+      8.52,
+      0.99
+     ],
+     [
+      "past",
+      8.52,
+      8.8,
+      0.99
+     ],
+     [
+      "performance,",
+      8.8,
+      9.28,
+      1.0
+     ],
+     [
+      "is",
+      9.52,
+      9.64,
+      1.0
+     ],
+     [
+      "no",
+      9.64,
+      9.82,
+      1.0
+     ],
+     [
+      "guarantee",
+      9.82,
+      10.32,
+      1.0
+     ],
+     [
+      "of",
+      10.32,
+      10.68,
+      1.0
+     ],
+     [
+      "future",
+      10.68,
+      10.94,
+      1.0
+     ],
+     [
+      "results.",
+      10.94,
+      11.38,
+      1.0
+     ]
+    ],
+    "clarte": 0.64,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "en-09-00-p1.wav",
+     "seconds": 11.52,
+     "compute": 78,
+     "heard": "Our results from yesterday. Every finished call, winner or loser, is on the public. Our results page, dated and measured in our past performance, is no guarantee of future results.",
+     "wer": 0.033,
+     "extra": 1,
+     "speech": [
+      0.0,
+      11.38
+     ],
+     "rate": 15.6,
+     "mots": [
+      [
+       "Our",
+       0.0,
+       0.58,
+       0.72
+      ],
+      [
+       "results",
+       0.58,
+       0.96,
+       0.64
+      ],
+      [
+       "from",
+       0.96,
+       1.22,
+       1.0
+      ],
+      [
+       "yesterday.",
+       1.22,
+       1.84,
+       0.99
+      ],
+      [
+       "Every",
+       2.56,
+       2.76,
+       0.99
+      ],
+      [
+       "finished",
+       2.76,
+       3.08,
+       0.96
+      ],
+      [
+       "call,",
+       3.08,
+       3.52,
+       1.0
+      ],
+      [
+       "winner",
+       3.64,
+       3.88,
+       0.98
+      ],
+      [
+       "or",
+       3.88,
+       4.18,
+       0.97
+      ],
+      [
+       "loser,",
+       4.18,
+       4.48,
+       0.99
+      ],
+      [
+       "is",
+       4.72,
+       4.78,
+       1.0
+      ],
+      [
+       "on",
+       4.78,
+       4.94,
+       1.0
+      ],
+      [
+       "the",
+       4.94,
+       5.1,
+       0.98
+      ],
+      [
+       "public.",
+       5.1,
+       5.38,
+       0.86
+      ],
+      [
+       "Our",
+       5.8,
+       5.98,
+       1.0
+      ],
+      [
+       "results",
+       5.98,
+       6.34,
+       0.9
+      ],
+      [
+       "page,",
+       6.34,
+       6.78,
+       1.0
+      ],
+      [
+       "dated",
+       7.28,
+       7.36,
+       0.99
+      ],
+      [
+       "and",
+       7.36,
+       7.7,
+       1.0
+      ],
+      [
+       "measured",
+       7.7,
+       7.94,
+       1.0
+      ],
+      [
+       "in",
+       7.94,
+       8.24,
+       1.0
+      ],
+      [
+       "our",
+       8.24,
+       8.52,
+       0.99
+      ],
+      [
+       "past",
+       8.52,
+       8.8,
+       0.99
+      ],
+      [
+       "performance,",
+       8.8,
+       9.28,
+       1.0
+      ],
+      [
+       "is",
+       9.52,
+       9.64,
+       1.0
+      ],
+      [
+       "no",
+       9.64,
+       9.82,
+       1.0
+      ],
+      [
+       "guarantee",
+       9.82,
+       10.32,
+       1.0
+      ],
+      [
+       "of",
+       10.32,
+       10.68,
+       1.0
+      ],
+      [
+       "future",
+       10.68,
+       10.94,
+       1.0
+      ],
+      [
+       "results.",
+       10.94,
+       11.38,
+       1.0
+      ]
+     ],
+     "clarte": 0.64,
+     "ok": true
+    }
+   ]
+  },
+  "10-00": {
+   "id": "10-00",
+   "bloc": 10,
+   "ton": "pose",
+   "text": "Word of caution. Two central banks in one day means two moments when prices jump and spreads widen. A stop can then be filled further away than planned.",
+   "tts": "Word of caution. Two central banks in one day means two moments when prices jump and spreads widen. A stop can then be filled further away than planned.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "en-10-00-p1.wav",
+    "seconds": 9.6,
+    "compute": 67,
+    "heard": "Word of caution, two central banks in one day means two moments when prices jump and spreads widen. A stop can then be filled further away than planned.",
+    "wer": 0.0,
+    "extra": 0,
+    "speech": [
+     0.0,
+     9.52
+    ],
+    "rate": 16.0,
+    "mots": [
+     [
+      "Word",
+      0.0,
+      0.56,
+      0.84
+     ],
+     [
+      "of",
+      0.56,
+      0.78,
+      0.99
+     ],
+     [
+      "caution,",
+      0.78,
+      1.24,
+      0.86
+     ],
+     [
+      "two",
+      1.98,
+      2.18,
+      0.85
+     ],
+     [
+      "central",
+      2.18,
+      2.52,
+      0.95
+     ],
+     [
+      "banks",
+      2.52,
+      2.86,
+      1.0
+     ],
+     [
+      "in",
+      2.86,
+      3.1,
+      0.97
+     ],
+     [
+      "one",
+      3.1,
+      3.28,
+      0.99
+     ],
+     [
+      "day",
+      3.28,
+      3.42,
+      1.0
+     ],
+     [
+      "means",
+      3.42,
+      3.72,
+      0.98
+     ],
+     [
+      "two",
+      3.72,
+      3.98,
+      0.99
+     ],
+     [
+      "moments",
+      3.98,
+      4.3,
+      1.0
+     ],
+     [
+      "when",
+      4.3,
+      4.6,
+      0.98
+     ],
+     [
+      "prices",
+      4.6,
+      4.98,
+      0.99
+     ],
+     [
+      "jump",
+      4.98,
+      5.42,
+      1.0
+     ],
+     [
+      "and",
+      5.42,
+      5.78,
+      0.98
+     ],
+     [
+      "spreads",
+      5.78,
+      6.02,
+      1.0
+     ],
+     [
+      "widen.",
+      6.02,
+      6.4,
+      0.99
+     ],
+     [
+      "A",
+      7.08,
+      7.36,
+      0.99
+     ],
+     [
+      "stop",
+      7.36,
+      7.54,
+      1.0
+     ],
+     [
+      "can",
+      7.54,
+      7.78,
+      1.0
+     ],
+     [
+      "then",
+      7.78,
+      7.92,
+      0.99
+     ],
+     [
+      "be",
+      7.92,
+      8.12,
+      1.0
+     ],
+     [
+      "filled",
+      8.12,
+      8.28,
+      0.98
+     ],
+     [
+      "further",
+      8.28,
+      8.66,
+      0.99
+     ],
+     [
+      "away",
+      8.66,
+      8.98,
+      1.0
+     ],
+     [
+      "than",
+      8.98,
+      9.2,
+      0.99
+     ],
+     [
+      "planned.",
+      9.2,
+      9.52,
+      1.0
+     ]
+    ],
+    "clarte": 0.84,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "en-10-00-p1.wav",
+     "seconds": 9.6,
+     "compute": 67,
+     "heard": "Word of caution, two central banks in one day means two moments when prices jump and spreads widen. A stop can then be filled further away than planned.",
+     "wer": 0.0,
+     "extra": 0,
+     "speech": [
+      0.0,
+      9.52
+     ],
+     "rate": 16.0,
+     "mots": [
+      [
+       "Word",
+       0.0,
+       0.56,
+       0.84
+      ],
+      [
+       "of",
+       0.56,
+       0.78,
+       0.99
+      ],
+      [
+       "caution,",
+       0.78,
+       1.24,
+       0.86
+      ],
+      [
+       "two",
+       1.98,
+       2.18,
+       0.85
+      ],
+      [
+       "central",
+       2.18,
+       2.52,
+       0.95
+      ],
+      [
+       "banks",
+       2.52,
+       2.86,
+       1.0
+      ],
+      [
+       "in",
+       2.86,
+       3.1,
+       0.97
+      ],
+      [
+       "one",
+       3.1,
+       3.28,
+       0.99
+      ],
+      [
+       "day",
+       3.28,
+       3.42,
+       1.0
+      ],
+      [
+       "means",
+       3.42,
+       3.72,
+       0.98
+      ],
+      [
+       "two",
+       3.72,
+       3.98,
+       0.99
+      ],
+      [
+       "moments",
+       3.98,
+       4.3,
+       1.0
+      ],
+      [
+       "when",
+       4.3,
+       4.6,
+       0.98
+      ],
+      [
+       "prices",
+       4.6,
+       4.98,
+       0.99
+      ],
+      [
+       "jump",
+       4.98,
+       5.42,
+       1.0
+      ],
+      [
+       "and",
+       5.42,
+       5.78,
+       0.98
+      ],
+      [
+       "spreads",
+       5.78,
+       6.02,
+       1.0
+      ],
+      [
+       "widen.",
+       6.02,
+       6.4,
+       0.99
+      ],
+      [
+       "A",
+       7.08,
+       7.36,
+       0.99
+      ],
+      [
+       "stop",
+       7.36,
+       7.54,
+       1.0
+      ],
+      [
+       "can",
+       7.54,
+       7.78,
+       1.0
+      ],
+      [
+       "then",
+       7.78,
+       7.92,
+       0.99
+      ],
+      [
+       "be",
+       7.92,
+       8.12,
+       1.0
+      ],
+      [
+       "filled",
+       8.12,
+       8.28,
+       0.98
+      ],
+      [
+       "further",
+       8.28,
+       8.66,
+       0.99
+      ],
+      [
+       "away",
+       8.66,
+       8.98,
+       1.0
+      ],
+      [
+       "than",
+       8.98,
+       9.2,
+       0.99
+      ],
+      [
+       "planned.",
+       9.2,
+       9.52,
+       1.0
+      ]
+     ],
+     "clarte": 0.84,
+     "ok": true
+    }
+   ]
+  },
+  "10-01": {
+   "id": "10-01",
+   "bloc": 10,
+   "ton": "pose",
+   "text": "So, should we worry? No: we prepare. A smaller position before the announcement, or a little patience.",
+   "tts": "So, should we worry? No: we prepare. A smaller position before the announcement, or a little patience.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "en-10-01-p1.wav",
+    "seconds": 6.4,
+    "compute": 46,
+    "heard": "So, should we worry? No, we prepare. A smaller position before the announcement, or a little patience.",
+    "wer": 0.0,
+    "extra": 0,
+    "speech": [
+     0.0,
+     6.26
+    ],
+    "rate": 16.3,
+    "mots": [
+     [
+      "So,",
+      0.0,
+      0.4,
+      0.93
+     ],
+     [
+      "should",
+      0.52,
+      0.74,
+      0.97
+     ],
+     [
+      "we",
+      0.74,
+      0.98,
+      1.0
+     ],
+     [
+      "worry?",
+      0.98,
+      1.26,
+      0.99
+     ],
+     [
+      "No,",
+      1.6,
+      1.88,
+      0.95
+     ],
+     [
+      "we",
+      2.12,
+      2.28,
+      1.0
+     ],
+     [
+      "prepare.",
+      2.28,
+      2.62,
+      1.0
+     ],
+     [
+      "A",
+      3.08,
+      3.34,
+      0.99
+     ],
+     [
+      "smaller",
+      3.34,
+      3.56,
+      0.99
+     ],
+     [
+      "position",
+      3.56,
+      4.02,
+      1.0
+     ],
+     [
+      "before",
+      4.02,
+      4.36,
+      1.0
+     ],
+     [
+      "the",
+      4.36,
+      4.6,
+      0.99
+     ],
+     [
+      "announcement,",
+      4.6,
+      5.0,
+      0.99
+     ],
+     [
+      "or",
+      5.4,
+      5.58,
+      1.0
+     ],
+     [
+      "a",
+      5.58,
+      5.68,
+      0.98
+     ],
+     [
+      "little",
+      5.68,
+      5.84,
+      1.0
+     ],
+     [
+      "patience.",
+      5.84,
+      6.26,
+      0.99
+     ]
+    ],
+    "clarte": 0.93,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "en-10-01-p1.wav",
+     "seconds": 6.4,
+     "compute": 46,
+     "heard": "So, should we worry? No, we prepare. A smaller position before the announcement, or a little patience.",
+     "wer": 0.0,
+     "extra": 0,
+     "speech": [
+      0.0,
+      6.26
+     ],
+     "rate": 16.3,
+     "mots": [
+      [
+       "So,",
+       0.0,
+       0.4,
+       0.93
+      ],
+      [
+       "should",
+       0.52,
+       0.74,
+       0.97
+      ],
+      [
+       "we",
+       0.74,
+       0.98,
+       1.0
+      ],
+      [
+       "worry?",
+       0.98,
+       1.26,
+       0.99
+      ],
+      [
+       "No,",
+       1.6,
+       1.88,
+       0.95
+      ],
+      [
+       "we",
+       2.12,
+       2.28,
+       1.0
+      ],
+      [
+       "prepare.",
+       2.28,
+       2.62,
+       1.0
+      ],
+      [
+       "A",
+       3.08,
+       3.34,
+       0.99
+      ],
+      [
+       "smaller",
+       3.34,
+       3.56,
+       0.99
+      ],
+      [
+       "position",
+       3.56,
+       4.02,
+       1.0
+      ],
+      [
+       "before",
+       4.02,
+       4.36,
+       1.0
+      ],
+      [
+       "the",
+       4.36,
+       4.6,
+       0.99
+      ],
+      [
+       "announcement,",
+       4.6,
+       5.0,
+       0.99
+      ],
+      [
+       "or",
+       5.4,
+       5.58,
+       1.0
+      ],
+      [
+       "a",
+       5.58,
+       5.68,
+       0.98
+      ],
+      [
+       "little",
+       5.68,
+       5.84,
+       1.0
+      ],
+      [
+       "patience.",
+       5.84,
+       6.26,
+       0.99
+      ]
+     ],
+     "clarte": 0.93,
+     "ok": true
+    }
+   ]
+  },
+  "11-00": {
+   "id": "11-00",
+   "bloc": 11,
+   "ton": "complice",
+   "text": "Floor talk: hawks and doves. The hawk wants higher rates to fight inflation. The dove prefers to keep them low to support growth.",
+   "tts": "Floor talk: hawks and doves. The hawk wants higher rates to fight inflation. The dove prefers to keep them low to support growth.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "en-11-00-p1.wav",
+    "seconds": 8.8,
+    "compute": 65,
+    "heard": "Floortalk, Hawks and Doves. The Hawk wants higher rates to fight inflation. The Dove prefers to keep them low to support growth.",
+    "wer": 0.087,
+    "extra": 1,
+    "speech": [
+     0.0,
+     8.44
+    ],
+    "rate": 15.3,
+    "mots": [
+     [
+      "Floortalk,",
+      0.0,
+      0.98,
+      0.64
+     ],
+     [
+      "Hawks",
+      1.34,
+      1.56,
+      0.77
+     ],
+     [
+      "and",
+      1.56,
+      1.82,
+      0.53
+     ],
+     [
+      "Doves.",
+      1.82,
+      2.44,
+      0.99
+     ],
+     [
+      "The",
+      2.96,
+      3.12,
+      0.99
+     ],
+     [
+      "Hawk",
+      3.12,
+      3.28,
+      0.55
+     ],
+     [
+      "wants",
+      3.28,
+      3.62,
+      0.99
+     ],
+     [
+      "higher",
+      3.62,
+      3.96,
+      0.99
+     ],
+     [
+      "rates",
+      3.96,
+      4.28,
+      1.0
+     ],
+     [
+      "to",
+      4.28,
+      4.52,
+      1.0
+     ],
+     [
+      "fight",
+      4.52,
+      4.66,
+      1.0
+     ],
+     [
+      "inflation.",
+      4.66,
+      5.22,
+      1.0
+     ],
+     [
+      "The",
+      5.96,
+      6.12,
+      1.0
+     ],
+     [
+      "Dove",
+      6.12,
+      6.38,
+      0.96
+     ],
+     [
+      "prefers",
+      6.38,
+      6.7,
+      1.0
+     ],
+     [
+      "to",
+      6.7,
+      6.96,
+      1.0
+     ],
+     [
+      "keep",
+      6.96,
+      7.08,
+      1.0
+     ],
+     [
+      "them",
+      7.08,
+      7.3,
+      1.0
+     ],
+     [
+      "low",
+      7.3,
+      7.52,
+      1.0
+     ],
+     [
+      "to",
+      7.52,
+      7.8,
+      0.99
+     ],
+     [
+      "support",
+      7.8,
+      8.06,
+      1.0
+     ],
+     [
+      "growth.",
+      8.06,
+      8.44,
+      1.0
+     ]
+    ],
+    "clarte": 0.53,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "en-11-00-p1.wav",
+     "seconds": 8.8,
+     "compute": 65,
+     "heard": "Floortalk, Hawks and Doves. The Hawk wants higher rates to fight inflation. The Dove prefers to keep them low to support growth.",
+     "wer": 0.087,
+     "extra": 1,
+     "speech": [
+      0.0,
+      8.44
+     ],
+     "rate": 15.3,
+     "mots": [
+      [
+       "Floortalk,",
+       0.0,
+       0.98,
+       0.64
+      ],
+      [
+       "Hawks",
+       1.34,
+       1.56,
+       0.77
+      ],
+      [
+       "and",
+       1.56,
+       1.82,
+       0.53
+      ],
+      [
+       "Doves.",
+       1.82,
+       2.44,
+       0.99
+      ],
+      [
+       "The",
+       2.96,
+       3.12,
+       0.99
+      ],
+      [
+       "Hawk",
+       3.12,
+       3.28,
+       0.55
+      ],
+      [
+       "wants",
+       3.28,
+       3.62,
+       0.99
+      ],
+      [
+       "higher",
+       3.62,
+       3.96,
+       0.99
+      ],
+      [
+       "rates",
+       3.96,
+       4.28,
+       1.0
+      ],
+      [
+       "to",
+       4.28,
+       4.52,
+       1.0
+      ],
+      [
+       "fight",
+       4.52,
+       4.66,
+       1.0
+      ],
+      [
+       "inflation.",
+       4.66,
+       5.22,
+       1.0
+      ],
+      [
+       "The",
+       5.96,
+       6.12,
+       1.0
+      ],
+      [
+       "Dove",
+       6.12,
+       6.38,
+       0.96
+      ],
+      [
+       "prefers",
+       6.38,
+       6.7,
+       1.0
+      ],
+      [
+       "to",
+       6.7,
+       6.96,
+       1.0
+      ],
+      [
+       "keep",
+       6.96,
+       7.08,
+       1.0
+      ],
+      [
+       "them",
+       7.08,
+       7.3,
+       1.0
+      ],
+      [
+       "low",
+       7.3,
+       7.52,
+       1.0
+      ],
+      [
+       "to",
+       7.52,
+       7.8,
+       0.99
+      ],
+      [
+       "support",
+       7.8,
+       8.06,
+       1.0
+      ],
+      [
+       "growth.",
+       8.06,
+       8.44,
+       1.0
+      ]
+     ],
+     "clarte": 0.53,
+     "ok": true
+    }
+   ]
+  },
+  "11-01": {
+   "id": "11-01",
+   "bloc": 11,
+   "ton": "complice",
+   "text": "Today, the whole floor is bird-watching. And central bankers have a gift: saying maybe for forty minutes.",
+   "tts": "Today, the whole floor is bird-watching. And central bankers have a gift: saying maybe for forty minutes.",
+   "gen": {},
+   "prise": {
+    "prise": 2,
+    "file": "en-11-01-p2.wav",
+    "seconds": 6.56,
+    "compute": 44,
+    "heard": "Today, the whole floor is bird-watching, and central bankers have a gift, saying maybe for 40 minutes.",
+    "wer": 0.0,
+    "extra": 0,
+    "speech": [
+     0.0,
+     6.18
+    ],
+    "rate": 17.0,
+    "mots": [
+     [
+      "Today,",
+      0.0,
+      0.68,
+      0.95
+     ],
+     [
+      "the",
+      0.86,
+      0.96,
+      0.99
+     ],
+     [
+      "whole",
+      0.96,
+      1.16,
+      0.99
+     ],
+     [
+      "floor",
+      1.16,
+      1.5,
+      1.0
+     ],
+     [
+      "is",
+      1.5,
+      1.78,
+      1.0
+     ],
+     [
+      "bird",
+      1.78,
+      2.04,
+      0.99
+     ],
+     [
+      "-watching,",
+      2.04,
+      2.58,
+      0.74
+     ],
+     [
+      "and",
+      2.86,
+      2.98,
+      1.0
+     ],
+     [
+      "central",
+      2.98,
+      3.26,
+      0.87
+     ],
+     [
+      "bankers",
+      3.26,
+      3.66,
+      1.0
+     ],
+     [
+      "have",
+      3.66,
+      3.84,
+      1.0
+     ],
+     [
+      "a",
+      3.84,
+      4.0,
+      1.0
+     ],
+     [
+      "gift,",
+      4.0,
+      4.24,
+      1.0
+     ],
+     [
+      "saying",
+      4.74,
+      4.92,
+      0.99
+     ],
+     [
+      "maybe",
+      4.92,
+      5.28,
+      0.89
+     ],
+     [
+      "for",
+      5.28,
+      5.56,
+      0.99
+     ],
+     [
+      "40",
+      5.56,
+      5.8,
+      0.85
+     ],
+     [
+      "minutes.",
+      5.8,
+      6.18,
+      0.99
+     ]
+    ],
+    "clarte": 0.74,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 2,
+     "file": "en-11-01-p2.wav",
+     "seconds": 6.56,
+     "compute": 44,
+     "heard": "Today, the whole floor is bird-watching, and central bankers have a gift, saying maybe for 40 minutes.",
+     "wer": 0.0,
+     "extra": 0,
+     "speech": [
+      0.0,
+      6.18
+     ],
+     "rate": 17.0,
+     "mots": [
+      [
+       "Today,",
+       0.0,
+       0.68,
+       0.95
+      ],
+      [
+       "the",
+       0.86,
+       0.96,
+       0.99
+      ],
+      [
+       "whole",
+       0.96,
+       1.16,
+       0.99
+      ],
+      [
+       "floor",
+       1.16,
+       1.5,
+       1.0
+      ],
+      [
+       "is",
+       1.5,
+       1.78,
+       1.0
+      ],
+      [
+       "bird",
+       1.78,
+       2.04,
+       0.99
+      ],
+      [
+       "-watching,",
+       2.04,
+       2.58,
+       0.74
+      ],
+      [
+       "and",
+       2.86,
+       2.98,
+       1.0
+      ],
+      [
+       "central",
+       2.98,
+       3.26,
+       0.87
+      ],
+      [
+       "bankers",
+       3.26,
+       3.66,
+       1.0
+      ],
+      [
+       "have",
+       3.66,
+       3.84,
+       1.0
+      ],
+      [
+       "a",
+       3.84,
+       4.0,
+       1.0
+      ],
+      [
+       "gift,",
+       4.0,
+       4.24,
+       1.0
+      ],
+      [
+       "saying",
+       4.74,
+       4.92,
+       0.99
+      ],
+      [
+       "maybe",
+       4.92,
+       5.28,
+       0.89
+      ],
+      [
+       "for",
+       5.28,
+       5.56,
+       0.99
+      ],
+      [
+       "40",
+       5.56,
+       5.8,
+       0.85
+      ],
+      [
+       "minutes.",
+       5.8,
+       6.18,
+       0.99
+      ]
+     ],
+     "clarte": 0.74,
+     "ok": true
+    },
+    {
+     "prise": 3,
+     "file": "en-11-01-p3.wav",
+     "seconds": 6.24,
+     "compute": 42,
+     "heard": "Today, the whole floor is birdwatching, and central bankers have a gift, saying maybe for 40 minutes.",
+     "wer": 0.111,
+     "extra": 1,
+     "speech": [
+      0.0,
+      6.1
+     ],
+     "rate": 17.2,
+     "mots": [
+      [
+       "Today,",
+       0.0,
+       0.42,
+       0.98
+      ],
+      [
+       "the",
+       0.58,
+       0.66,
+       0.99
+      ],
+      [
+       "whole",
+       0.66,
+       0.9,
+       1.0
+      ],
+      [
+       "floor",
+       0.9,
+       1.16,
+       1.0
+      ],
+      [
+       "is",
+       1.16,
+       1.36,
+       1.0
+      ],
+      [
+       "birdwatching,",
+       1.36,
+       2.2,
+       0.83
+      ],
+      [
+       "and",
+       2.6,
+       2.72,
+       1.0
+      ],
+      [
+       "central",
+       2.72,
+       3.04,
+       0.9
+      ],
+      [
+       "bankers",
+       3.04,
+       3.52,
+       1.0
+      ],
+      [
+       "have",
+       3.52,
+       3.7,
+       1.0
+      ],
+      [
+       "a",
+       3.7,
+       3.88,
+       1.0
+      ],
+      [
+       "gift,",
+       3.88,
+       4.12,
+       0.99
+      ],
+      [
+       "saying",
+       4.62,
+       4.88,
+       1.0
+      ],
+      [
+       "maybe",
+       4.88,
+       5.26,
+       0.61
+      ],
+      [
+       "for",
+       5.26,
+       5.5,
+       0.99
+      ],
+      [
+       "40",
+       5.5,
+       5.74,
+       0.84
+      ],
+      [
+       "minutes.",
+       5.74,
+       6.1,
+       0.99
+      ]
+     ],
+     "clarte": 0.61,
+     "ok": false
+    },
+    {
+     "prise": 1,
+     "file": "en-11-01-p1.wav",
+     "seconds": 6.32,
+     "compute": 43,
+     "heard": "Today the whole floor is birdwatching, and central bankers have a gift, saying maybe for 40 minutes.",
+     "wer": 0.111,
+     "extra": 1,
+     "speech": [
+      0.0,
+      6.1
+     ],
+     "rate": 17.2,
+     "mots": [
+      [
+       "Today",
+       0.0,
+       0.38,
+       0.98
+      ],
+      [
+       "the",
+       0.38,
+       0.62,
+       0.69
+      ],
+      [
+       "whole",
+       0.62,
+       0.9,
+       1.0
+      ],
+      [
+       "floor",
+       0.9,
+       1.18,
+       1.0
+      ],
+      [
+       "is",
+       1.18,
+       1.46,
+       1.0
+      ],
+      [
+       "birdwatching,",
+       1.46,
+       2.36,
+       0.82
+      ],
+      [
+       "and",
+       2.74,
+       2.84,
+       0.99
+      ],
+      [
+       "central",
+       2.84,
+       3.16,
+       0.9
+      ],
+      [
+       "bankers",
+       3.16,
+       3.6,
+       1.0
+      ],
+      [
+       "have",
+       3.6,
+       3.8,
+       1.0
+      ],
+      [
+       "a",
+       3.8,
+       4.0,
+       1.0
+      ],
+      [
+       "gift,",
+       4.0,
+       4.24,
+       0.98
+      ],
+      [
+       "saying",
+       4.8,
+       4.88,
+       1.0
+      ],
+      [
+       "maybe",
+       4.88,
+       5.26,
+       0.86
+      ],
+      [
+       "for",
+       5.26,
+       5.52,
+       0.99
+      ],
+      [
+       "40",
+       5.52,
+       5.76,
+       0.82
+      ],
+      [
+       "minutes.",
+       5.76,
+       6.1,
+       0.99
+      ]
+     ],
+     "clarte": 0.69,
+     "ok": false
+    }
+   ]
+  },
+  "12-00": {
+   "id": "12-00",
+   "bloc": 12,
+   "ton": "chaleureux",
+   "text": "The terminal this morning: the Stock Radar. Its stock market section is open to everyone: yesterday's biggest gainers and losers, and the reason behind each one. Enough to understand the market in two minutes, coffee included.",
+   "tts": "The terminal this morning: the Stock Radar. Its stock market section is open to everyone: yesterday's biggest gainers and losers, and the reason behind each one. Enough to understand the market in two minutes, coffee included.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "en-12-00-p1.wav",
+    "seconds": 13.28,
+    "compute": 77,
+    "heard": "The terminal this morning, the StockRadar, its stock market section is open to everyone, yesterday's biggest gainers and losers, and the reason behind each one. Enough to understand the market in two minutes, coffee included.",
+    "wer": 0.054,
+    "extra": 1,
+    "speech": [
+     0.0,
+     13.06
+    ],
+    "rate": 17.3,
+    "mots": [
+     [
+      "The",
+      0.0,
+      0.34,
+      0.77
+     ],
+     [
+      "terminal",
+      0.34,
+      0.68,
+      0.84
+     ],
+     [
+      "this",
+      0.68,
+      0.96,
+      0.99
+     ],
+     [
+      "morning,",
+      0.96,
+      1.3,
+      1.0
+     ],
+     [
+      "the",
+      1.58,
+      1.76,
+      0.86
+     ],
+     [
+      "StockRadar,",
+      1.76,
+      2.62,
+      0.57
+     ],
+     [
+      "its",
+      3.16,
+      3.3,
+      0.88
+     ],
+     [
+      "stock",
+      3.3,
+      3.6,
+      0.89
+     ],
+     [
+      "market",
+      3.6,
+      3.9,
+      0.97
+     ],
+     [
+      "section",
+      3.9,
+      4.24,
+      0.99
+     ],
+     [
+      "is",
+      4.24,
+      4.48,
+      0.99
+     ],
+     [
+      "open",
+      4.48,
+      4.72,
+      1.0
+     ],
+     [
+      "to",
+      4.72,
+      5.04,
+      1.0
+     ],
+     [
+      "everyone,",
+      5.04,
+      5.38,
+      1.0
+     ],
+     [
+      "yesterday's",
+      5.9,
+      6.4,
+      0.98
+     ],
+     [
+      "biggest",
+      6.4,
+      6.66,
+      1.0
+     ],
+     [
+      "gainers",
+      6.66,
+      7.08,
+      1.0
+     ],
+     [
+      "and",
+      7.08,
+      7.3,
+      0.99
+     ],
+     [
+      "losers,",
+      7.3,
+      7.62,
+      1.0
+     ],
+     [
+      "and",
+      8.0,
+      8.1,
+      1.0
+     ],
+     [
+      "the",
+      8.1,
+      8.26,
+      1.0
+     ],
+     [
+      "reason",
+      8.26,
+      8.52,
+      0.99
+     ],
+     [
+      "behind",
+      8.52,
+      8.9,
+      1.0
+     ],
+     [
+      "each",
+      8.9,
+      9.18,
+      1.0
+     ],
+     [
+      "one.",
+      9.18,
+      9.54,
+      1.0
+     ],
+     [
+      "Enough",
+      9.88,
+      10.14,
+      0.98
+     ],
+     [
+      "to",
+      10.14,
+      10.42,
+      1.0
+     ],
+     [
+      "understand",
+      10.42,
+      10.74,
+      1.0
+     ],
+     [
+      "the",
+      10.74,
+      10.98,
+      1.0
+     ],
+     [
+      "market",
+      10.98,
+      11.2,
+      0.99
+     ],
+     [
+      "in",
+      11.2,
+      11.46,
+      0.99
+     ],
+     [
+      "two",
+      11.46,
+      11.64,
+      0.76
+     ],
+     [
+      "minutes,",
+      11.64,
+      12.02,
+      1.0
+     ],
+     [
+      "coffee",
+      12.4,
+      12.58,
+      0.98
+     ],
+     [
+      "included.",
+      12.58,
+      13.06,
+      1.0
+     ]
+    ],
+    "clarte": 0.57,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "en-12-00-p1.wav",
+     "seconds": 13.28,
+     "compute": 77,
+     "heard": "The terminal this morning, the StockRadar, its stock market section is open to everyone, yesterday's biggest gainers and losers, and the reason behind each one. Enough to understand the market in two minutes, coffee included.",
+     "wer": 0.054,
+     "extra": 1,
+     "speech": [
+      0.0,
+      13.06
+     ],
+     "rate": 17.3,
+     "mots": [
+      [
+       "The",
+       0.0,
+       0.34,
+       0.77
+      ],
+      [
+       "terminal",
+       0.34,
+       0.68,
+       0.84
+      ],
+      [
+       "this",
+       0.68,
+       0.96,
+       0.99
+      ],
+      [
+       "morning,",
+       0.96,
+       1.3,
+       1.0
+      ],
+      [
+       "the",
+       1.58,
+       1.76,
+       0.86
+      ],
+      [
+       "StockRadar,",
+       1.76,
+       2.62,
+       0.57
+      ],
+      [
+       "its",
+       3.16,
+       3.3,
+       0.88
+      ],
+      [
+       "stock",
+       3.3,
+       3.6,
+       0.89
+      ],
+      [
+       "market",
+       3.6,
+       3.9,
+       0.97
+      ],
+      [
+       "section",
+       3.9,
+       4.24,
+       0.99
+      ],
+      [
+       "is",
+       4.24,
+       4.48,
+       0.99
+      ],
+      [
+       "open",
+       4.48,
+       4.72,
+       1.0
+      ],
+      [
+       "to",
+       4.72,
+       5.04,
+       1.0
+      ],
+      [
+       "everyone,",
+       5.04,
+       5.38,
+       1.0
+      ],
+      [
+       "yesterday's",
+       5.9,
+       6.4,
+       0.98
+      ],
+      [
+       "biggest",
+       6.4,
+       6.66,
+       1.0
+      ],
+      [
+       "gainers",
+       6.66,
+       7.08,
+       1.0
+      ],
+      [
+       "and",
+       7.08,
+       7.3,
+       0.99
+      ],
+      [
+       "losers,",
+       7.3,
+       7.62,
+       1.0
+      ],
+      [
+       "and",
+       8.0,
+       8.1,
+       1.0
+      ],
+      [
+       "the",
+       8.1,
+       8.26,
+       1.0
+      ],
+      [
+       "reason",
+       8.26,
+       8.52,
+       0.99
+      ],
+      [
+       "behind",
+       8.52,
+       8.9,
+       1.0
+      ],
+      [
+       "each",
+       8.9,
+       9.18,
+       1.0
+      ],
+      [
+       "one.",
+       9.18,
+       9.54,
+       1.0
+      ],
+      [
+       "Enough",
+       9.88,
+       10.14,
+       0.98
+      ],
+      [
+       "to",
+       10.14,
+       10.42,
+       1.0
+      ],
+      [
+       "understand",
+       10.42,
+       10.74,
+       1.0
+      ],
+      [
+       "the",
+       10.74,
+       10.98,
+       1.0
+      ],
+      [
+       "market",
+       10.98,
+       11.2,
+       0.99
+      ],
+      [
+       "in",
+       11.2,
+       11.46,
+       0.99
+      ],
+      [
+       "two",
+       11.46,
+       11.64,
+       0.76
+      ],
+      [
+       "minutes,",
+       11.64,
+       12.02,
+       1.0
+      ],
+      [
+       "coffee",
+       12.4,
+       12.58,
+       0.98
+      ],
+      [
+       "included.",
+       12.58,
+       13.06,
+       1.0
+      ]
+     ],
+     "clarte": 0.57,
+     "ok": true
+    }
+   ]
+  },
+  "13-00": {
+   "id": "13-00",
+   "bloc": 13,
+   "ton": "chaleureux",
+   "text": "A headline is information. Not an order. The market will still be here tomorrow.",
+   "tts": "A headline is information. Not an order. The market will still be here tomorrow.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "en-13-00-p1.wav",
+    "seconds": 5.2,
+    "compute": 33,
+    "heard": "A headline is information, not an order. The market will still be here tomorrow.",
+    "wer": 0.0,
+    "extra": 0,
+    "speech": [
+     0.0,
+     5.08
+    ],
+    "rate": 15.7,
+    "mots": [
+     [
+      "A",
+      0.0,
+      0.34,
+      0.89
+     ],
+     [
+      "headline",
+      0.34,
+      0.66,
+      0.98
+     ],
+     [
+      "is",
+      0.66,
+      0.92,
+      1.0
+     ],
+     [
+      "information,",
+      0.92,
+      1.48,
+      0.98
+     ],
+     [
+      "not",
+      2.1,
+      2.26,
+      1.0
+     ],
+     [
+      "an",
+      2.26,
+      2.44,
+      0.99
+     ],
+     [
+      "order.",
+      2.44,
+      2.68,
+      1.0
+     ],
+     [
+      "The",
+      3.4,
+      3.52,
+      0.99
+     ],
+     [
+      "market",
+      3.52,
+      3.74,
+      0.97
+     ],
+     [
+      "will",
+      3.74,
+      4.02,
+      1.0
+     ],
+     [
+      "still",
+      4.02,
+      4.2,
+      1.0
+     ],
+     [
+      "be",
+      4.2,
+      4.46,
+      1.0
+     ],
+     [
+      "here",
+      4.46,
+      4.68,
+      1.0
+     ],
+     [
+      "tomorrow.",
+      4.68,
+      5.08,
+      0.99
+     ]
+    ],
+    "clarte": 0.89,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "en-13-00-p1.wav",
+     "seconds": 5.2,
+     "compute": 33,
+     "heard": "A headline is information, not an order. The market will still be here tomorrow.",
+     "wer": 0.0,
+     "extra": 0,
+     "speech": [
+      0.0,
+      5.08
+     ],
+     "rate": 15.7,
+     "mots": [
+      [
+       "A",
+       0.0,
+       0.34,
+       0.89
+      ],
+      [
+       "headline",
+       0.34,
+       0.66,
+       0.98
+      ],
+      [
+       "is",
+       0.66,
+       0.92,
+       1.0
+      ],
+      [
+       "information,",
+       0.92,
+       1.48,
+       0.98
+      ],
+      [
+       "not",
+       2.1,
+       2.26,
+       1.0
+      ],
+      [
+       "an",
+       2.26,
+       2.44,
+       0.99
+      ],
+      [
+       "order.",
+       2.44,
+       2.68,
+       1.0
+      ],
+      [
+       "The",
+       3.4,
+       3.52,
+       0.99
+      ],
+      [
+       "market",
+       3.52,
+       3.74,
+       0.97
+      ],
+      [
+       "will",
+       3.74,
+       4.02,
+       1.0
+      ],
+      [
+       "still",
+       4.02,
+       4.2,
+       1.0
+      ],
+      [
+       "be",
+       4.2,
+       4.46,
+       1.0
+      ],
+      [
+       "here",
+       4.46,
+       4.68,
+       1.0
+      ],
+      [
+       "tomorrow.",
+       4.68,
+       5.08,
+       0.99
+      ]
+     ],
+     "clarte": 0.89,
+     "ok": true
+    }
+   ]
+  },
+  "13-01": {
+   "id": "13-01",
+   "bloc": 13,
+   "ton": "chaleureux",
+   "text": "So will your capital, if you protect it. This was Victor Castel. See you tomorrow morning, same time.",
+   "tts": "So will your capital, if you protect it. This was Victor Castel. See you tomorrow morning, same time.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "en-13-01-p1.wav",
+    "seconds": 7.28,
+    "compute": 44,
+    "heard": "So will your capital if you protect it. This was Victor Castel. See you tomorrow morning, same time.",
+    "wer": 0.0,
+    "extra": 0,
+    "speech": [
+     0.0,
+     6.94
+    ],
+    "rate": 14.6,
+    "mots": [
+     [
+      "So",
+      0.0,
+      0.4,
+      0.74
+     ],
+     [
+      "will",
+      0.4,
+      0.58,
+      0.99
+     ],
+     [
+      "your",
+      0.58,
+      0.78,
+      0.99
+     ],
+     [
+      "capital",
+      0.78,
+      1.16,
+      0.81
+     ],
+     [
+      "if",
+      1.16,
+      1.54,
+      0.83
+     ],
+     [
+      "you",
+      1.54,
+      1.76,
+      1.0
+     ],
+     [
+      "protect",
+      1.76,
+      2.02,
+      0.99
+     ],
+     [
+      "it.",
+      2.02,
+      2.52,
+      1.0
+     ],
+     [
+      "This",
+      2.98,
+      3.18,
+      0.99
+     ],
+     [
+      "was",
+      3.18,
+      3.42,
+      1.0
+     ],
+     [
+      "Victor",
+      3.42,
+      3.74,
+      0.98
+     ],
+     [
+      "Castel.",
+      3.74,
+      4.34,
+      0.5
+     ],
+     [
+      "See",
+      4.88,
+      5.08,
+      0.99
+     ],
+     [
+      "you",
+      5.08,
+      5.28,
+      1.0
+     ],
+     [
+      "tomorrow",
+      5.28,
+      5.58,
+      1.0
+     ],
+     [
+      "morning,",
+      5.58,
+      6.08,
+      1.0
+     ],
+     [
+      "same",
+      6.46,
+      6.64,
+      1.0
+     ],
+     [
+      "time.",
+      6.64,
+      6.94,
+      1.0
+     ]
+    ],
+    "clarte": 0.5,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "en-13-01-p1.wav",
+     "seconds": 7.28,
+     "compute": 44,
+     "heard": "So will your capital if you protect it. This was Victor Castel. See you tomorrow morning, same time.",
+     "wer": 0.0,
+     "extra": 0,
+     "speech": [
+      0.0,
+      6.94
+     ],
+     "rate": 14.6,
+     "mots": [
+      [
+       "So",
+       0.0,
+       0.4,
+       0.74
+      ],
+      [
+       "will",
+       0.4,
+       0.58,
+       0.99
+      ],
+      [
+       "your",
+       0.58,
+       0.78,
+       0.99
+      ],
+      [
+       "capital",
+       0.78,
+       1.16,
+       0.81
+      ],
+      [
+       "if",
+       1.16,
+       1.54,
+       0.83
+      ],
+      [
+       "you",
+       1.54,
+       1.76,
+       1.0
+      ],
+      [
+       "protect",
+       1.76,
+       2.02,
+       0.99
+      ],
+      [
+       "it.",
+       2.02,
+       2.52,
+       1.0
+      ],
+      [
+       "This",
+       2.98,
+       3.18,
+       0.99
+      ],
+      [
+       "was",
+       3.18,
+       3.42,
+       1.0
+      ],
+      [
+       "Victor",
+       3.42,
+       3.74,
+       0.98
+      ],
+      [
+       "Castel.",
+       3.74,
+       4.34,
+       0.5
+      ],
+      [
+       "See",
+       4.88,
+       5.08,
+       0.99
+      ],
+      [
+       "you",
+       5.08,
+       5.28,
+       1.0
+      ],
+      [
+       "tomorrow",
+       5.28,
+       5.58,
+       1.0
+      ],
+      [
+       "morning,",
+       5.58,
+       6.08,
+       1.0
+      ],
+      [
+       "same",
+       6.46,
+       6.64,
+       1.0
+      ],
+      [
+       "time.",
+       6.64,
+       6.94,
+       1.0
+      ]
+     ],
+     "clarte": 0.5,
+     "ok": true
+    }
+   ]
+  }
+ }
+}

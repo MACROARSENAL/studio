@@ -1,0 +1,8061 @@
+{
+ "langue": "fr",
+ "phrases": {
+  "00-00": {
+   "id": "00-00",
+   "bloc": 0,
+   "ton": "energique",
+   "text": "Huit heures, les marchés se réveillent. Bonjour la salle ! Ici Victor Castel, et vous écoutez MACROARSENAL Radio.",
+   "tts": "Huit heures, les marchés se réveillent. Bonjour la salle ! Ici Victor Castel, et vous écoutez Macro Arsenal Radio.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "fr-00-00-p1.wav",
+    "seconds": 6.88,
+    "compute": 70,
+    "heard": "Huit heures, les marchés se réveillent. Bonjour la salle, ici Victor Castel et vous écoutez MACROARSENAL Radio.",
+    "wer": 0.0,
+    "extra": 0,
+    "speech": [
+     0.0,
+     6.78
+    ],
+    "rate": 16.8,
+    "mots": [
+     [
+      "Huit",
+      0.0,
+      0.36,
+      0.68
+     ],
+     [
+      "heures,",
+      0.36,
+      0.64,
+      0.99
+     ],
+     [
+      "les",
+      0.72,
+      0.84,
+      0.98
+     ],
+     [
+      "marchés",
+      0.84,
+      1.08,
+      0.97
+     ],
+     [
+      "se",
+      1.08,
+      1.24,
+      1.0
+     ],
+     [
+      "réveillent.",
+      1.24,
+      2.08,
+      0.99
+     ],
+     [
+      "Bonjour",
+      2.3,
+      2.44,
+      0.96
+     ],
+     [
+      "la",
+      2.44,
+      2.72,
+      0.89
+     ],
+     [
+      "salle,",
+      2.72,
+      3.26,
+      0.93
+     ],
+     [
+      "ici",
+      3.6,
+      3.8,
+      0.98
+     ],
+     [
+      "Victor",
+      3.8,
+      4.24,
+      0.98
+     ],
+     [
+      "Castel",
+      4.24,
+      4.7,
+      0.94
+     ],
+     [
+      "et",
+      4.7,
+      5.2,
+      0.74
+     ],
+     [
+      "vous",
+      5.2,
+      5.38,
+      1.0
+     ],
+     [
+      "écoutez",
+      5.38,
+      5.72,
+      0.99
+     ],
+     [
+      "MACROARSENAL",
+      5.72,
+      6.56,
+      0.59
+     ],
+     [
+      "Radio.",
+      6.56,
+      6.78,
+      0.02
+     ]
+    ],
+    "clarte": 0.02,
+    "heure": {
+     "texte": "Huit heures",
+     "duree": 0.64,
+     "mini": 0.34,
+     "confiance": 0.68,
+     "nette": true
+    },
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "fr-00-00-p1.wav",
+     "seconds": 6.88,
+     "compute": 70,
+     "heard": "Huit heures, les marchés se réveillent. Bonjour la salle, ici Victor Castel et vous écoutez MACROARSENAL Radio.",
+     "wer": 0.0,
+     "extra": 0,
+     "speech": [
+      0.0,
+      6.78
+     ],
+     "rate": 16.8,
+     "mots": [
+      [
+       "Huit",
+       0.0,
+       0.36,
+       0.68
+      ],
+      [
+       "heures,",
+       0.36,
+       0.64,
+       0.99
+      ],
+      [
+       "les",
+       0.72,
+       0.84,
+       0.98
+      ],
+      [
+       "marchés",
+       0.84,
+       1.08,
+       0.97
+      ],
+      [
+       "se",
+       1.08,
+       1.24,
+       1.0
+      ],
+      [
+       "réveillent.",
+       1.24,
+       2.08,
+       0.99
+      ],
+      [
+       "Bonjour",
+       2.3,
+       2.44,
+       0.96
+      ],
+      [
+       "la",
+       2.44,
+       2.72,
+       0.89
+      ],
+      [
+       "salle,",
+       2.72,
+       3.26,
+       0.93
+      ],
+      [
+       "ici",
+       3.6,
+       3.8,
+       0.98
+      ],
+      [
+       "Victor",
+       3.8,
+       4.24,
+       0.98
+      ],
+      [
+       "Castel",
+       4.24,
+       4.7,
+       0.94
+      ],
+      [
+       "et",
+       4.7,
+       5.2,
+       0.74
+      ],
+      [
+       "vous",
+       5.2,
+       5.38,
+       1.0
+      ],
+      [
+       "écoutez",
+       5.38,
+       5.72,
+       0.99
+      ],
+      [
+       "MACROARSENAL",
+       5.72,
+       6.56,
+       0.59
+      ],
+      [
+       "Radio.",
+       6.56,
+       6.78,
+       0.02
+      ]
+     ],
+     "clarte": 0.02,
+     "heure": {
+      "texte": "Huit heures",
+      "duree": 0.64,
+      "mini": 0.34,
+      "confiance": 0.68,
+      "nette": true
+     },
+     "ok": true
+    }
+   ]
+  },
+  "00-01": {
+   "id": "00-01",
+   "bloc": 0,
+   "ton": "energique",
+   "text": "Café serré, écrans allumés : on fait le tour du monde en trois minutes.",
+   "tts": "Café serré, écrans allumés : on fait le tour du monde en trois minutes.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "fr-00-01-p1.wav",
+    "seconds": 4.32,
+    "compute": 49,
+    "heard": "Café serré, écran allumé, on fait le tour du monde en 3 minutes.",
+    "wer": 0.0,
+    "extra": 0,
+    "speech": [
+     0.0,
+     4.22
+    ],
+    "rate": 16.8,
+    "mots": [
+     [
+      "Café",
+      0.0,
+      0.5,
+      0.77
+     ],
+     [
+      "serré,",
+      0.5,
+      1.0,
+      0.98
+     ],
+     [
+      "écran",
+      1.22,
+      1.46,
+      0.92
+     ],
+     [
+      "allumé,",
+      1.46,
+      2.08,
+      1.0
+     ],
+     [
+      "on",
+      2.32,
+      2.4,
+      0.96
+     ],
+     [
+      "fait",
+      2.4,
+      2.56,
+      1.0
+     ],
+     [
+      "le",
+      2.56,
+      2.74,
+      0.99
+     ],
+     [
+      "tour",
+      2.74,
+      2.86,
+      0.91
+     ],
+     [
+      "du",
+      2.86,
+      3.06,
+      1.0
+     ],
+     [
+      "monde",
+      3.06,
+      3.26,
+      0.99
+     ],
+     [
+      "en",
+      3.26,
+      3.72,
+      0.98
+     ],
+     [
+      "3",
+      3.72,
+      3.92,
+      0.58
+     ],
+     [
+      "minutes.",
+      3.92,
+      4.22,
+      0.93
+     ]
+    ],
+    "clarte": 0.58,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "fr-00-01-p1.wav",
+     "seconds": 4.32,
+     "compute": 49,
+     "heard": "Café serré, écran allumé, on fait le tour du monde en 3 minutes.",
+     "wer": 0.0,
+     "extra": 0,
+     "speech": [
+      0.0,
+      4.22
+     ],
+     "rate": 16.8,
+     "mots": [
+      [
+       "Café",
+       0.0,
+       0.5,
+       0.77
+      ],
+      [
+       "serré,",
+       0.5,
+       1.0,
+       0.98
+      ],
+      [
+       "écran",
+       1.22,
+       1.46,
+       0.92
+      ],
+      [
+       "allumé,",
+       1.46,
+       2.08,
+       1.0
+      ],
+      [
+       "on",
+       2.32,
+       2.4,
+       0.96
+      ],
+      [
+       "fait",
+       2.4,
+       2.56,
+       1.0
+      ],
+      [
+       "le",
+       2.56,
+       2.74,
+       0.99
+      ],
+      [
+       "tour",
+       2.74,
+       2.86,
+       0.91
+      ],
+      [
+       "du",
+       2.86,
+       3.06,
+       1.0
+      ],
+      [
+       "monde",
+       3.06,
+       3.26,
+       0.99
+      ],
+      [
+       "en",
+       3.26,
+       3.72,
+       0.98
+      ],
+      [
+       "3",
+       3.72,
+       3.92,
+       0.58
+      ],
+      [
+       "minutes.",
+       3.92,
+       4.22,
+       0.93
+      ]
+     ],
+     "clarte": 0.58,
+     "ok": true
+    }
+   ]
+  },
+  "01-00": {
+   "id": "01-00",
+   "bloc": 1,
+   "ton": "net",
+   "text": "Les titres de ce jeudi. La BCE et la Banque d'Angleterre décident de leurs taux. Le pétrole remonte, après des attaques contre des pétroliers dans le Golfe.",
+   "tts": "Les titres de ce jeudi. La BCE et la Banque d'Angleterre décident de leurs taux. Le pétrole remonte, après des attaques contre des pétroliers dans le Golfe.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "fr-01-00-p1.wav",
+    "seconds": 8.72,
+    "compute": 79,
+    "heard": "Les titres de ce jeudi. La BCE et la Banque d'Angleterre décident de leur taux. Le pétrole remonte après des attaques contre des pétroliers dans le golfe.",
+    "wer": 0.0,
+    "extra": 0,
+    "speech": [
+     0.0,
+     8.66
+    ],
+    "rate": 18.0,
+    "mots": [
+     [
+      "Les",
+      0.0,
+      0.44,
+      0.91
+     ],
+     [
+      "titres",
+      0.44,
+      0.76,
+      1.0
+     ],
+     [
+      "de",
+      0.76,
+      0.96,
+      1.0
+     ],
+     [
+      "ce",
+      0.96,
+      1.08,
+      1.0
+     ],
+     [
+      "jeudi.",
+      1.08,
+      1.44,
+      0.98
+     ],
+     [
+      "La",
+      1.82,
+      2.06,
+      0.95
+     ],
+     [
+      "BCE",
+      2.06,
+      2.46,
+      1.0
+     ],
+     [
+      "et",
+      2.46,
+      2.92,
+      0.99
+     ],
+     [
+      "la",
+      2.92,
+      3.1,
+      1.0
+     ],
+     [
+      "Banque",
+      3.1,
+      3.28,
+      0.94
+     ],
+     [
+      "d",
+      3.28,
+      3.36,
+      0.99
+     ],
+     [
+      "'Angleterre",
+      3.36,
+      3.92,
+      1.0
+     ],
+     [
+      "décident",
+      3.92,
+      4.34,
+      0.99
+     ],
+     [
+      "de",
+      4.34,
+      4.5,
+      1.0
+     ],
+     [
+      "leur",
+      4.5,
+      4.66,
+      0.82
+     ],
+     [
+      "taux.",
+      4.66,
+      5.04,
+      0.99
+     ],
+     [
+      "Le",
+      5.26,
+      5.38,
+      0.99
+     ],
+     [
+      "pétrole",
+      5.38,
+      5.76,
+      1.0
+     ],
+     [
+      "remonte",
+      5.76,
+      6.28,
+      1.0
+     ],
+     [
+      "après",
+      6.28,
+      6.66,
+      0.9
+     ],
+     [
+      "des",
+      6.66,
+      6.92,
+      0.99
+     ],
+     [
+      "attaques",
+      6.92,
+      7.26,
+      1.0
+     ],
+     [
+      "contre",
+      7.26,
+      7.5,
+      1.0
+     ],
+     [
+      "des",
+      7.5,
+      7.7,
+      0.98
+     ],
+     [
+      "pétroliers",
+      7.7,
+      8.08,
+      0.99
+     ],
+     [
+      "dans",
+      8.08,
+      8.22,
+      1.0
+     ],
+     [
+      "le",
+      8.22,
+      8.36,
+      1.0
+     ],
+     [
+      "golfe.",
+      8.36,
+      8.66,
+      0.69
+     ]
+    ],
+    "clarte": 0.69,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "fr-01-00-p1.wav",
+     "seconds": 8.72,
+     "compute": 79,
+     "heard": "Les titres de ce jeudi. La BCE et la Banque d'Angleterre décident de leur taux. Le pétrole remonte après des attaques contre des pétroliers dans le golfe.",
+     "wer": 0.0,
+     "extra": 0,
+     "speech": [
+      0.0,
+      8.66
+     ],
+     "rate": 18.0,
+     "mots": [
+      [
+       "Les",
+       0.0,
+       0.44,
+       0.91
+      ],
+      [
+       "titres",
+       0.44,
+       0.76,
+       1.0
+      ],
+      [
+       "de",
+       0.76,
+       0.96,
+       1.0
+      ],
+      [
+       "ce",
+       0.96,
+       1.08,
+       1.0
+      ],
+      [
+       "jeudi.",
+       1.08,
+       1.44,
+       0.98
+      ],
+      [
+       "La",
+       1.82,
+       2.06,
+       0.95
+      ],
+      [
+       "BCE",
+       2.06,
+       2.46,
+       1.0
+      ],
+      [
+       "et",
+       2.46,
+       2.92,
+       0.99
+      ],
+      [
+       "la",
+       2.92,
+       3.1,
+       1.0
+      ],
+      [
+       "Banque",
+       3.1,
+       3.28,
+       0.94
+      ],
+      [
+       "d",
+       3.28,
+       3.36,
+       0.99
+      ],
+      [
+       "'Angleterre",
+       3.36,
+       3.92,
+       1.0
+      ],
+      [
+       "décident",
+       3.92,
+       4.34,
+       0.99
+      ],
+      [
+       "de",
+       4.34,
+       4.5,
+       1.0
+      ],
+      [
+       "leur",
+       4.5,
+       4.66,
+       0.82
+      ],
+      [
+       "taux.",
+       4.66,
+       5.04,
+       0.99
+      ],
+      [
+       "Le",
+       5.26,
+       5.38,
+       0.99
+      ],
+      [
+       "pétrole",
+       5.38,
+       5.76,
+       1.0
+      ],
+      [
+       "remonte",
+       5.76,
+       6.28,
+       1.0
+      ],
+      [
+       "après",
+       6.28,
+       6.66,
+       0.9
+      ],
+      [
+       "des",
+       6.66,
+       6.92,
+       0.99
+      ],
+      [
+       "attaques",
+       6.92,
+       7.26,
+       1.0
+      ],
+      [
+       "contre",
+       7.26,
+       7.5,
+       1.0
+      ],
+      [
+       "des",
+       7.5,
+       7.7,
+       0.98
+      ],
+      [
+       "pétroliers",
+       7.7,
+       8.08,
+       0.99
+      ],
+      [
+       "dans",
+       8.08,
+       8.22,
+       1.0
+      ],
+      [
+       "le",
+       8.22,
+       8.36,
+       1.0
+      ],
+      [
+       "golfe.",
+       8.36,
+       8.66,
+       0.69
+      ]
+     ],
+     "clarte": 0.69,
+     "ok": true
+    }
+   ]
+  },
+  "01-01": {
+   "id": "01-01",
+   "bloc": 1,
+   "ton": "net",
+   "text": "Et Wall Street rebondit avec les puces.",
+   "tts": "Et Wall Street rebondit avec les puces.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "fr-01-01-p1.wav",
+    "seconds": 2.0,
+    "compute": 25,
+    "heard": "Et Wall Street rebondit avec les puces.",
+    "wer": 0.0,
+    "extra": 0,
+    "speech": [
+     0.0,
+     1.84
+    ],
+    "rate": 21.2,
+    "mots": [
+     [
+      "Et",
+      0.0,
+      0.3,
+      0.1
+     ],
+     [
+      "Wall",
+      0.3,
+      0.52,
+      0.97
+     ],
+     [
+      "Street",
+      0.52,
+      0.76,
+      0.96
+     ],
+     [
+      "rebondit",
+      0.76,
+      1.28,
+      0.95
+     ],
+     [
+      "avec",
+      1.28,
+      1.44,
+      1.0
+     ],
+     [
+      "les",
+      1.44,
+      1.6,
+      0.99
+     ],
+     [
+      "puces.",
+      1.6,
+      1.84,
+      0.98
+     ]
+    ],
+    "clarte": 0.1,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "fr-01-01-p1.wav",
+     "seconds": 2.0,
+     "compute": 25,
+     "heard": "Et Wall Street rebondit avec les puces.",
+     "wer": 0.0,
+     "extra": 0,
+     "speech": [
+      0.0,
+      1.84
+     ],
+     "rate": 21.2,
+     "mots": [
+      [
+       "Et",
+       0.0,
+       0.3,
+       0.1
+      ],
+      [
+       "Wall",
+       0.3,
+       0.52,
+       0.97
+      ],
+      [
+       "Street",
+       0.52,
+       0.76,
+       0.96
+      ],
+      [
+       "rebondit",
+       0.76,
+       1.28,
+       0.95
+      ],
+      [
+       "avec",
+       1.28,
+       1.44,
+       1.0
+      ],
+      [
+       "les",
+       1.44,
+       1.6,
+       0.99
+      ],
+      [
+       "puces.",
+       1.6,
+       1.84,
+       0.98
+      ]
+     ],
+     "clarte": 0.1,
+     "ok": true
+    }
+   ]
+  },
+  "02-00": {
+   "id": "02-00",
+   "bloc": 2,
+   "ton": "pose",
+   "text": "Le monde ce matin. Près de Bassora, en Irak, deux pétroliers ont été touchés par des drones, selon des responsables cités par Reuters ; les équipages ont été évacués.",
+   "tts": "Le monde ce matin. Près de Bassora, en Irak, deux pétroliers ont été touchés par des drones, selon des responsables cités par Reuters ; les équipages ont été évacués.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "fr-02-00-p1.wav",
+    "seconds": 9.12,
+    "compute": 80,
+    "heard": "Le monde ce matin. Près de Bassora, en Irak, deux pétroliers ont été touchés par des drones, selon des responsables cités par OTHERS. Les équipages ont été évacués.",
+    "wer": 0.036,
+    "extra": 1,
+    "speech": [
+     0.0,
+     9.04
+    ],
+    "rate": 18.4,
+    "mots": [
+     [
+      "Le",
+      0.0,
+      0.54,
+      0.58
+     ],
+     [
+      "monde",
+      0.54,
+      0.68,
+      0.96
+     ],
+     [
+      "ce",
+      0.68,
+      0.9,
+      0.91
+     ],
+     [
+      "matin.",
+      0.9,
+      1.28,
+      1.0
+     ],
+     [
+      "Près",
+      1.72,
+      1.84,
+      0.98
+     ],
+     [
+      "de",
+      1.84,
+      2.02,
+      1.0
+     ],
+     [
+      "Bassora,",
+      2.02,
+      2.46,
+      0.67
+     ],
+     [
+      "en",
+      2.74,
+      2.86,
+      0.99
+     ],
+     [
+      "Irak,",
+      2.86,
+      3.38,
+      0.98
+     ],
+     [
+      "deux",
+      3.52,
+      3.66,
+      0.87
+     ],
+     [
+      "pétroliers",
+      3.66,
+      4.04,
+      0.97
+     ],
+     [
+      "ont",
+      4.04,
+      4.2,
+      1.0
+     ],
+     [
+      "été",
+      4.2,
+      4.38,
+      1.0
+     ],
+     [
+      "touchés",
+      4.38,
+      4.64,
+      0.99
+     ],
+     [
+      "par",
+      4.64,
+      4.82,
+      1.0
+     ],
+     [
+      "des",
+      4.82,
+      4.98,
+      1.0
+     ],
+     [
+      "drones,",
+      4.98,
+      5.22,
+      0.99
+     ],
+     [
+      "selon",
+      5.66,
+      5.76,
+      1.0
+     ],
+     [
+      "des",
+      5.76,
+      6.0,
+      0.94
+     ],
+     [
+      "responsables",
+      6.0,
+      6.46,
+      1.0
+     ],
+     [
+      "cités",
+      6.46,
+      6.66,
+      1.0
+     ],
+     [
+      "par",
+      6.66,
+      6.9,
+      1.0
+     ],
+     [
+      "OTHERS.",
+      6.9,
+      7.28,
+      0.44
+     ],
+     [
+      "Les",
+      7.76,
+      7.92,
+      0.99
+     ],
+     [
+      "équipages",
+      7.92,
+      8.28,
+      0.99
+     ],
+     [
+      "ont",
+      8.28,
+      8.44,
+      0.99
+     ],
+     [
+      "été",
+      8.44,
+      8.64,
+      1.0
+     ],
+     [
+      "évacués.",
+      8.64,
+      9.04,
+      0.99
+     ]
+    ],
+    "clarte": 0.44,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "fr-02-00-p1.wav",
+     "seconds": 9.12,
+     "compute": 80,
+     "heard": "Le monde ce matin. Près de Bassora, en Irak, deux pétroliers ont été touchés par des drones, selon des responsables cités par OTHERS. Les équipages ont été évacués.",
+     "wer": 0.036,
+     "extra": 1,
+     "speech": [
+      0.0,
+      9.04
+     ],
+     "rate": 18.4,
+     "mots": [
+      [
+       "Le",
+       0.0,
+       0.54,
+       0.58
+      ],
+      [
+       "monde",
+       0.54,
+       0.68,
+       0.96
+      ],
+      [
+       "ce",
+       0.68,
+       0.9,
+       0.91
+      ],
+      [
+       "matin.",
+       0.9,
+       1.28,
+       1.0
+      ],
+      [
+       "Près",
+       1.72,
+       1.84,
+       0.98
+      ],
+      [
+       "de",
+       1.84,
+       2.02,
+       1.0
+      ],
+      [
+       "Bassora,",
+       2.02,
+       2.46,
+       0.67
+      ],
+      [
+       "en",
+       2.74,
+       2.86,
+       0.99
+      ],
+      [
+       "Irak,",
+       2.86,
+       3.38,
+       0.98
+      ],
+      [
+       "deux",
+       3.52,
+       3.66,
+       0.87
+      ],
+      [
+       "pétroliers",
+       3.66,
+       4.04,
+       0.97
+      ],
+      [
+       "ont",
+       4.04,
+       4.2,
+       1.0
+      ],
+      [
+       "été",
+       4.2,
+       4.38,
+       1.0
+      ],
+      [
+       "touchés",
+       4.38,
+       4.64,
+       0.99
+      ],
+      [
+       "par",
+       4.64,
+       4.82,
+       1.0
+      ],
+      [
+       "des",
+       4.82,
+       4.98,
+       1.0
+      ],
+      [
+       "drones,",
+       4.98,
+       5.22,
+       0.99
+      ],
+      [
+       "selon",
+       5.66,
+       5.76,
+       1.0
+      ],
+      [
+       "des",
+       5.76,
+       6.0,
+       0.94
+      ],
+      [
+       "responsables",
+       6.0,
+       6.46,
+       1.0
+      ],
+      [
+       "cités",
+       6.46,
+       6.66,
+       1.0
+      ],
+      [
+       "par",
+       6.66,
+       6.9,
+       1.0
+      ],
+      [
+       "OTHERS.",
+       6.9,
+       7.28,
+       0.44
+      ],
+      [
+       "Les",
+       7.76,
+       7.92,
+       0.99
+      ],
+      [
+       "équipages",
+       7.92,
+       8.28,
+       0.99
+      ],
+      [
+       "ont",
+       8.28,
+       8.44,
+       0.99
+      ],
+      [
+       "été",
+       8.44,
+       8.64,
+       1.0
+      ],
+      [
+       "évacués.",
+       8.64,
+       9.04,
+       0.99
+      ]
+     ],
+     "clarte": 0.44,
+     "ok": true
+    }
+   ]
+  },
+  "02-01": {
+   "id": "02-01",
+   "bloc": 2,
+   "ton": "pose",
+   "text": "L'Iran affirme que quatre pétroliers sont en feu dans le détroit d'Ormuz, une information que Reuters n'a pas pu vérifier. D'habitude, ce genre de nouvelle soutient le pétrole et les valeurs refuges.",
+   "tts": "L'Iran affirme que quatre pétroliers sont en feu dans le détroit d'Ormouze, une information que Reuters n'a pas pu vérifier. D'habitude, ce genre de nouvelle soutient le pétrole et les valeurs refuges.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "fr-02-01-p1.wav",
+    "seconds": 10.24,
+    "compute": 89,
+    "heard": "L'Iran affirme que quatre pétroliers sont en feu dans le détroit d'Ormouz, une information que Reuters n'a pas pu vérifier. D'habitude, ce genre de nouvelles soutient le pétrole et les valeurs refuge.",
+    "wer": 0.028,
+    "extra": 1,
+    "speech": [
+     0.0,
+     10.1
+    ],
+    "rate": 19.9,
+    "mots": [
+     [
+      "L",
+      0.0,
+      0.5,
+      0.84
+     ],
+     [
+      "'Iran",
+      0.5,
+      0.62,
+      0.98
+     ],
+     [
+      "affirme",
+      0.62,
+      1.04,
+      0.92
+     ],
+     [
+      "que",
+      1.04,
+      1.24,
+      1.0
+     ],
+     [
+      "quatre",
+      1.24,
+      1.54,
+      0.71
+     ],
+     [
+      "pétroliers",
+      1.54,
+      2.0,
+      0.98
+     ],
+     [
+      "sont",
+      2.0,
+      2.26,
+      1.0
+     ],
+     [
+      "en",
+      2.26,
+      2.46,
+      0.99
+     ],
+     [
+      "feu",
+      2.46,
+      2.54,
+      0.96
+     ],
+     [
+      "dans",
+      2.54,
+      2.72,
+      1.0
+     ],
+     [
+      "le",
+      2.72,
+      2.88,
+      1.0
+     ],
+     [
+      "détroit",
+      2.88,
+      3.16,
+      0.77
+     ],
+     [
+      "d",
+      3.16,
+      3.28,
+      0.97
+     ],
+     [
+      "'Ormouz,",
+      3.28,
+      3.78,
+      0.73
+     ],
+     [
+      "une",
+      4.12,
+      4.26,
+      0.99
+     ],
+     [
+      "information",
+      4.26,
+      4.7,
+      0.97
+     ],
+     [
+      "que",
+      4.7,
+      4.94,
+      1.0
+     ],
+     [
+      "Reuters",
+      4.94,
+      5.28,
+      0.74
+     ],
+     [
+      "n",
+      5.28,
+      5.5,
+      1.0
+     ],
+     [
+      "'a",
+      5.5,
+      5.52,
+      1.0
+     ],
+     [
+      "pas",
+      5.52,
+      5.64,
+      0.99
+     ],
+     [
+      "pu",
+      5.64,
+      5.76,
+      1.0
+     ],
+     [
+      "vérifier.",
+      5.76,
+      6.24,
+      1.0
+     ],
+     [
+      "D",
+      6.68,
+      6.74,
+      0.99
+     ],
+     [
+      "'habitude,",
+      6.74,
+      7.14,
+      1.0
+     ],
+     [
+      "ce",
+      7.66,
+      7.7,
+      0.99
+     ],
+     [
+      "genre",
+      7.7,
+      7.9,
+      1.0
+     ],
+     [
+      "de",
+      7.9,
+      8.06,
+      1.0
+     ],
+     [
+      "nouvelles",
+      8.06,
+      8.24,
+      0.93
+     ],
+     [
+      "soutient",
+      8.24,
+      8.62,
+      0.99
+     ],
+     [
+      "le",
+      8.62,
+      8.82,
+      1.0
+     ],
+     [
+      "pétrole",
+      8.82,
+      9.22,
+      0.99
+     ],
+     [
+      "et",
+      9.22,
+      9.46,
+      0.99
+     ],
+     [
+      "les",
+      9.46,
+      9.6,
+      1.0
+     ],
+     [
+      "valeurs",
+      9.6,
+      9.82,
+      1.0
+     ],
+     [
+      "refuge.",
+      9.82,
+      10.1,
+      0.65
+     ]
+    ],
+    "clarte": 0.65,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "fr-02-01-p1.wav",
+     "seconds": 10.24,
+     "compute": 89,
+     "heard": "L'Iran affirme que quatre pétroliers sont en feu dans le détroit d'Ormouz, une information que Reuters n'a pas pu vérifier. D'habitude, ce genre de nouvelles soutient le pétrole et les valeurs refuge.",
+     "wer": 0.028,
+     "extra": 1,
+     "speech": [
+      0.0,
+      10.1
+     ],
+     "rate": 19.9,
+     "mots": [
+      [
+       "L",
+       0.0,
+       0.5,
+       0.84
+      ],
+      [
+       "'Iran",
+       0.5,
+       0.62,
+       0.98
+      ],
+      [
+       "affirme",
+       0.62,
+       1.04,
+       0.92
+      ],
+      [
+       "que",
+       1.04,
+       1.24,
+       1.0
+      ],
+      [
+       "quatre",
+       1.24,
+       1.54,
+       0.71
+      ],
+      [
+       "pétroliers",
+       1.54,
+       2.0,
+       0.98
+      ],
+      [
+       "sont",
+       2.0,
+       2.26,
+       1.0
+      ],
+      [
+       "en",
+       2.26,
+       2.46,
+       0.99
+      ],
+      [
+       "feu",
+       2.46,
+       2.54,
+       0.96
+      ],
+      [
+       "dans",
+       2.54,
+       2.72,
+       1.0
+      ],
+      [
+       "le",
+       2.72,
+       2.88,
+       1.0
+      ],
+      [
+       "détroit",
+       2.88,
+       3.16,
+       0.77
+      ],
+      [
+       "d",
+       3.16,
+       3.28,
+       0.97
+      ],
+      [
+       "'Ormouz,",
+       3.28,
+       3.78,
+       0.73
+      ],
+      [
+       "une",
+       4.12,
+       4.26,
+       0.99
+      ],
+      [
+       "information",
+       4.26,
+       4.7,
+       0.97
+      ],
+      [
+       "que",
+       4.7,
+       4.94,
+       1.0
+      ],
+      [
+       "Reuters",
+       4.94,
+       5.28,
+       0.74
+      ],
+      [
+       "n",
+       5.28,
+       5.5,
+       1.0
+      ],
+      [
+       "'a",
+       5.5,
+       5.52,
+       1.0
+      ],
+      [
+       "pas",
+       5.52,
+       5.64,
+       0.99
+      ],
+      [
+       "pu",
+       5.64,
+       5.76,
+       1.0
+      ],
+      [
+       "vérifier.",
+       5.76,
+       6.24,
+       1.0
+      ],
+      [
+       "D",
+       6.68,
+       6.74,
+       0.99
+      ],
+      [
+       "'habitude,",
+       6.74,
+       7.14,
+       1.0
+      ],
+      [
+       "ce",
+       7.66,
+       7.7,
+       0.99
+      ],
+      [
+       "genre",
+       7.7,
+       7.9,
+       1.0
+      ],
+      [
+       "de",
+       7.9,
+       8.06,
+       1.0
+      ],
+      [
+       "nouvelles",
+       8.06,
+       8.24,
+       0.93
+      ],
+      [
+       "soutient",
+       8.24,
+       8.62,
+       0.99
+      ],
+      [
+       "le",
+       8.62,
+       8.82,
+       1.0
+      ],
+      [
+       "pétrole",
+       8.82,
+       9.22,
+       0.99
+      ],
+      [
+       "et",
+       9.22,
+       9.46,
+       0.99
+      ],
+      [
+       "les",
+       9.46,
+       9.6,
+       1.0
+      ],
+      [
+       "valeurs",
+       9.6,
+       9.82,
+       1.0
+      ],
+      [
+       "refuge.",
+       9.82,
+       10.1,
+       0.65
+      ]
+     ],
+     "clarte": 0.65,
+     "ok": true
+    }
+   ]
+  },
+  "02-02": {
+   "id": "02-02",
+   "bloc": 2,
+   "ton": "pose",
+   "text": "Ce matin, le Brent reprend environ deux pour cent, près de quatre-vingt-huit dollars le baril.",
+   "tts": "Ce matin, le Brent reprend environ deux pour cent, près de quatre-vingt-huit dollars le baril.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "fr-02-02-p1.wav",
+    "seconds": 4.08,
+    "compute": 42,
+    "heard": "Ce matin, le Brent reprend environ 2 %, près de 88 $ le baril.",
+    "wer": 0.059,
+    "extra": 0,
+    "speech": [
+     0.0,
+     3.9
+    ],
+    "rate": 24.1,
+    "mots": [
+     [
+      "Ce",
+      0.0,
+      0.34,
+      0.94
+     ],
+     [
+      "matin,",
+      0.34,
+      0.58,
+      1.0
+     ],
+     [
+      "le",
+      0.72,
+      0.84,
+      0.98
+     ],
+     [
+      "Brent",
+      0.84,
+      1.0,
+      0.98
+     ],
+     [
+      "reprend",
+      1.0,
+      1.34,
+      1.0
+     ],
+     [
+      "environ",
+      1.34,
+      1.68,
+      0.97
+     ],
+     [
+      "2",
+      1.68,
+      1.9,
+      0.97
+     ],
+     [
+      "%,",
+      1.9,
+      2.44,
+      0.62
+     ],
+     [
+      "près",
+      2.44,
+      2.64,
+      0.99
+     ],
+     [
+      "de",
+      2.64,
+      2.84,
+      1.0
+     ],
+     [
+      "88",
+      2.84,
+      3.22,
+      0.99
+     ],
+     [
+      "$",
+      3.22,
+      3.52,
+      0.65
+     ],
+     [
+      "le",
+      3.52,
+      3.68,
+      0.99
+     ],
+     [
+      "baril.",
+      3.68,
+      3.9,
+      0.9
+     ]
+    ],
+    "clarte": 0.62,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "fr-02-02-p1.wav",
+     "seconds": 4.08,
+     "compute": 42,
+     "heard": "Ce matin, le Brent reprend environ 2 %, près de 88 $ le baril.",
+     "wer": 0.059,
+     "extra": 0,
+     "speech": [
+      0.0,
+      3.9
+     ],
+     "rate": 24.1,
+     "mots": [
+      [
+       "Ce",
+       0.0,
+       0.34,
+       0.94
+      ],
+      [
+       "matin,",
+       0.34,
+       0.58,
+       1.0
+      ],
+      [
+       "le",
+       0.72,
+       0.84,
+       0.98
+      ],
+      [
+       "Brent",
+       0.84,
+       1.0,
+       0.98
+      ],
+      [
+       "reprend",
+       1.0,
+       1.34,
+       1.0
+      ],
+      [
+       "environ",
+       1.34,
+       1.68,
+       0.97
+      ],
+      [
+       "2",
+       1.68,
+       1.9,
+       0.97
+      ],
+      [
+       "%,",
+       1.9,
+       2.44,
+       0.62
+      ],
+      [
+       "près",
+       2.44,
+       2.64,
+       0.99
+      ],
+      [
+       "de",
+       2.64,
+       2.84,
+       1.0
+      ],
+      [
+       "88",
+       2.84,
+       3.22,
+       0.99
+      ],
+      [
+       "$",
+       3.22,
+       3.52,
+       0.65
+      ],
+      [
+       "le",
+       3.52,
+       3.68,
+       0.99
+      ],
+      [
+       "baril.",
+       3.68,
+       3.9,
+       0.9
+      ]
+     ],
+     "clarte": 0.62,
+     "ok": true
+    }
+   ]
+  },
+  "03-00": {
+   "id": "03-00",
+   "bloc": 3,
+   "ton": "net",
+   "text": "Wall Street rebondit : le S&P cinq cents gagne un virgule deux pour cent. Les puces mènent la danse : Micron prend près de huit pour cent, après un accord de huit milliards et demi de dollars avec Apple.",
+   "tts": "Wall Street rebondit : le S et P cinq cents gagne un virgule deux pour cent. Les puces mènent la danse : Maïcronne prend près de huit pour cent, après un accord de huit milliards et demi de dollars avec Apple.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "fr-03-00-p1.wav",
+    "seconds": 11.84,
+    "compute": 110,
+    "heard": "Wall Street rebondit, le SCP-500 gagne 1,2%, les puces mènent la danse, Micron prend près de 8%, après un accord de 8 milliards et demi de dollars avec Apple.",
+    "wer": 0.053,
+    "extra": 1,
+    "speech": [
+     0.0,
+     11.72
+    ],
+    "rate": 17.8,
+    "mots": [
+     [
+      "Wall",
+      0.0,
+      0.46,
+      0.83
+     ],
+     [
+      "Street",
+      0.46,
+      0.84,
+      0.89
+     ],
+     [
+      "rebondit,",
+      0.84,
+      1.66,
+      0.98
+     ],
+     [
+      "le",
+      1.94,
+      2.2,
+      0.98
+     ],
+     [
+      "SCP",
+      2.2,
+      2.56,
+      0.69
+     ],
+     [
+      "-500",
+      2.56,
+      3.24,
+      0.75
+     ],
+     [
+      "gagne",
+      3.24,
+      3.66,
+      1.0
+     ],
+     [
+      "1",
+      3.66,
+      3.86,
+      0.94
+     ],
+     [
+      ",2%,",
+      3.86,
+      5.08,
+      0.78
+     ],
+     [
+      "les",
+      5.08,
+      5.52,
+      0.96
+     ],
+     [
+      "puces",
+      5.52,
+      5.9,
+      0.95
+     ],
+     [
+      "mènent",
+      5.9,
+      6.12,
+      0.97
+     ],
+     [
+      "la",
+      6.12,
+      6.32,
+      1.0
+     ],
+     [
+      "danse,",
+      6.32,
+      6.8,
+      0.98
+     ],
+     [
+      "Micron",
+      7.08,
+      7.46,
+      0.77
+     ],
+     [
+      "prend",
+      7.46,
+      7.68,
+      1.0
+     ],
+     [
+      "près",
+      7.68,
+      7.9,
+      0.99
+     ],
+     [
+      "de",
+      7.9,
+      8.12,
+      1.0
+     ],
+     [
+      "8%,",
+      8.12,
+      8.96,
+      0.73
+     ],
+     [
+      "après",
+      8.96,
+      9.22,
+      1.0
+     ],
+     [
+      "un",
+      9.22,
+      9.4,
+      1.0
+     ],
+     [
+      "accord",
+      9.4,
+      9.6,
+      1.0
+     ],
+     [
+      "de",
+      9.6,
+      9.88,
+      1.0
+     ],
+     [
+      "8",
+      9.88,
+      10.04,
+      0.98
+     ],
+     [
+      "milliards",
+      10.04,
+      10.32,
+      0.46
+     ],
+     [
+      "et",
+      10.32,
+      10.46,
+      0.98
+     ],
+     [
+      "demi",
+      10.46,
+      10.64,
+      0.88
+     ],
+     [
+      "de",
+      10.64,
+      10.86,
+      0.98
+     ],
+     [
+      "dollars",
+      10.86,
+      11.12,
+      0.94
+     ],
+     [
+      "avec",
+      11.12,
+      11.4,
+      0.99
+     ],
+     [
+      "Apple.",
+      11.4,
+      11.72,
+      1.0
+     ]
+    ],
+    "clarte": 0.46,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "fr-03-00-p1.wav",
+     "seconds": 11.84,
+     "compute": 110,
+     "heard": "Wall Street rebondit, le SCP-500 gagne 1,2%, les puces mènent la danse, Micron prend près de 8%, après un accord de 8 milliards et demi de dollars avec Apple.",
+     "wer": 0.053,
+     "extra": 1,
+     "speech": [
+      0.0,
+      11.72
+     ],
+     "rate": 17.8,
+     "mots": [
+      [
+       "Wall",
+       0.0,
+       0.46,
+       0.83
+      ],
+      [
+       "Street",
+       0.46,
+       0.84,
+       0.89
+      ],
+      [
+       "rebondit,",
+       0.84,
+       1.66,
+       0.98
+      ],
+      [
+       "le",
+       1.94,
+       2.2,
+       0.98
+      ],
+      [
+       "SCP",
+       2.2,
+       2.56,
+       0.69
+      ],
+      [
+       "-500",
+       2.56,
+       3.24,
+       0.75
+      ],
+      [
+       "gagne",
+       3.24,
+       3.66,
+       1.0
+      ],
+      [
+       "1",
+       3.66,
+       3.86,
+       0.94
+      ],
+      [
+       ",2%,",
+       3.86,
+       5.08,
+       0.78
+      ],
+      [
+       "les",
+       5.08,
+       5.52,
+       0.96
+      ],
+      [
+       "puces",
+       5.52,
+       5.9,
+       0.95
+      ],
+      [
+       "mènent",
+       5.9,
+       6.12,
+       0.97
+      ],
+      [
+       "la",
+       6.12,
+       6.32,
+       1.0
+      ],
+      [
+       "danse,",
+       6.32,
+       6.8,
+       0.98
+      ],
+      [
+       "Micron",
+       7.08,
+       7.46,
+       0.77
+      ],
+      [
+       "prend",
+       7.46,
+       7.68,
+       1.0
+      ],
+      [
+       "près",
+       7.68,
+       7.9,
+       0.99
+      ],
+      [
+       "de",
+       7.9,
+       8.12,
+       1.0
+      ],
+      [
+       "8%,",
+       8.12,
+       8.96,
+       0.73
+      ],
+      [
+       "après",
+       8.96,
+       9.22,
+       1.0
+      ],
+      [
+       "un",
+       9.22,
+       9.4,
+       1.0
+      ],
+      [
+       "accord",
+       9.4,
+       9.6,
+       1.0
+      ],
+      [
+       "de",
+       9.6,
+       9.88,
+       1.0
+      ],
+      [
+       "8",
+       9.88,
+       10.04,
+       0.98
+      ],
+      [
+       "milliards",
+       10.04,
+       10.32,
+       0.46
+      ],
+      [
+       "et",
+       10.32,
+       10.46,
+       0.98
+      ],
+      [
+       "demi",
+       10.46,
+       10.64,
+       0.88
+      ],
+      [
+       "de",
+       10.64,
+       10.86,
+       0.98
+      ],
+      [
+       "dollars",
+       10.86,
+       11.12,
+       0.94
+      ],
+      [
+       "avec",
+       11.12,
+       11.4,
+       0.99
+      ],
+      [
+       "Apple.",
+       11.4,
+       11.72,
+       1.0
+      ]
+     ],
+     "clarte": 0.46,
+     "ok": true
+    }
+   ]
+  },
+  "04-00": {
+   "id": "04-00",
+   "bloc": 4,
+   "ton": "net",
+   "text": "L'Europe, elle, recule : le CAC quarante perd un virgule quatre pour cent, sa cinquième baisse de suite. Cette nuit, l'Asie a suivi Wall Street, Tokyo et Taïwan en tête, avec des hausses de près de trois pour cent ou plus.",
+   "tts": "L'Europe, elle, recule : le CAC quarante perd un virgule quatre pour cent, sa cinquième baisse de suite. Cette nuit, l'Asie a suivi Wall Street, Tokyo et Taïwan en tête, avec des hausses de près de trois pour cent ou plus.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "fr-04-00-p1.wav",
+    "seconds": 13.92,
+    "compute": 127,
+    "heard": "L'Europe, elle, recule. Le CAC 40 perd 1,4%, sa cinquième baisse de suite. Cette nuit, l'Asie a suivi Wall Street, Tokyo et Taiwan en tête, avec des hausses de près de 3% ou plus.",
+    "wer": 0.0,
+    "extra": 0,
+    "speech": [
+     0.0,
+     13.82
+    ],
+    "rate": 16.1,
+    "mots": [
+     [
+      "L",
+      0.0,
+      0.36,
+      0.85
+     ],
+     [
+      "'Europe,",
+      0.36,
+      0.7,
+      0.98
+     ],
+     [
+      "elle,",
+      0.92,
+      1.24,
+      0.96
+     ],
+     [
+      "recule.",
+      1.58,
+      1.96,
+      1.0
+     ],
+     [
+      "Le",
+      2.3,
+      2.54,
+      0.99
+     ],
+     [
+      "CAC",
+      2.54,
+      2.84,
+      0.86
+     ],
+     [
+      "40",
+      2.84,
+      3.34,
+      0.9
+     ],
+     [
+      "perd",
+      3.34,
+      3.56,
+      0.98
+     ],
+     [
+      "1",
+      3.56,
+      3.74,
+      0.84
+     ],
+     [
+      ",4%,",
+      3.74,
+      5.0,
+      0.87
+     ],
+     [
+      "sa",
+      5.0,
+      5.38,
+      1.0
+     ],
+     [
+      "cinquième",
+      5.38,
+      5.84,
+      0.93
+     ],
+     [
+      "baisse",
+      5.84,
+      6.02,
+      1.0
+     ],
+     [
+      "de",
+      6.02,
+      6.28,
+      0.99
+     ],
+     [
+      "suite.",
+      6.28,
+      6.46,
+      0.95
+     ],
+     [
+      "Cette",
+      7.04,
+      7.24,
+      0.98
+     ],
+     [
+      "nuit,",
+      7.24,
+      7.54,
+      1.0
+     ],
+     [
+      "l",
+      7.88,
+      7.98,
+      1.0
+     ],
+     [
+      "'Asie",
+      7.98,
+      8.22,
+      1.0
+     ],
+     [
+      "a",
+      8.22,
+      8.5,
+      0.99
+     ],
+     [
+      "suivi",
+      8.5,
+      8.8,
+      1.0
+     ],
+     [
+      "Wall",
+      8.8,
+      9.1,
+      0.99
+     ],
+     [
+      "Street,",
+      9.1,
+      9.44,
+      0.97
+     ],
+     [
+      "Tokyo",
+      9.78,
+      10.08,
+      1.0
+     ],
+     [
+      "et",
+      10.08,
+      10.38,
+      0.98
+     ],
+     [
+      "Taiwan",
+      10.38,
+      10.72,
+      0.53
+     ],
+     [
+      "en",
+      10.72,
+      10.98,
+      0.99
+     ],
+     [
+      "tête,",
+      10.98,
+      11.22,
+      1.0
+     ],
+     [
+      "avec",
+      11.62,
+      11.7,
+      1.0
+     ],
+     [
+      "des",
+      11.7,
+      11.88,
+      1.0
+     ],
+     [
+      "hausses",
+      11.88,
+      12.22,
+      0.96
+     ],
+     [
+      "de",
+      12.22,
+      12.36,
+      1.0
+     ],
+     [
+      "près",
+      12.36,
+      12.44,
+      1.0
+     ],
+     [
+      "de",
+      12.44,
+      12.76,
+      1.0
+     ],
+     [
+      "3",
+      12.76,
+      12.94,
+      0.98
+     ],
+     [
+      "%",
+      12.94,
+      13.36,
+      0.84
+     ],
+     [
+      "ou",
+      13.36,
+      13.64,
+      1.0
+     ],
+     [
+      "plus.",
+      13.64,
+      13.82,
+      1.0
+     ]
+    ],
+    "clarte": 0.53,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "fr-04-00-p1.wav",
+     "seconds": 13.92,
+     "compute": 127,
+     "heard": "L'Europe, elle, recule. Le CAC 40 perd 1,4%, sa cinquième baisse de suite. Cette nuit, l'Asie a suivi Wall Street, Tokyo et Taiwan en tête, avec des hausses de près de 3% ou plus.",
+     "wer": 0.0,
+     "extra": 0,
+     "speech": [
+      0.0,
+      13.82
+     ],
+     "rate": 16.1,
+     "mots": [
+      [
+       "L",
+       0.0,
+       0.36,
+       0.85
+      ],
+      [
+       "'Europe,",
+       0.36,
+       0.7,
+       0.98
+      ],
+      [
+       "elle,",
+       0.92,
+       1.24,
+       0.96
+      ],
+      [
+       "recule.",
+       1.58,
+       1.96,
+       1.0
+      ],
+      [
+       "Le",
+       2.3,
+       2.54,
+       0.99
+      ],
+      [
+       "CAC",
+       2.54,
+       2.84,
+       0.86
+      ],
+      [
+       "40",
+       2.84,
+       3.34,
+       0.9
+      ],
+      [
+       "perd",
+       3.34,
+       3.56,
+       0.98
+      ],
+      [
+       "1",
+       3.56,
+       3.74,
+       0.84
+      ],
+      [
+       ",4%,",
+       3.74,
+       5.0,
+       0.87
+      ],
+      [
+       "sa",
+       5.0,
+       5.38,
+       1.0
+      ],
+      [
+       "cinquième",
+       5.38,
+       5.84,
+       0.93
+      ],
+      [
+       "baisse",
+       5.84,
+       6.02,
+       1.0
+      ],
+      [
+       "de",
+       6.02,
+       6.28,
+       0.99
+      ],
+      [
+       "suite.",
+       6.28,
+       6.46,
+       0.95
+      ],
+      [
+       "Cette",
+       7.04,
+       7.24,
+       0.98
+      ],
+      [
+       "nuit,",
+       7.24,
+       7.54,
+       1.0
+      ],
+      [
+       "l",
+       7.88,
+       7.98,
+       1.0
+      ],
+      [
+       "'Asie",
+       7.98,
+       8.22,
+       1.0
+      ],
+      [
+       "a",
+       8.22,
+       8.5,
+       0.99
+      ],
+      [
+       "suivi",
+       8.5,
+       8.8,
+       1.0
+      ],
+      [
+       "Wall",
+       8.8,
+       9.1,
+       0.99
+      ],
+      [
+       "Street,",
+       9.1,
+       9.44,
+       0.97
+      ],
+      [
+       "Tokyo",
+       9.78,
+       10.08,
+       1.0
+      ],
+      [
+       "et",
+       10.08,
+       10.38,
+       0.98
+      ],
+      [
+       "Taiwan",
+       10.38,
+       10.72,
+       0.53
+      ],
+      [
+       "en",
+       10.72,
+       10.98,
+       0.99
+      ],
+      [
+       "tête,",
+       10.98,
+       11.22,
+       1.0
+      ],
+      [
+       "avec",
+       11.62,
+       11.7,
+       1.0
+      ],
+      [
+       "des",
+       11.7,
+       11.88,
+       1.0
+      ],
+      [
+       "hausses",
+       11.88,
+       12.22,
+       0.96
+      ],
+      [
+       "de",
+       12.22,
+       12.36,
+       1.0
+      ],
+      [
+       "près",
+       12.36,
+       12.44,
+       1.0
+      ],
+      [
+       "de",
+       12.44,
+       12.76,
+       1.0
+      ],
+      [
+       "3",
+       12.76,
+       12.94,
+       0.98
+      ],
+      [
+       "%",
+       12.94,
+       13.36,
+       0.84
+      ],
+      [
+       "ou",
+       13.36,
+       13.64,
+       1.0
+      ],
+      [
+       "plus.",
+       13.64,
+       13.82,
+       1.0
+      ]
+     ],
+     "clarte": 0.53,
+     "ok": true
+    }
+   ]
+  },
+  "05-00": {
+   "id": "05-00",
+   "bloc": 5,
+   "ton": "net",
+   "text": "La macro. Les ventes au détail américaines de novembre sont stables, comme attendu. Au Royaume-Uni, l'inflation reste à trois virgule six pour cent, un dixième de moins que prévu.",
+   "tts": "La macro. Les ventes au détail américaines de novembre sont stables, comme attendu. Au Royaume-Uni, l'inflation reste à trois virgule six pour cent, un dixième de moins que prévu.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "fr-05-00-p1.wav",
+    "seconds": 10.0,
+    "compute": 92,
+    "heard": "La macro. Les ventes aux détails américaines de novembre sont stables, comme attendu. Au Royaume-Uni, l'inflation reste à 3,6%, un dixième de moins que prévu.",
+    "wer": 0.032,
+    "extra": 1,
+    "speech": [
+     0.0,
+     9.92
+    ],
+    "rate": 18.0,
+    "mots": [
+     [
+      "La",
+      0.0,
+      0.28,
+      0.59
+     ],
+     [
+      "macro.",
+      0.28,
+      0.7,
+      0.75
+     ],
+     [
+      "Les",
+      1.14,
+      1.28,
+      0.99
+     ],
+     [
+      "ventes",
+      1.28,
+      1.56,
+      1.0
+     ],
+     [
+      "aux",
+      1.56,
+      1.7,
+      0.71
+     ],
+     [
+      "détails",
+      1.7,
+      1.98,
+      0.91
+     ],
+     [
+      "américaines",
+      1.98,
+      2.44,
+      0.98
+     ],
+     [
+      "de",
+      2.44,
+      2.68,
+      1.0
+     ],
+     [
+      "novembre",
+      2.68,
+      3.02,
+      0.97
+     ],
+     [
+      "sont",
+      3.02,
+      3.26,
+      1.0
+     ],
+     [
+      "stables,",
+      3.26,
+      3.84,
+      0.93
+     ],
+     [
+      "comme",
+      4.08,
+      4.2,
+      1.0
+     ],
+     [
+      "attendu.",
+      4.2,
+      4.82,
+      0.85
+     ],
+     [
+      "Au",
+      5.12,
+      5.26,
+      0.99
+     ],
+     [
+      "Royaume",
+      5.26,
+      5.68,
+      1.0
+     ],
+     [
+      "-Uni,",
+      5.68,
+      5.94,
+      0.97
+     ],
+     [
+      "l",
+      6.08,
+      6.16,
+      1.0
+     ],
+     [
+      "'inflation",
+      6.16,
+      6.56,
+      1.0
+     ],
+     [
+      "reste",
+      6.56,
+      6.76,
+      1.0
+     ],
+     [
+      "à",
+      6.76,
+      7.04,
+      0.99
+     ],
+     [
+      "3",
+      7.04,
+      7.18,
+      1.0
+     ],
+     [
+      ",6%,",
+      7.18,
+      8.48,
+      0.8
+     ],
+     [
+      "un",
+      8.48,
+      8.8,
+      0.84
+     ],
+     [
+      "dixième",
+      8.8,
+      9.1,
+      0.96
+     ],
+     [
+      "de",
+      9.1,
+      9.32,
+      1.0
+     ],
+     [
+      "moins",
+      9.32,
+      9.42,
+      1.0
+     ],
+     [
+      "que",
+      9.42,
+      9.64,
+      1.0
+     ],
+     [
+      "prévu.",
+      9.64,
+      9.92,
+      0.99
+     ]
+    ],
+    "clarte": 0.59,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "fr-05-00-p1.wav",
+     "seconds": 10.0,
+     "compute": 92,
+     "heard": "La macro. Les ventes aux détails américaines de novembre sont stables, comme attendu. Au Royaume-Uni, l'inflation reste à 3,6%, un dixième de moins que prévu.",
+     "wer": 0.032,
+     "extra": 1,
+     "speech": [
+      0.0,
+      9.92
+     ],
+     "rate": 18.0,
+     "mots": [
+      [
+       "La",
+       0.0,
+       0.28,
+       0.59
+      ],
+      [
+       "macro.",
+       0.28,
+       0.7,
+       0.75
+      ],
+      [
+       "Les",
+       1.14,
+       1.28,
+       0.99
+      ],
+      [
+       "ventes",
+       1.28,
+       1.56,
+       1.0
+      ],
+      [
+       "aux",
+       1.56,
+       1.7,
+       0.71
+      ],
+      [
+       "détails",
+       1.7,
+       1.98,
+       0.91
+      ],
+      [
+       "américaines",
+       1.98,
+       2.44,
+       0.98
+      ],
+      [
+       "de",
+       2.44,
+       2.68,
+       1.0
+      ],
+      [
+       "novembre",
+       2.68,
+       3.02,
+       0.97
+      ],
+      [
+       "sont",
+       3.02,
+       3.26,
+       1.0
+      ],
+      [
+       "stables,",
+       3.26,
+       3.84,
+       0.93
+      ],
+      [
+       "comme",
+       4.08,
+       4.2,
+       1.0
+      ],
+      [
+       "attendu.",
+       4.2,
+       4.82,
+       0.85
+      ],
+      [
+       "Au",
+       5.12,
+       5.26,
+       0.99
+      ],
+      [
+       "Royaume",
+       5.26,
+       5.68,
+       1.0
+      ],
+      [
+       "-Uni,",
+       5.68,
+       5.94,
+       0.97
+      ],
+      [
+       "l",
+       6.08,
+       6.16,
+       1.0
+      ],
+      [
+       "'inflation",
+       6.16,
+       6.56,
+       1.0
+      ],
+      [
+       "reste",
+       6.56,
+       6.76,
+       1.0
+      ],
+      [
+       "à",
+       6.76,
+       7.04,
+       0.99
+      ],
+      [
+       "3",
+       7.04,
+       7.18,
+       1.0
+      ],
+      [
+       ",6%,",
+       7.18,
+       8.48,
+       0.8
+      ],
+      [
+       "un",
+       8.48,
+       8.8,
+       0.84
+      ],
+      [
+       "dixième",
+       8.8,
+       9.1,
+       0.96
+      ],
+      [
+       "de",
+       9.1,
+       9.32,
+       1.0
+      ],
+      [
+       "moins",
+       9.32,
+       9.42,
+       1.0
+      ],
+      [
+       "que",
+       9.42,
+       9.64,
+       1.0
+      ],
+      [
+       "prévu.",
+       9.64,
+       9.92,
+       0.99
+      ]
+     ],
+     "clarte": 0.59,
+     "ok": true
+    }
+   ]
+  },
+  "06-00": {
+   "id": "06-00",
+   "bloc": 6,
+   "ton": "net",
+   "text": "Le dollar se tient à son plus haut depuis vingt et un mois, selon Reuters. L'euro-dollar reste vers un virgule zéro sept.",
+   "tts": "Le dollar se tient à son plus haut depuis vingt et un mois, selon Reuters. L'euro-dollar reste vers un virgule zéro sept.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "fr-06-00-p1.wav",
+    "seconds": 5.84,
+    "compute": 58,
+    "heard": "Le dollar se tient à son plus haut depuis 21 mois, selon Reuters. L'euro dollar reste vers 1,07.",
+    "wer": 0.042,
+    "extra": 0,
+    "speech": [
+     0.0,
+     5.58
+    ],
+    "rate": 21.7,
+    "mots": [
+     [
+      "Le",
+      0.0,
+      0.26,
+      0.89
+     ],
+     [
+      "dollar",
+      0.26,
+      0.5,
+      0.96
+     ],
+     [
+      "se",
+      0.5,
+      0.76,
+      1.0
+     ],
+     [
+      "tient",
+      0.76,
+      0.88,
+      1.0
+     ],
+     [
+      "à",
+      0.88,
+      1.02,
+      1.0
+     ],
+     [
+      "son",
+      1.02,
+      1.14,
+      1.0
+     ],
+     [
+      "plus",
+      1.14,
+      1.32,
+      1.0
+     ],
+     [
+      "haut",
+      1.32,
+      1.42,
+      0.98
+     ],
+     [
+      "depuis",
+      1.42,
+      1.7,
+      1.0
+     ],
+     [
+      "21",
+      1.7,
+      2.1,
+      0.99
+     ],
+     [
+      "mois,",
+      2.1,
+      2.34,
+      1.0
+     ],
+     [
+      "selon",
+      2.46,
+      2.6,
+      1.0
+     ],
+     [
+      "Reuters.",
+      2.6,
+      3.14,
+      0.92
+     ],
+     [
+      "L",
+      3.64,
+      3.76,
+      0.99
+     ],
+     [
+      "'euro",
+      3.76,
+      3.94,
+      0.92
+     ],
+     [
+      "dollar",
+      3.94,
+      4.16,
+      0.45
+     ],
+     [
+      "reste",
+      4.16,
+      4.52,
+      1.0
+     ],
+     [
+      "vers",
+      4.52,
+      4.7,
+      1.0
+     ],
+     [
+      "1",
+      4.7,
+      4.88,
+      0.96
+     ],
+     [
+      ",07.",
+      4.88,
+      5.58,
+      0.98
+     ]
+    ],
+    "clarte": 0.45,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "fr-06-00-p1.wav",
+     "seconds": 5.84,
+     "compute": 58,
+     "heard": "Le dollar se tient à son plus haut depuis 21 mois, selon Reuters. L'euro dollar reste vers 1,07.",
+     "wer": 0.042,
+     "extra": 0,
+     "speech": [
+      0.0,
+      5.58
+     ],
+     "rate": 21.7,
+     "mots": [
+      [
+       "Le",
+       0.0,
+       0.26,
+       0.89
+      ],
+      [
+       "dollar",
+       0.26,
+       0.5,
+       0.96
+      ],
+      [
+       "se",
+       0.5,
+       0.76,
+       1.0
+      ],
+      [
+       "tient",
+       0.76,
+       0.88,
+       1.0
+      ],
+      [
+       "à",
+       0.88,
+       1.02,
+       1.0
+      ],
+      [
+       "son",
+       1.02,
+       1.14,
+       1.0
+      ],
+      [
+       "plus",
+       1.14,
+       1.32,
+       1.0
+      ],
+      [
+       "haut",
+       1.32,
+       1.42,
+       0.98
+      ],
+      [
+       "depuis",
+       1.42,
+       1.7,
+       1.0
+      ],
+      [
+       "21",
+       1.7,
+       2.1,
+       0.99
+      ],
+      [
+       "mois,",
+       2.1,
+       2.34,
+       1.0
+      ],
+      [
+       "selon",
+       2.46,
+       2.6,
+       1.0
+      ],
+      [
+       "Reuters.",
+       2.6,
+       3.14,
+       0.92
+      ],
+      [
+       "L",
+       3.64,
+       3.76,
+       0.99
+      ],
+      [
+       "'euro",
+       3.76,
+       3.94,
+       0.92
+      ],
+      [
+       "dollar",
+       3.94,
+       4.16,
+       0.45
+      ],
+      [
+       "reste",
+       4.16,
+       4.52,
+       1.0
+      ],
+      [
+       "vers",
+       4.52,
+       4.7,
+       1.0
+      ],
+      [
+       "1",
+       4.7,
+       4.88,
+       0.96
+      ],
+      [
+       ",07.",
+       4.88,
+       5.58,
+       0.98
+      ]
+     ],
+     "clarte": 0.45,
+     "ok": true
+    }
+   ]
+  },
+  "07-00": {
+   "id": "07-00",
+   "bloc": 7,
+   "ton": "pose",
+   "text": "Le rendez-vous du jour : deux banques centrales.",
+   "tts": "Le rendez-vous du jour : deux banques centrales.",
+   "gen": {},
+   "prise": {
+    "prise": 4,
+    "file": "fr-07-00-p4.wav",
+    "seconds": 2.88,
+    "compute": 32,
+    "heard": "Le rendez-vous du jour. Deux banques centrales.",
+    "wer": 0.0,
+    "extra": 0,
+    "speech": [
+     0.0,
+     2.86
+    ],
+    "rate": 16.8,
+    "mots": [
+     [
+      "Le",
+      0.0,
+      0.58,
+      0.69
+     ],
+     [
+      "rendez",
+      0.58,
+      0.8,
+      0.88
+     ],
+     [
+      "-vous",
+      0.8,
+      0.92,
+      0.99
+     ],
+     [
+      "du",
+      0.92,
+      1.08,
+      1.0
+     ],
+     [
+      "jour.",
+      1.08,
+      1.52,
+      1.0
+     ],
+     [
+      "Deux",
+      1.98,
+      2.16,
+      0.82
+     ],
+     [
+      "banques",
+      2.16,
+      2.38,
+      0.74
+     ],
+     [
+      "centrales.",
+      2.38,
+      2.86,
+      0.99
+     ]
+    ],
+    "clarte": 0.69,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 2,
+     "file": "fr-07-00-p2.wav",
+     "seconds": 2.16,
+     "compute": 25,
+     "heard": "Le rendez-vous du jour de Banque Centrale.",
+     "wer": 0.125,
+     "extra": 1,
+     "speech": [
+      0.0,
+      2.1
+     ],
+     "rate": 22.9,
+     "mots": [
+      [
+       "Le",
+       0.0,
+       0.26,
+       0.58
+      ],
+      [
+       "rendez",
+       0.26,
+       0.46,
+       0.98
+      ],
+      [
+       "-vous",
+       0.46,
+       0.6,
+       0.98
+      ],
+      [
+       "du",
+       0.6,
+       0.72,
+       1.0
+      ],
+      [
+       "jour",
+       0.72,
+       1.14,
+       1.0
+      ],
+      [
+       "de",
+       1.14,
+       1.5,
+       0.88
+      ],
+      [
+       "Banque",
+       1.5,
+       1.78,
+       0.95
+      ],
+      [
+       "Centrale.",
+       1.78,
+       2.1,
+       0.74
+      ]
+     ],
+     "clarte": 0.58,
+     "ok": false
+    },
+    {
+     "prise": 3,
+     "file": "fr-07-00-p3.wav",
+     "seconds": 2.0,
+     "compute": 24,
+     "heard": "Le rendez-vous du jour de Banque Centrale.",
+     "wer": 0.125,
+     "extra": 1,
+     "speech": [
+      0.0,
+      1.92
+     ],
+     "rate": 25.0,
+     "mots": [
+      [
+       "Le",
+       0.0,
+       0.22,
+       0.71
+      ],
+      [
+       "rendez",
+       0.22,
+       0.44,
+       0.93
+      ],
+      [
+       "-vous",
+       0.44,
+       0.56,
+       0.99
+      ],
+      [
+       "du",
+       0.56,
+       0.72,
+       1.0
+      ],
+      [
+       "jour",
+       0.72,
+       0.98,
+       1.0
+      ],
+      [
+       "de",
+       0.98,
+       1.34,
+       0.61
+      ],
+      [
+       "Banque",
+       1.34,
+       1.64,
+       0.93
+      ],
+      [
+       "Centrale.",
+       1.64,
+       1.92,
+       0.74
+      ]
+     ],
+     "clarte": 0.61,
+     "ok": false
+    },
+    {
+     "prise": 4,
+     "file": "fr-07-00-p4.wav",
+     "seconds": 2.88,
+     "compute": 32,
+     "heard": "Le rendez-vous du jour. Deux banques centrales.",
+     "wer": 0.0,
+     "extra": 0,
+     "speech": [
+      0.0,
+      2.86
+     ],
+     "rate": 16.8,
+     "mots": [
+      [
+       "Le",
+       0.0,
+       0.58,
+       0.69
+      ],
+      [
+       "rendez",
+       0.58,
+       0.8,
+       0.88
+      ],
+      [
+       "-vous",
+       0.8,
+       0.92,
+       0.99
+      ],
+      [
+       "du",
+       0.92,
+       1.08,
+       1.0
+      ],
+      [
+       "jour.",
+       1.08,
+       1.52,
+       1.0
+      ],
+      [
+       "Deux",
+       1.98,
+       2.16,
+       0.82
+      ],
+      [
+       "banques",
+       2.16,
+       2.38,
+       0.74
+      ],
+      [
+       "centrales.",
+       2.38,
+       2.86,
+       0.99
+      ]
+     ],
+     "clarte": 0.69,
+     "ok": true
+    },
+    {
+     "prise": 5,
+     "file": "fr-07-00-p5.wav",
+     "seconds": 2.56,
+     "compute": 30,
+     "heard": "Le rendez-vous du jour de Banque centrale.",
+     "wer": 0.125,
+     "extra": 1,
+     "speech": [
+      0.0,
+      2.54
+     ],
+     "rate": 18.9,
+     "mots": [
+      [
+       "Le",
+       0.0,
+       0.58,
+       0.71
+      ],
+      [
+       "rendez",
+       0.58,
+       0.82,
+       0.85
+      ],
+      [
+       "-vous",
+       0.82,
+       0.94,
+       0.99
+      ],
+      [
+       "du",
+       0.94,
+       1.1,
+       1.0
+      ],
+      [
+       "jour",
+       1.1,
+       1.44,
+       1.0
+      ],
+      [
+       "de",
+       1.44,
+       1.8,
+       0.91
+      ],
+      [
+       "Banque",
+       1.8,
+       2.1,
+       0.9
+      ],
+      [
+       "centrale.",
+       2.1,
+       2.54,
+       0.77
+      ]
+     ],
+     "clarte": 0.71,
+     "ok": false
+    },
+    {
+     "prise": 1,
+     "file": "fr-07-00-p1.wav",
+     "seconds": 2.16,
+     "compute": 26,
+     "heard": "Le rendez-vous du jour de Banque Centrale.",
+     "wer": 0.125,
+     "extra": 1,
+     "speech": [
+      0.0,
+      2.06
+     ],
+     "rate": 23.3,
+     "mots": [
+      [
+       "Le",
+       0.0,
+       0.34,
+       0.71
+      ],
+      [
+       "rendez",
+       0.34,
+       0.54,
+       0.87
+      ],
+      [
+       "-vous",
+       0.54,
+       0.68,
+       0.99
+      ],
+      [
+       "du",
+       0.68,
+       0.82,
+       1.0
+      ],
+      [
+       "jour",
+       0.82,
+       1.18,
+       1.0
+      ],
+      [
+       "de",
+       1.18,
+       1.48,
+       0.93
+      ],
+      [
+       "Banque",
+       1.48,
+       1.76,
+       0.96
+      ],
+      [
+       "Centrale.",
+       1.76,
+       2.06,
+       0.67
+      ]
+     ],
+     "clarte": 0.67,
+     "ok": false
+    }
+   ]
+  },
+  "07-01": {
+   "id": "07-01",
+   "bloc": 7,
+   "ton": "pose",
+   "text": "La Banque d'Angleterre d'abord : le marché attend une hausse d'un quart de point, à quatre virgule vingt-cinq pour cent, mais certains économistes parlent d'une décision très serrée.",
+   "tts": "La Banque d'Angleterre d'abord : le marché attend une hausse d'un quart de point, à quatre virgule vingt-cinq pour cent, mais certains économistes parlent d'une décision très serrée.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "fr-07-01-p1.wav",
+    "seconds": 8.64,
+    "compute": 82,
+    "heard": "La Banque d'Angleterre d'abord, le marché attend une hausse d'un quart de point à 4,25%, mais certains économistes parlent d'une décision très serrée.",
+    "wer": 0.0,
+    "extra": 0,
+    "speech": [
+     0.0,
+     8.62
+    ],
+    "rate": 21.1,
+    "mots": [
+     [
+      "La",
+      0.0,
+      0.4,
+      0.77
+     ],
+     [
+      "Banque",
+      0.4,
+      0.7,
+      0.82
+     ],
+     [
+      "d",
+      0.7,
+      0.8,
+      1.0
+     ],
+     [
+      "'Angleterre",
+      0.8,
+      1.14,
+      1.0
+     ],
+     [
+      "d",
+      1.14,
+      1.28,
+      0.85
+     ],
+     [
+      "'abord,",
+      1.28,
+      1.6,
+      1.0
+     ],
+     [
+      "le",
+      2.16,
+      2.26,
+      0.98
+     ],
+     [
+      "marché",
+      2.26,
+      2.5,
+      1.0
+     ],
+     [
+      "attend",
+      2.5,
+      2.76,
+      0.98
+     ],
+     [
+      "une",
+      2.76,
+      2.96,
+      1.0
+     ],
+     [
+      "hausse",
+      2.96,
+      3.22,
+      1.0
+     ],
+     [
+      "d",
+      3.22,
+      3.34,
+      0.98
+     ],
+     [
+      "'un",
+      3.34,
+      3.46,
+      0.97
+     ],
+     [
+      "quart",
+      3.46,
+      3.58,
+      0.99
+     ],
+     [
+      "de",
+      3.58,
+      3.82,
+      1.0
+     ],
+     [
+      "point",
+      3.82,
+      3.96,
+      0.85
+     ],
+     [
+      "à",
+      3.96,
+      4.5,
+      0.82
+     ],
+     [
+      "4",
+      4.5,
+      4.78,
+      1.0
+     ],
+     [
+      ",25%,",
+      4.78,
+      6.08,
+      0.84
+     ],
+     [
+      "mais",
+      6.08,
+      6.42,
+      0.99
+     ],
+     [
+      "certains",
+      6.42,
+      6.66,
+      0.99
+     ],
+     [
+      "économistes",
+      6.66,
+      7.22,
+      1.0
+     ],
+     [
+      "parlent",
+      7.22,
+      7.54,
+      1.0
+     ],
+     [
+      "d",
+      7.54,
+      7.62,
+      1.0
+     ],
+     [
+      "'une",
+      7.62,
+      7.74,
+      1.0
+     ],
+     [
+      "décision",
+      7.74,
+      8.14,
+      1.0
+     ],
+     [
+      "très",
+      8.14,
+      8.44,
+      1.0
+     ],
+     [
+      "serrée.",
+      8.44,
+      8.62,
+      0.99
+     ]
+    ],
+    "clarte": 0.77,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "fr-07-01-p1.wav",
+     "seconds": 8.64,
+     "compute": 82,
+     "heard": "La Banque d'Angleterre d'abord, le marché attend une hausse d'un quart de point à 4,25%, mais certains économistes parlent d'une décision très serrée.",
+     "wer": 0.0,
+     "extra": 0,
+     "speech": [
+      0.0,
+      8.62
+     ],
+     "rate": 21.1,
+     "mots": [
+      [
+       "La",
+       0.0,
+       0.4,
+       0.77
+      ],
+      [
+       "Banque",
+       0.4,
+       0.7,
+       0.82
+      ],
+      [
+       "d",
+       0.7,
+       0.8,
+       1.0
+      ],
+      [
+       "'Angleterre",
+       0.8,
+       1.14,
+       1.0
+      ],
+      [
+       "d",
+       1.14,
+       1.28,
+       0.85
+      ],
+      [
+       "'abord,",
+       1.28,
+       1.6,
+       1.0
+      ],
+      [
+       "le",
+       2.16,
+       2.26,
+       0.98
+      ],
+      [
+       "marché",
+       2.26,
+       2.5,
+       1.0
+      ],
+      [
+       "attend",
+       2.5,
+       2.76,
+       0.98
+      ],
+      [
+       "une",
+       2.76,
+       2.96,
+       1.0
+      ],
+      [
+       "hausse",
+       2.96,
+       3.22,
+       1.0
+      ],
+      [
+       "d",
+       3.22,
+       3.34,
+       0.98
+      ],
+      [
+       "'un",
+       3.34,
+       3.46,
+       0.97
+      ],
+      [
+       "quart",
+       3.46,
+       3.58,
+       0.99
+      ],
+      [
+       "de",
+       3.58,
+       3.82,
+       1.0
+      ],
+      [
+       "point",
+       3.82,
+       3.96,
+       0.85
+      ],
+      [
+       "à",
+       3.96,
+       4.5,
+       0.82
+      ],
+      [
+       "4",
+       4.5,
+       4.78,
+       1.0
+      ],
+      [
+       ",25%,",
+       4.78,
+       6.08,
+       0.84
+      ],
+      [
+       "mais",
+       6.08,
+       6.42,
+       0.99
+      ],
+      [
+       "certains",
+       6.42,
+       6.66,
+       0.99
+      ],
+      [
+       "économistes",
+       6.66,
+       7.22,
+       1.0
+      ],
+      [
+       "parlent",
+       7.22,
+       7.54,
+       1.0
+      ],
+      [
+       "d",
+       7.54,
+       7.62,
+       1.0
+      ],
+      [
+       "'une",
+       7.62,
+       7.74,
+       1.0
+      ],
+      [
+       "décision",
+       7.74,
+       8.14,
+       1.0
+      ],
+      [
+       "très",
+       8.14,
+       8.44,
+       1.0
+      ],
+      [
+       "serrée.",
+       8.44,
+       8.62,
+       0.99
+      ]
+     ],
+     "clarte": 0.77,
+     "ok": true
+    }
+   ]
+  },
+  "07-02": {
+   "id": "07-02",
+   "bloc": 7,
+   "ton": "pose",
+   "text": "Puis la BCE : une hausse à deux virgule soixante-quinze pour cent est largement attendue. Le vrai sujet sera le ton de Christine Lagarde. Un discours ferme soutient d'habitude l'euro ; un discours prudent peut le faire reculer.",
+   "tts": "Puis la BCE : une hausse à deux virgule soixante-quinze pour cent est largement attendue. Le vrai sujet sera le ton de Christine Lagarde. Un discours ferme soutient d'habitude l'euro ; un discours prudent peut le faire reculer.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "fr-07-02-p1.wav",
+    "seconds": 11.68,
+    "compute": 109,
+    "heard": "Puis la BCE, une hausse à 2,75% est largement attendue. Le vrai sujet sera le ton de Christine Lagarde. Un discours ferme soutient d'habitude l'euro. Un discours prudent peut le faire reculer.",
+    "wer": 0.0,
+    "extra": 0,
+    "speech": [
+     0.0,
+     11.6
+    ],
+    "rate": 19.6,
+    "mots": [
+     [
+      "Puis",
+      0.0,
+      0.28,
+      0.77
+     ],
+     [
+      "la",
+      0.28,
+      0.52,
+      0.94
+     ],
+     [
+      "BCE,",
+      0.52,
+      0.84,
+      0.96
+     ],
+     [
+      "une",
+      1.3,
+      1.44,
+      0.99
+     ],
+     [
+      "hausse",
+      1.44,
+      1.72,
+      1.0
+     ],
+     [
+      "à",
+      1.72,
+      1.96,
+      0.97
+     ],
+     [
+      "2",
+      1.96,
+      2.12,
+      0.99
+     ],
+     [
+      ",75",
+      2.12,
+      2.84,
+      0.99
+     ],
+     [
+      "%",
+      2.84,
+      3.36,
+      0.35
+     ],
+     [
+      "est",
+      3.36,
+      3.84,
+      0.92
+     ],
+     [
+      "largement",
+      3.84,
+      4.28,
+      1.0
+     ],
+     [
+      "attendue.",
+      4.28,
+      4.88,
+      0.99
+     ],
+     [
+      "Le",
+      5.4,
+      5.52,
+      0.99
+     ],
+     [
+      "vrai",
+      5.52,
+      5.7,
+      0.99
+     ],
+     [
+      "sujet",
+      5.7,
+      5.98,
+      1.0
+     ],
+     [
+      "sera",
+      5.98,
+      6.2,
+      0.99
+     ],
+     [
+      "le",
+      6.2,
+      6.38,
+      1.0
+     ],
+     [
+      "ton",
+      6.38,
+      6.5,
+      0.98
+     ],
+     [
+      "de",
+      6.5,
+      6.7,
+      1.0
+     ],
+     [
+      "Christine",
+      6.7,
+      6.98,
+      0.99
+     ],
+     [
+      "Lagarde.",
+      6.98,
+      7.38,
+      0.99
+     ],
+     [
+      "Un",
+      7.9,
+      8.08,
+      0.98
+     ],
+     [
+      "discours",
+      8.08,
+      8.34,
+      1.0
+     ],
+     [
+      "ferme",
+      8.34,
+      8.68,
+      1.0
+     ],
+     [
+      "soutient",
+      8.68,
+      8.94,
+      0.99
+     ],
+     [
+      "d",
+      8.94,
+      9.08,
+      0.99
+     ],
+     [
+      "'habitude",
+      9.08,
+      9.28,
+      1.0
+     ],
+     [
+      "l",
+      9.28,
+      9.42,
+      0.99
+     ],
+     [
+      "'euro.",
+      9.42,
+      9.64,
+      0.95
+     ],
+     [
+      "Un",
+      10.08,
+      10.24,
+      1.0
+     ],
+     [
+      "discours",
+      10.24,
+      10.54,
+      0.99
+     ],
+     [
+      "prudent",
+      10.54,
+      10.86,
+      1.0
+     ],
+     [
+      "peut",
+      10.86,
+      11.02,
+      1.0
+     ],
+     [
+      "le",
+      11.02,
+      11.14,
+      1.0
+     ],
+     [
+      "faire",
+      11.14,
+      11.3,
+      1.0
+     ],
+     [
+      "reculer.",
+      11.3,
+      11.6,
+      1.0
+     ]
+    ],
+    "clarte": 0.35,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "fr-07-02-p1.wav",
+     "seconds": 11.68,
+     "compute": 109,
+     "heard": "Puis la BCE, une hausse à 2,75% est largement attendue. Le vrai sujet sera le ton de Christine Lagarde. Un discours ferme soutient d'habitude l'euro. Un discours prudent peut le faire reculer.",
+     "wer": 0.0,
+     "extra": 0,
+     "speech": [
+      0.0,
+      11.6
+     ],
+     "rate": 19.6,
+     "mots": [
+      [
+       "Puis",
+       0.0,
+       0.28,
+       0.77
+      ],
+      [
+       "la",
+       0.28,
+       0.52,
+       0.94
+      ],
+      [
+       "BCE,",
+       0.52,
+       0.84,
+       0.96
+      ],
+      [
+       "une",
+       1.3,
+       1.44,
+       0.99
+      ],
+      [
+       "hausse",
+       1.44,
+       1.72,
+       1.0
+      ],
+      [
+       "à",
+       1.72,
+       1.96,
+       0.97
+      ],
+      [
+       "2",
+       1.96,
+       2.12,
+       0.99
+      ],
+      [
+       ",75",
+       2.12,
+       2.84,
+       0.99
+      ],
+      [
+       "%",
+       2.84,
+       3.36,
+       0.35
+      ],
+      [
+       "est",
+       3.36,
+       3.84,
+       0.92
+      ],
+      [
+       "largement",
+       3.84,
+       4.28,
+       1.0
+      ],
+      [
+       "attendue.",
+       4.28,
+       4.88,
+       0.99
+      ],
+      [
+       "Le",
+       5.4,
+       5.52,
+       0.99
+      ],
+      [
+       "vrai",
+       5.52,
+       5.7,
+       0.99
+      ],
+      [
+       "sujet",
+       5.7,
+       5.98,
+       1.0
+      ],
+      [
+       "sera",
+       5.98,
+       6.2,
+       0.99
+      ],
+      [
+       "le",
+       6.2,
+       6.38,
+       1.0
+      ],
+      [
+       "ton",
+       6.38,
+       6.5,
+       0.98
+      ],
+      [
+       "de",
+       6.5,
+       6.7,
+       1.0
+      ],
+      [
+       "Christine",
+       6.7,
+       6.98,
+       0.99
+      ],
+      [
+       "Lagarde.",
+       6.98,
+       7.38,
+       0.99
+      ],
+      [
+       "Un",
+       7.9,
+       8.08,
+       0.98
+      ],
+      [
+       "discours",
+       8.08,
+       8.34,
+       1.0
+      ],
+      [
+       "ferme",
+       8.34,
+       8.68,
+       1.0
+      ],
+      [
+       "soutient",
+       8.68,
+       8.94,
+       0.99
+      ],
+      [
+       "d",
+       8.94,
+       9.08,
+       0.99
+      ],
+      [
+       "'habitude",
+       9.08,
+       9.28,
+       1.0
+      ],
+      [
+       "l",
+       9.28,
+       9.42,
+       0.99
+      ],
+      [
+       "'euro.",
+       9.42,
+       9.64,
+       0.95
+      ],
+      [
+       "Un",
+       10.08,
+       10.24,
+       1.0
+      ],
+      [
+       "discours",
+       10.24,
+       10.54,
+       0.99
+      ],
+      [
+       "prudent",
+       10.54,
+       10.86,
+       1.0
+      ],
+      [
+       "peut",
+       10.86,
+       11.02,
+       1.0
+      ],
+      [
+       "le",
+       11.02,
+       11.14,
+       1.0
+      ],
+      [
+       "faire",
+       11.14,
+       11.3,
+       1.0
+      ],
+      [
+       "reculer.",
+       11.3,
+       11.6,
+       1.0
+      ]
+     ],
+     "clarte": 0.35,
+     "ok": true
+    }
+   ]
+  },
+  "08-00": {
+   "id": "08-00",
+   "bloc": 8,
+   "ton": "net",
+   "text": "Le Biais du jour arrive dans le terminal, avec ses trois marchés offerts à tous. Les quarante lectures complètes attendent les membres.",
+   "tts": "Le Biais du jour arrive dans le terminal, avec ses trois marchés offerts à tous. Les quarante lectures complètes attendent les membres.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "fr-08-00-p1.wav",
+    "seconds": 7.12,
+    "compute": 51,
+    "heard": "Le biais du jour arrive dans le terminal avec ses trois marchés offerts à tous. Les 40 lectures complètes attendent les membres.",
+    "wer": 0.0,
+    "extra": 0,
+    "speech": [
+     0.0,
+     7.1
+    ],
+    "rate": 19.0,
+    "mots": [
+     [
+      "Le",
+      0.0,
+      0.4,
+      0.91
+     ],
+     [
+      "biais",
+      0.4,
+      0.64,
+      0.96
+     ],
+     [
+      "du",
+      0.64,
+      0.82,
+      1.0
+     ],
+     [
+      "jour",
+      0.82,
+      0.94,
+      1.0
+     ],
+     [
+      "arrive",
+      0.94,
+      1.24,
+      0.99
+     ],
+     [
+      "dans",
+      1.24,
+      1.38,
+      1.0
+     ],
+     [
+      "le",
+      1.38,
+      1.62,
+      1.0
+     ],
+     [
+      "terminal",
+      1.62,
+      1.98,
+      0.94
+     ],
+     [
+      "avec",
+      1.98,
+      2.64,
+      0.68
+     ],
+     [
+      "ses",
+      2.64,
+      2.92,
+      0.74
+     ],
+     [
+      "trois",
+      2.92,
+      3.08,
+      0.72
+     ],
+     [
+      "marchés",
+      3.08,
+      3.44,
+      0.99
+     ],
+     [
+      "offerts",
+      3.44,
+      3.78,
+      0.98
+     ],
+     [
+      "à",
+      3.78,
+      3.94,
+      1.0
+     ],
+     [
+      "tous.",
+      3.94,
+      4.16,
+      1.0
+     ],
+     [
+      "Les",
+      4.82,
+      4.9,
+      1.0
+     ],
+     [
+      "40",
+      4.9,
+      5.24,
+      0.65
+     ],
+     [
+      "lectures",
+      5.24,
+      5.64,
+      0.99
+     ],
+     [
+      "complètes",
+      5.64,
+      6.3,
+      0.99
+     ],
+     [
+      "attendent",
+      6.3,
+      6.68,
+      0.98
+     ],
+     [
+      "les",
+      6.68,
+      6.8,
+      1.0
+     ],
+     [
+      "membres.",
+      6.8,
+      7.1,
+      1.0
+     ]
+    ],
+    "clarte": 0.65,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "fr-08-00-p1.wav",
+     "seconds": 7.12,
+     "compute": 51,
+     "heard": "Le biais du jour arrive dans le terminal avec ses trois marchés offerts à tous. Les 40 lectures complètes attendent les membres.",
+     "wer": 0.0,
+     "extra": 0,
+     "speech": [
+      0.0,
+      7.1
+     ],
+     "rate": 19.0,
+     "mots": [
+      [
+       "Le",
+       0.0,
+       0.4,
+       0.91
+      ],
+      [
+       "biais",
+       0.4,
+       0.64,
+       0.96
+      ],
+      [
+       "du",
+       0.64,
+       0.82,
+       1.0
+      ],
+      [
+       "jour",
+       0.82,
+       0.94,
+       1.0
+      ],
+      [
+       "arrive",
+       0.94,
+       1.24,
+       0.99
+      ],
+      [
+       "dans",
+       1.24,
+       1.38,
+       1.0
+      ],
+      [
+       "le",
+       1.38,
+       1.62,
+       1.0
+      ],
+      [
+       "terminal",
+       1.62,
+       1.98,
+       0.94
+      ],
+      [
+       "avec",
+       1.98,
+       2.64,
+       0.68
+      ],
+      [
+       "ses",
+       2.64,
+       2.92,
+       0.74
+      ],
+      [
+       "trois",
+       2.92,
+       3.08,
+       0.72
+      ],
+      [
+       "marchés",
+       3.08,
+       3.44,
+       0.99
+      ],
+      [
+       "offerts",
+       3.44,
+       3.78,
+       0.98
+      ],
+      [
+       "à",
+       3.78,
+       3.94,
+       1.0
+      ],
+      [
+       "tous.",
+       3.94,
+       4.16,
+       1.0
+      ],
+      [
+       "Les",
+       4.82,
+       4.9,
+       1.0
+      ],
+      [
+       "40",
+       4.9,
+       5.24,
+       0.65
+      ],
+      [
+       "lectures",
+       5.24,
+       5.64,
+       0.99
+      ],
+      [
+       "complètes",
+       5.64,
+       6.3,
+       0.99
+      ],
+      [
+       "attendent",
+       6.3,
+       6.68,
+       0.98
+      ],
+      [
+       "les",
+       6.68,
+       6.8,
+       1.0
+      ],
+      [
+       "membres.",
+       6.8,
+       7.1,
+       1.0
+      ]
+     ],
+     "clarte": 0.65,
+     "ok": true
+    }
+   ]
+  },
+  "09-00": {
+   "id": "09-00",
+   "bloc": 9,
+   "ton": "net",
+   "text": "Nos résultats d'hier. Chaque avis terminé, gagnant comme perdant, est sur la page publique « Nos résultats », daté et mesuré en R. Les performances passées ne préjugent pas des performances futures.",
+   "tts": "Nos résultats d'hier. Chaque avis terminé, gagnant comme perdant, est sur la page publique « Nos résultats », daté et mesuré en R. Les performances passées ne préjugent pas des performances futures.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "fr-09-00-p1.wav",
+    "seconds": 11.84,
+    "compute": 82,
+    "heard": "Nos résultats d'hier. Chaque avis terminé, gagnant comme perdant, et sur la page publique nos résultats, datés et mesurés en R. Les performances passées ne préjugent pas des performances futures.",
+    "wer": 0.032,
+    "extra": 1,
+    "speech": [
+     0.0,
+     11.72
+    ],
+    "rate": 16.9,
+    "mots": [
+     [
+      "Nos",
+      0.0,
+      0.24,
+      0.18
+     ],
+     [
+      "résultats",
+      0.24,
+      0.74,
+      0.99
+     ],
+     [
+      "d",
+      0.74,
+      0.88,
+      0.99
+     ],
+     [
+      "'hier.",
+      0.88,
+      1.14,
+      1.0
+     ],
+     [
+      "Chaque",
+      1.4,
+      1.62,
+      0.98
+     ],
+     [
+      "avis",
+      1.62,
+      1.74,
+      0.98
+     ],
+     [
+      "terminé,",
+      1.74,
+      2.52,
+      0.99
+     ],
+     [
+      "gagnant",
+      2.76,
+      2.94,
+      0.97
+     ],
+     [
+      "comme",
+      2.94,
+      3.14,
+      1.0
+     ],
+     [
+      "perdant,",
+      3.14,
+      3.72,
+      0.99
+     ],
+     [
+      "et",
+      4.02,
+      4.14,
+      0.55
+     ],
+     [
+      "sur",
+      4.14,
+      4.28,
+      0.94
+     ],
+     [
+      "la",
+      4.28,
+      4.44,
+      1.0
+     ],
+     [
+      "page",
+      4.44,
+      4.62,
+      1.0
+     ],
+     [
+      "publique",
+      4.62,
+      5.34,
+      0.99
+     ],
+     [
+      "nos",
+      5.34,
+      5.54,
+      0.5
+     ],
+     [
+      "résultats,",
+      5.54,
+      6.48,
+      1.0
+     ],
+     [
+      "datés",
+      6.7,
+      7.0,
+      0.95
+     ],
+     [
+      "et",
+      7.0,
+      7.22,
+      0.99
+     ],
+     [
+      "mesurés",
+      7.22,
+      7.66,
+      1.0
+     ],
+     [
+      "en",
+      7.66,
+      7.96,
+      0.99
+     ],
+     [
+      "R.",
+      7.96,
+      8.16,
+      0.74
+     ],
+     [
+      "Les",
+      8.34,
+      8.68,
+      0.99
+     ],
+     [
+      "performances",
+      8.68,
+      9.12,
+      0.99
+     ],
+     [
+      "passées",
+      9.12,
+      9.74,
+      0.98
+     ],
+     [
+      "ne",
+      9.74,
+      10.04,
+      0.97
+     ],
+     [
+      "préjugent",
+      10.04,
+      10.52,
+      0.95
+     ],
+     [
+      "pas",
+      10.52,
+      10.68,
+      1.0
+     ],
+     [
+      "des",
+      10.68,
+      10.92,
+      0.98
+     ],
+     [
+      "performances",
+      10.92,
+      11.32,
+      0.99
+     ],
+     [
+      "futures.",
+      11.32,
+      11.72,
+      1.0
+     ]
+    ],
+    "clarte": 0.18,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "fr-09-00-p1.wav",
+     "seconds": 11.84,
+     "compute": 82,
+     "heard": "Nos résultats d'hier. Chaque avis terminé, gagnant comme perdant, et sur la page publique nos résultats, datés et mesurés en R. Les performances passées ne préjugent pas des performances futures.",
+     "wer": 0.032,
+     "extra": 1,
+     "speech": [
+      0.0,
+      11.72
+     ],
+     "rate": 16.9,
+     "mots": [
+      [
+       "Nos",
+       0.0,
+       0.24,
+       0.18
+      ],
+      [
+       "résultats",
+       0.24,
+       0.74,
+       0.99
+      ],
+      [
+       "d",
+       0.74,
+       0.88,
+       0.99
+      ],
+      [
+       "'hier.",
+       0.88,
+       1.14,
+       1.0
+      ],
+      [
+       "Chaque",
+       1.4,
+       1.62,
+       0.98
+      ],
+      [
+       "avis",
+       1.62,
+       1.74,
+       0.98
+      ],
+      [
+       "terminé,",
+       1.74,
+       2.52,
+       0.99
+      ],
+      [
+       "gagnant",
+       2.76,
+       2.94,
+       0.97
+      ],
+      [
+       "comme",
+       2.94,
+       3.14,
+       1.0
+      ],
+      [
+       "perdant,",
+       3.14,
+       3.72,
+       0.99
+      ],
+      [
+       "et",
+       4.02,
+       4.14,
+       0.55
+      ],
+      [
+       "sur",
+       4.14,
+       4.28,
+       0.94
+      ],
+      [
+       "la",
+       4.28,
+       4.44,
+       1.0
+      ],
+      [
+       "page",
+       4.44,
+       4.62,
+       1.0
+      ],
+      [
+       "publique",
+       4.62,
+       5.34,
+       0.99
+      ],
+      [
+       "nos",
+       5.34,
+       5.54,
+       0.5
+      ],
+      [
+       "résultats,",
+       5.54,
+       6.48,
+       1.0
+      ],
+      [
+       "datés",
+       6.7,
+       7.0,
+       0.95
+      ],
+      [
+       "et",
+       7.0,
+       7.22,
+       0.99
+      ],
+      [
+       "mesurés",
+       7.22,
+       7.66,
+       1.0
+      ],
+      [
+       "en",
+       7.66,
+       7.96,
+       0.99
+      ],
+      [
+       "R.",
+       7.96,
+       8.16,
+       0.74
+      ],
+      [
+       "Les",
+       8.34,
+       8.68,
+       0.99
+      ],
+      [
+       "performances",
+       8.68,
+       9.12,
+       0.99
+      ],
+      [
+       "passées",
+       9.12,
+       9.74,
+       0.98
+      ],
+      [
+       "ne",
+       9.74,
+       10.04,
+       0.97
+      ],
+      [
+       "préjugent",
+       10.04,
+       10.52,
+       0.95
+      ],
+      [
+       "pas",
+       10.52,
+       10.68,
+       1.0
+      ],
+      [
+       "des",
+       10.68,
+       10.92,
+       0.98
+      ],
+      [
+       "performances",
+       10.92,
+       11.32,
+       0.99
+      ],
+      [
+       "futures.",
+       11.32,
+       11.72,
+       1.0
+      ]
+     ],
+     "clarte": 0.18,
+     "ok": true
+    }
+   ]
+  },
+  "10-00": {
+   "id": "10-00",
+   "bloc": 10,
+   "ton": "pose",
+   "text": "La mise en garde. Deux banques centrales en un jour, ce sont deux moments où les prix sautent et où les spreads s'écartent. Un stop peut alors partir plus loin que prévu.",
+   "tts": "La mise en garde. Deux banques centrales en un jour, ce sont deux moments où les prix sautent et où les spreads s'écartent. Un stop peut alors partir plus loin que prévu.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "fr-10-00-p1.wav",
+    "seconds": 8.4,
+    "compute": 57,
+    "heard": "La mise en garde. Deux banques centrales en un jour, ce sont deux moments où les prix sautent et où les spreads s'écartent. Un stop peut alors partir plus loin que prévu.",
+    "wer": 0.0,
+    "extra": 0,
+    "speech": [
+     0.0,
+     8.38
+    ],
+    "rate": 20.3,
+    "mots": [
+     [
+      "La",
+      0.0,
+      0.22,
+      0.55
+     ],
+     [
+      "mise",
+      0.22,
+      0.4,
+      1.0
+     ],
+     [
+      "en",
+      0.4,
+      0.58,
+      1.0
+     ],
+     [
+      "garde.",
+      0.58,
+      1.04,
+      1.0
+     ],
+     [
+      "Deux",
+      1.46,
+      1.58,
+      0.98
+     ],
+     [
+      "banques",
+      1.58,
+      1.84,
+      0.97
+     ],
+     [
+      "centrales",
+      1.84,
+      2.18,
+      1.0
+     ],
+     [
+      "en",
+      2.18,
+      2.28,
+      0.97
+     ],
+     [
+      "un",
+      2.28,
+      2.46,
+      0.99
+     ],
+     [
+      "jour,",
+      2.46,
+      2.68,
+      1.0
+     ],
+     [
+      "ce",
+      3.12,
+      3.12,
+      0.99
+     ],
+     [
+      "sont",
+      3.12,
+      3.28,
+      1.0
+     ],
+     [
+      "deux",
+      3.28,
+      3.44,
+      0.98
+     ],
+     [
+      "moments",
+      3.44,
+      3.7,
+      0.99
+     ],
+     [
+      "où",
+      3.7,
+      3.86,
+      0.98
+     ],
+     [
+      "les",
+      3.86,
+      4.02,
+      1.0
+     ],
+     [
+      "prix",
+      4.02,
+      4.18,
+      1.0
+     ],
+     [
+      "sautent",
+      4.18,
+      4.68,
+      0.98
+     ],
+     [
+      "et",
+      4.68,
+      4.82,
+      0.94
+     ],
+     [
+      "où",
+      4.82,
+      4.9,
+      0.96
+     ],
+     [
+      "les",
+      4.9,
+      5.1,
+      0.96
+     ],
+     [
+      "spreads",
+      5.1,
+      5.28,
+      0.94
+     ],
+     [
+      "s",
+      5.28,
+      5.44,
+      1.0
+     ],
+     [
+      "'écartent.",
+      5.44,
+      6.2,
+      0.96
+     ],
+     [
+      "Un",
+      6.6,
+      6.76,
+      1.0
+     ],
+     [
+      "stop",
+      6.76,
+      6.94,
+      0.99
+     ],
+     [
+      "peut",
+      6.94,
+      7.18,
+      1.0
+     ],
+     [
+      "alors",
+      7.18,
+      7.34,
+      0.99
+     ],
+     [
+      "partir",
+      7.34,
+      7.62,
+      1.0
+     ],
+     [
+      "plus",
+      7.62,
+      7.84,
+      1.0
+     ],
+     [
+      "loin",
+      7.84,
+      7.94,
+      1.0
+     ],
+     [
+      "que",
+      7.94,
+      8.1,
+      1.0
+     ],
+     [
+      "prévu.",
+      8.1,
+      8.38,
+      1.0
+     ]
+    ],
+    "clarte": 0.55,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "fr-10-00-p1.wav",
+     "seconds": 8.4,
+     "compute": 57,
+     "heard": "La mise en garde. Deux banques centrales en un jour, ce sont deux moments où les prix sautent et où les spreads s'écartent. Un stop peut alors partir plus loin que prévu.",
+     "wer": 0.0,
+     "extra": 0,
+     "speech": [
+      0.0,
+      8.38
+     ],
+     "rate": 20.3,
+     "mots": [
+      [
+       "La",
+       0.0,
+       0.22,
+       0.55
+      ],
+      [
+       "mise",
+       0.22,
+       0.4,
+       1.0
+      ],
+      [
+       "en",
+       0.4,
+       0.58,
+       1.0
+      ],
+      [
+       "garde.",
+       0.58,
+       1.04,
+       1.0
+      ],
+      [
+       "Deux",
+       1.46,
+       1.58,
+       0.98
+      ],
+      [
+       "banques",
+       1.58,
+       1.84,
+       0.97
+      ],
+      [
+       "centrales",
+       1.84,
+       2.18,
+       1.0
+      ],
+      [
+       "en",
+       2.18,
+       2.28,
+       0.97
+      ],
+      [
+       "un",
+       2.28,
+       2.46,
+       0.99
+      ],
+      [
+       "jour,",
+       2.46,
+       2.68,
+       1.0
+      ],
+      [
+       "ce",
+       3.12,
+       3.12,
+       0.99
+      ],
+      [
+       "sont",
+       3.12,
+       3.28,
+       1.0
+      ],
+      [
+       "deux",
+       3.28,
+       3.44,
+       0.98
+      ],
+      [
+       "moments",
+       3.44,
+       3.7,
+       0.99
+      ],
+      [
+       "où",
+       3.7,
+       3.86,
+       0.98
+      ],
+      [
+       "les",
+       3.86,
+       4.02,
+       1.0
+      ],
+      [
+       "prix",
+       4.02,
+       4.18,
+       1.0
+      ],
+      [
+       "sautent",
+       4.18,
+       4.68,
+       0.98
+      ],
+      [
+       "et",
+       4.68,
+       4.82,
+       0.94
+      ],
+      [
+       "où",
+       4.82,
+       4.9,
+       0.96
+      ],
+      [
+       "les",
+       4.9,
+       5.1,
+       0.96
+      ],
+      [
+       "spreads",
+       5.1,
+       5.28,
+       0.94
+      ],
+      [
+       "s",
+       5.28,
+       5.44,
+       1.0
+      ],
+      [
+       "'écartent.",
+       5.44,
+       6.2,
+       0.96
+      ],
+      [
+       "Un",
+       6.6,
+       6.76,
+       1.0
+      ],
+      [
+       "stop",
+       6.76,
+       6.94,
+       0.99
+      ],
+      [
+       "peut",
+       6.94,
+       7.18,
+       1.0
+      ],
+      [
+       "alors",
+       7.18,
+       7.34,
+       0.99
+      ],
+      [
+       "partir",
+       7.34,
+       7.62,
+       1.0
+      ],
+      [
+       "plus",
+       7.62,
+       7.84,
+       1.0
+      ],
+      [
+       "loin",
+       7.84,
+       7.94,
+       1.0
+      ],
+      [
+       "que",
+       7.94,
+       8.1,
+       1.0
+      ],
+      [
+       "prévu.",
+       8.1,
+       8.38,
+       1.0
+      ]
+     ],
+     "clarte": 0.55,
+     "ok": true
+    }
+   ]
+  },
+  "10-01": {
+   "id": "10-01",
+   "bloc": 10,
+   "ton": "pose",
+   "text": "Alors, on s'inquiète ? Non : on se prépare. Une position plus petite avant l'annonce, ou un peu de patience.",
+   "tts": "Alors, on s'inquiète ? Non : on se prépare. Une position plus petite avant l'annonce, ou un peu de patience.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "fr-10-01-p1.wav",
+    "seconds": 6.24,
+    "compute": 43,
+    "heard": "Alors, on s'inquiète ? Non, on se prépare. Une position plus petite avant l'annonce, ou un peu de patience.",
+    "wer": 0.0,
+    "extra": 0,
+    "speech": [
+     0.0,
+     6.08
+    ],
+    "rate": 17.8,
+    "mots": [
+     [
+      "Alors,",
+      0.0,
+      0.6,
+      0.93
+     ],
+     [
+      "on",
+      0.86,
+      0.88,
+      1.0
+     ],
+     [
+      "s",
+      0.88,
+      1.02,
+      1.0
+     ],
+     [
+      "'inquiète",
+      1.02,
+      1.4,
+      1.0
+     ],
+     [
+      "?",
+      1.4,
+      1.78,
+      0.81
+     ],
+     [
+      "Non,",
+      1.78,
+      1.92,
+      0.95
+     ],
+     [
+      "on",
+      2.32,
+      2.36,
+      1.0
+     ],
+     [
+      "se",
+      2.36,
+      2.58,
+      1.0
+     ],
+     [
+      "prépare.",
+      2.58,
+      3.18,
+      1.0
+     ],
+     [
+      "Une",
+      3.42,
+      3.54,
+      0.97
+     ],
+     [
+      "position",
+      3.54,
+      3.92,
+      1.0
+     ],
+     [
+      "plus",
+      3.92,
+      4.12,
+      1.0
+     ],
+     [
+      "petite",
+      4.12,
+      4.38,
+      1.0
+     ],
+     [
+      "avant",
+      4.38,
+      4.58,
+      0.98
+     ],
+     [
+      "l",
+      4.58,
+      4.72,
+      1.0
+     ],
+     [
+      "'annonce,",
+      4.72,
+      5.22,
+      0.99
+     ],
+     [
+      "ou",
+      5.42,
+      5.46,
+      0.98
+     ],
+     [
+      "un",
+      5.46,
+      5.56,
+      1.0
+     ],
+     [
+      "peu",
+      5.56,
+      5.66,
+      1.0
+     ],
+     [
+      "de",
+      5.66,
+      5.84,
+      0.99
+     ],
+     [
+      "patience.",
+      5.84,
+      6.08,
+      1.0
+     ]
+    ],
+    "clarte": 0.81,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "fr-10-01-p1.wav",
+     "seconds": 6.24,
+     "compute": 43,
+     "heard": "Alors, on s'inquiète ? Non, on se prépare. Une position plus petite avant l'annonce, ou un peu de patience.",
+     "wer": 0.0,
+     "extra": 0,
+     "speech": [
+      0.0,
+      6.08
+     ],
+     "rate": 17.8,
+     "mots": [
+      [
+       "Alors,",
+       0.0,
+       0.6,
+       0.93
+      ],
+      [
+       "on",
+       0.86,
+       0.88,
+       1.0
+      ],
+      [
+       "s",
+       0.88,
+       1.02,
+       1.0
+      ],
+      [
+       "'inquiète",
+       1.02,
+       1.4,
+       1.0
+      ],
+      [
+       "?",
+       1.4,
+       1.78,
+       0.81
+      ],
+      [
+       "Non,",
+       1.78,
+       1.92,
+       0.95
+      ],
+      [
+       "on",
+       2.32,
+       2.36,
+       1.0
+      ],
+      [
+       "se",
+       2.36,
+       2.58,
+       1.0
+      ],
+      [
+       "prépare.",
+       2.58,
+       3.18,
+       1.0
+      ],
+      [
+       "Une",
+       3.42,
+       3.54,
+       0.97
+      ],
+      [
+       "position",
+       3.54,
+       3.92,
+       1.0
+      ],
+      [
+       "plus",
+       3.92,
+       4.12,
+       1.0
+      ],
+      [
+       "petite",
+       4.12,
+       4.38,
+       1.0
+      ],
+      [
+       "avant",
+       4.38,
+       4.58,
+       0.98
+      ],
+      [
+       "l",
+       4.58,
+       4.72,
+       1.0
+      ],
+      [
+       "'annonce,",
+       4.72,
+       5.22,
+       0.99
+      ],
+      [
+       "ou",
+       5.42,
+       5.46,
+       0.98
+      ],
+      [
+       "un",
+       5.46,
+       5.56,
+       1.0
+      ],
+      [
+       "peu",
+       5.56,
+       5.66,
+       1.0
+      ],
+      [
+       "de",
+       5.66,
+       5.84,
+       0.99
+      ],
+      [
+       "patience.",
+       5.84,
+       6.08,
+       1.0
+      ]
+     ],
+     "clarte": 0.81,
+     "ok": true
+    }
+   ]
+  },
+  "11-00": {
+   "id": "11-00",
+   "bloc": 11,
+   "ton": "complice",
+   "text": "Le mot de la salle : faucons et colombes. Le faucon veut monter les taux pour combattre l'inflation. La colombe préfère les garder bas pour soutenir la croissance.",
+   "tts": "Le mot de la salle : faucons et colombes. Le faucon veut monter les taux pour combattre l'inflation. La colombe préfère les garder bas pour soutenir la croissance.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "fr-11-00-p1.wav",
+    "seconds": 8.8,
+    "compute": 63,
+    "heard": "Le mot de la salle, faucon et colombe. Le faucon veut monter les taux pour combattre l'inflation. La colombe préfère les garder bas pour soutenir la croissance.",
+    "wer": 0.0,
+    "extra": 0,
+    "speech": [
+     0.0,
+     8.68
+    ],
+    "rate": 18.8,
+    "mots": [
+     [
+      "Le",
+      0.0,
+      0.42,
+      0.86
+     ],
+     [
+      "mot",
+      0.42,
+      0.54,
+      0.96
+     ],
+     [
+      "de",
+      0.54,
+      0.7,
+      1.0
+     ],
+     [
+      "la",
+      0.7,
+      0.86,
+      1.0
+     ],
+     [
+      "salle,",
+      0.86,
+      1.28,
+      0.92
+     ],
+     [
+      "faucon",
+      1.62,
+      1.96,
+      0.68
+     ],
+     [
+      "et",
+      1.96,
+      2.2,
+      0.97
+     ],
+     [
+      "colombe.",
+      2.2,
+      2.8,
+      0.99
+     ],
+     [
+      "Le",
+      3.02,
+      3.16,
+      0.99
+     ],
+     [
+      "faucon",
+      3.16,
+      3.46,
+      0.94
+     ],
+     [
+      "veut",
+      3.46,
+      3.62,
+      1.0
+     ],
+     [
+      "monter",
+      3.62,
+      3.98,
+      0.98
+     ],
+     [
+      "les",
+      3.98,
+      4.18,
+      0.99
+     ],
+     [
+      "taux",
+      4.18,
+      4.34,
+      1.0
+     ],
+     [
+      "pour",
+      4.34,
+      4.58,
+      0.99
+     ],
+     [
+      "combattre",
+      4.58,
+      4.98,
+      1.0
+     ],
+     [
+      "l",
+      4.98,
+      5.1,
+      1.0
+     ],
+     [
+      "'inflation.",
+      5.1,
+      5.66,
+      1.0
+     ],
+     [
+      "La",
+      6.1,
+      6.28,
+      1.0
+     ],
+     [
+      "colombe",
+      6.28,
+      6.66,
+      1.0
+     ],
+     [
+      "préfère",
+      6.66,
+      7.0,
+      0.99
+     ],
+     [
+      "les",
+      7.0,
+      7.14,
+      1.0
+     ],
+     [
+      "garder",
+      7.14,
+      7.38,
+      0.93
+     ],
+     [
+      "bas",
+      7.38,
+      7.58,
+      1.0
+     ],
+     [
+      "pour",
+      7.58,
+      7.8,
+      0.98
+     ],
+     [
+      "soutenir",
+      7.8,
+      8.16,
+      1.0
+     ],
+     [
+      "la",
+      8.16,
+      8.32,
+      1.0
+     ],
+     [
+      "croissance.",
+      8.32,
+      8.68,
+      1.0
+     ]
+    ],
+    "clarte": 0.68,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "fr-11-00-p1.wav",
+     "seconds": 8.8,
+     "compute": 63,
+     "heard": "Le mot de la salle, faucon et colombe. Le faucon veut monter les taux pour combattre l'inflation. La colombe préfère les garder bas pour soutenir la croissance.",
+     "wer": 0.0,
+     "extra": 0,
+     "speech": [
+      0.0,
+      8.68
+     ],
+     "rate": 18.8,
+     "mots": [
+      [
+       "Le",
+       0.0,
+       0.42,
+       0.86
+      ],
+      [
+       "mot",
+       0.42,
+       0.54,
+       0.96
+      ],
+      [
+       "de",
+       0.54,
+       0.7,
+       1.0
+      ],
+      [
+       "la",
+       0.7,
+       0.86,
+       1.0
+      ],
+      [
+       "salle,",
+       0.86,
+       1.28,
+       0.92
+      ],
+      [
+       "faucon",
+       1.62,
+       1.96,
+       0.68
+      ],
+      [
+       "et",
+       1.96,
+       2.2,
+       0.97
+      ],
+      [
+       "colombe.",
+       2.2,
+       2.8,
+       0.99
+      ],
+      [
+       "Le",
+       3.02,
+       3.16,
+       0.99
+      ],
+      [
+       "faucon",
+       3.16,
+       3.46,
+       0.94
+      ],
+      [
+       "veut",
+       3.46,
+       3.62,
+       1.0
+      ],
+      [
+       "monter",
+       3.62,
+       3.98,
+       0.98
+      ],
+      [
+       "les",
+       3.98,
+       4.18,
+       0.99
+      ],
+      [
+       "taux",
+       4.18,
+       4.34,
+       1.0
+      ],
+      [
+       "pour",
+       4.34,
+       4.58,
+       0.99
+      ],
+      [
+       "combattre",
+       4.58,
+       4.98,
+       1.0
+      ],
+      [
+       "l",
+       4.98,
+       5.1,
+       1.0
+      ],
+      [
+       "'inflation.",
+       5.1,
+       5.66,
+       1.0
+      ],
+      [
+       "La",
+       6.1,
+       6.28,
+       1.0
+      ],
+      [
+       "colombe",
+       6.28,
+       6.66,
+       1.0
+      ],
+      [
+       "préfère",
+       6.66,
+       7.0,
+       0.99
+      ],
+      [
+       "les",
+       7.0,
+       7.14,
+       1.0
+      ],
+      [
+       "garder",
+       7.14,
+       7.38,
+       0.93
+      ],
+      [
+       "bas",
+       7.38,
+       7.58,
+       1.0
+      ],
+      [
+       "pour",
+       7.58,
+       7.8,
+       0.98
+      ],
+      [
+       "soutenir",
+       7.8,
+       8.16,
+       1.0
+      ],
+      [
+       "la",
+       8.16,
+       8.32,
+       1.0
+      ],
+      [
+       "croissance.",
+       8.32,
+       8.68,
+       1.0
+      ]
+     ],
+     "clarte": 0.68,
+     "ok": true
+    }
+   ]
+  },
+  "11-01": {
+   "id": "11-01",
+   "bloc": 11,
+   "ton": "complice",
+   "text": "Aujourd'hui, toute la salle guette les oiseaux. Et les banquiers centraux ont un don : dire peut-être pendant quarante minutes.",
+   "tts": "Aujourd'hui, toute la salle guette les oiseaux. Et les banquiers centraux ont un don : dire peut-être pendant quarante minutes.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "fr-11-01-p1.wav",
+    "seconds": 6.72,
+    "compute": 54,
+    "heard": "Aujourd'hui, toute la salle guette les oiseaux, et les banquiers centraux ont un don, dire peut-être pendant 40 minutes.",
+    "wer": 0.0,
+    "extra": 0,
+    "speech": [
+     0.0,
+     6.62
+    ],
+    "rate": 19.2,
+    "mots": [
+     [
+      "Aujourd",
+      0.0,
+      0.58,
+      0.9
+     ],
+     [
+      "'hui,",
+      0.58,
+      1.02,
+      1.0
+     ],
+     [
+      "toute",
+      1.24,
+      1.26,
+      0.99
+     ],
+     [
+      "la",
+      1.26,
+      1.52,
+      1.0
+     ],
+     [
+      "salle",
+      1.52,
+      1.7,
+      0.99
+     ],
+     [
+      "guette",
+      1.7,
+      1.96,
+      0.97
+     ],
+     [
+      "les",
+      1.96,
+      2.18,
+      1.0
+     ],
+     [
+      "oiseaux,",
+      2.18,
+      2.8,
+      1.0
+     ],
+     [
+      "et",
+      3.06,
+      3.14,
+      0.99
+     ],
+     [
+      "les",
+      3.14,
+      3.32,
+      0.99
+     ],
+     [
+      "banquiers",
+      3.32,
+      3.64,
+      0.99
+     ],
+     [
+      "centraux",
+      3.64,
+      4.16,
+      0.94
+     ],
+     [
+      "ont",
+      4.16,
+      4.36,
+      0.99
+     ],
+     [
+      "un",
+      4.36,
+      4.56,
+      1.0
+     ],
+     [
+      "don,",
+      4.56,
+      4.7,
+      0.99
+     ],
+     [
+      "dire",
+      5.14,
+      5.26,
+      0.6
+     ],
+     [
+      "peut",
+      5.26,
+      5.5,
+      0.88
+     ],
+     [
+      "-être",
+      5.5,
+      5.72,
+      0.99
+     ],
+     [
+      "pendant",
+      5.72,
+      5.96,
+      0.99
+     ],
+     [
+      "40",
+      5.96,
+      6.28,
+      0.83
+     ],
+     [
+      "minutes.",
+      6.28,
+      6.62,
+      0.95
+     ]
+    ],
+    "clarte": 0.6,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "fr-11-01-p1.wav",
+     "seconds": 6.72,
+     "compute": 54,
+     "heard": "Aujourd'hui, toute la salle guette les oiseaux, et les banquiers centraux ont un don, dire peut-être pendant 40 minutes.",
+     "wer": 0.0,
+     "extra": 0,
+     "speech": [
+      0.0,
+      6.62
+     ],
+     "rate": 19.2,
+     "mots": [
+      [
+       "Aujourd",
+       0.0,
+       0.58,
+       0.9
+      ],
+      [
+       "'hui,",
+       0.58,
+       1.02,
+       1.0
+      ],
+      [
+       "toute",
+       1.24,
+       1.26,
+       0.99
+      ],
+      [
+       "la",
+       1.26,
+       1.52,
+       1.0
+      ],
+      [
+       "salle",
+       1.52,
+       1.7,
+       0.99
+      ],
+      [
+       "guette",
+       1.7,
+       1.96,
+       0.97
+      ],
+      [
+       "les",
+       1.96,
+       2.18,
+       1.0
+      ],
+      [
+       "oiseaux,",
+       2.18,
+       2.8,
+       1.0
+      ],
+      [
+       "et",
+       3.06,
+       3.14,
+       0.99
+      ],
+      [
+       "les",
+       3.14,
+       3.32,
+       0.99
+      ],
+      [
+       "banquiers",
+       3.32,
+       3.64,
+       0.99
+      ],
+      [
+       "centraux",
+       3.64,
+       4.16,
+       0.94
+      ],
+      [
+       "ont",
+       4.16,
+       4.36,
+       0.99
+      ],
+      [
+       "un",
+       4.36,
+       4.56,
+       1.0
+      ],
+      [
+       "don,",
+       4.56,
+       4.7,
+       0.99
+      ],
+      [
+       "dire",
+       5.14,
+       5.26,
+       0.6
+      ],
+      [
+       "peut",
+       5.26,
+       5.5,
+       0.88
+      ],
+      [
+       "-être",
+       5.5,
+       5.72,
+       0.99
+      ],
+      [
+       "pendant",
+       5.72,
+       5.96,
+       0.99
+      ],
+      [
+       "40",
+       5.96,
+       6.28,
+       0.83
+      ],
+      [
+       "minutes.",
+       6.28,
+       6.62,
+       0.95
+      ]
+     ],
+     "clarte": 0.6,
+     "ok": true
+    }
+   ]
+  },
+  "12-00": {
+   "id": "12-00",
+   "bloc": 12,
+   "ton": "chaleureux",
+   "text": "Le terminal ce matin : le Radar Actions. Son point « Le monde des actions » est ouvert à tous : les plus fortes hausses et baisses de la veille, et la raison de chacune. De quoi comprendre le marché en deux minutes, café compris.",
+   "tts": "Le terminal ce matin : le Radar Actions. Son point « Le monde des actions » est ouvert à tous : les plus fortes hausses et baisses de la veille, et la raison de chacune. De quoi comprendre le marché en deux minutes, café compris.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "fr-12-00-p1.wav",
+    "seconds": 11.44,
+    "compute": 80,
+    "heard": "Le terminal ce matin, le radar Actions, son point, le monde des actions est ouvert à tous. Les plus fortes hausses et baisses de la veille et la raison de chacune. De quoi comprendre le marché en deux minutes, café compris.",
+    "wer": 0.0,
+    "extra": 0,
+    "speech": [
+     0.0,
+     11.32
+    ],
+    "rate": 20.2,
+    "mots": [
+     [
+      "Le",
+      0.0,
+      0.28,
+      0.7
+     ],
+     [
+      "terminal",
+      0.28,
+      0.56,
+      0.89
+     ],
+     [
+      "ce",
+      0.56,
+      0.8,
+      0.93
+     ],
+     [
+      "matin,",
+      0.8,
+      1.06,
+      1.0
+     ],
+     [
+      "le",
+      1.4,
+      1.52,
+      0.99
+     ],
+     [
+      "radar",
+      1.52,
+      1.74,
+      0.91
+     ],
+     [
+      "Actions,",
+      1.74,
+      2.24,
+      0.7
+     ],
+     [
+      "son",
+      2.8,
+      2.96,
+      0.92
+     ],
+     [
+      "point,",
+      2.96,
+      3.16,
+      0.97
+     ],
+     [
+      "le",
+      3.36,
+      3.42,
+      0.97
+     ],
+     [
+      "monde",
+      3.42,
+      3.58,
+      0.98
+     ],
+     [
+      "des",
+      3.58,
+      3.74,
+      1.0
+     ],
+     [
+      "actions",
+      3.74,
+      4.1,
+      0.95
+     ],
+     [
+      "est",
+      4.1,
+      4.4,
+      0.8
+     ],
+     [
+      "ouvert",
+      4.4,
+      4.58,
+      1.0
+     ],
+     [
+      "à",
+      4.58,
+      4.82,
+      1.0
+     ],
+     [
+      "tous.",
+      4.82,
+      5.02,
+      1.0
+     ],
+     [
+      "Les",
+      5.4,
+      5.54,
+      0.99
+     ],
+     [
+      "plus",
+      5.54,
+      5.74,
+      1.0
+     ],
+     [
+      "fortes",
+      5.74,
+      6.1,
+      0.99
+     ],
+     [
+      "hausses",
+      6.1,
+      6.34,
+      0.99
+     ],
+     [
+      "et",
+      6.34,
+      6.44,
+      1.0
+     ],
+     [
+      "baisses",
+      6.44,
+      6.66,
+      0.97
+     ],
+     [
+      "de",
+      6.66,
+      6.8,
+      1.0
+     ],
+     [
+      "la",
+      6.8,
+      6.94,
+      1.0
+     ],
+     [
+      "veille",
+      6.94,
+      7.2,
+      1.0
+     ],
+     [
+      "et",
+      7.2,
+      7.42,
+      0.48
+     ],
+     [
+      "la",
+      7.42,
+      7.5,
+      1.0
+     ],
+     [
+      "raison",
+      7.5,
+      7.74,
+      1.0
+     ],
+     [
+      "de",
+      7.74,
+      7.94,
+      1.0
+     ],
+     [
+      "chacune.",
+      7.94,
+      8.42,
+      1.0
+     ],
+     [
+      "De",
+      8.88,
+      9.0,
+      0.99
+     ],
+     [
+      "quoi",
+      9.0,
+      9.12,
+      1.0
+     ],
+     [
+      "comprendre",
+      9.12,
+      9.48,
+      1.0
+     ],
+     [
+      "le",
+      9.48,
+      9.68,
+      0.99
+     ],
+     [
+      "marché",
+      9.68,
+      9.92,
+      1.0
+     ],
+     [
+      "en",
+      9.92,
+      10.16,
+      0.95
+     ],
+     [
+      "deux",
+      10.16,
+      10.28,
+      0.84
+     ],
+     [
+      "minutes,",
+      10.28,
+      10.66,
+      0.99
+     ],
+     [
+      "café",
+      10.9,
+      11.02,
+      0.55
+     ],
+     [
+      "compris.",
+      11.02,
+      11.32,
+      1.0
+     ]
+    ],
+    "clarte": 0.48,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "fr-12-00-p1.wav",
+     "seconds": 11.44,
+     "compute": 80,
+     "heard": "Le terminal ce matin, le radar Actions, son point, le monde des actions est ouvert à tous. Les plus fortes hausses et baisses de la veille et la raison de chacune. De quoi comprendre le marché en deux minutes, café compris.",
+     "wer": 0.0,
+     "extra": 0,
+     "speech": [
+      0.0,
+      11.32
+     ],
+     "rate": 20.2,
+     "mots": [
+      [
+       "Le",
+       0.0,
+       0.28,
+       0.7
+      ],
+      [
+       "terminal",
+       0.28,
+       0.56,
+       0.89
+      ],
+      [
+       "ce",
+       0.56,
+       0.8,
+       0.93
+      ],
+      [
+       "matin,",
+       0.8,
+       1.06,
+       1.0
+      ],
+      [
+       "le",
+       1.4,
+       1.52,
+       0.99
+      ],
+      [
+       "radar",
+       1.52,
+       1.74,
+       0.91
+      ],
+      [
+       "Actions,",
+       1.74,
+       2.24,
+       0.7
+      ],
+      [
+       "son",
+       2.8,
+       2.96,
+       0.92
+      ],
+      [
+       "point,",
+       2.96,
+       3.16,
+       0.97
+      ],
+      [
+       "le",
+       3.36,
+       3.42,
+       0.97
+      ],
+      [
+       "monde",
+       3.42,
+       3.58,
+       0.98
+      ],
+      [
+       "des",
+       3.58,
+       3.74,
+       1.0
+      ],
+      [
+       "actions",
+       3.74,
+       4.1,
+       0.95
+      ],
+      [
+       "est",
+       4.1,
+       4.4,
+       0.8
+      ],
+      [
+       "ouvert",
+       4.4,
+       4.58,
+       1.0
+      ],
+      [
+       "à",
+       4.58,
+       4.82,
+       1.0
+      ],
+      [
+       "tous.",
+       4.82,
+       5.02,
+       1.0
+      ],
+      [
+       "Les",
+       5.4,
+       5.54,
+       0.99
+      ],
+      [
+       "plus",
+       5.54,
+       5.74,
+       1.0
+      ],
+      [
+       "fortes",
+       5.74,
+       6.1,
+       0.99
+      ],
+      [
+       "hausses",
+       6.1,
+       6.34,
+       0.99
+      ],
+      [
+       "et",
+       6.34,
+       6.44,
+       1.0
+      ],
+      [
+       "baisses",
+       6.44,
+       6.66,
+       0.97
+      ],
+      [
+       "de",
+       6.66,
+       6.8,
+       1.0
+      ],
+      [
+       "la",
+       6.8,
+       6.94,
+       1.0
+      ],
+      [
+       "veille",
+       6.94,
+       7.2,
+       1.0
+      ],
+      [
+       "et",
+       7.2,
+       7.42,
+       0.48
+      ],
+      [
+       "la",
+       7.42,
+       7.5,
+       1.0
+      ],
+      [
+       "raison",
+       7.5,
+       7.74,
+       1.0
+      ],
+      [
+       "de",
+       7.74,
+       7.94,
+       1.0
+      ],
+      [
+       "chacune.",
+       7.94,
+       8.42,
+       1.0
+      ],
+      [
+       "De",
+       8.88,
+       9.0,
+       0.99
+      ],
+      [
+       "quoi",
+       9.0,
+       9.12,
+       1.0
+      ],
+      [
+       "comprendre",
+       9.12,
+       9.48,
+       1.0
+      ],
+      [
+       "le",
+       9.48,
+       9.68,
+       0.99
+      ],
+      [
+       "marché",
+       9.68,
+       9.92,
+       1.0
+      ],
+      [
+       "en",
+       9.92,
+       10.16,
+       0.95
+      ],
+      [
+       "deux",
+       10.16,
+       10.28,
+       0.84
+      ],
+      [
+       "minutes,",
+       10.28,
+       10.66,
+       0.99
+      ],
+      [
+       "café",
+       10.9,
+       11.02,
+       0.55
+      ],
+      [
+       "compris.",
+       11.02,
+       11.32,
+       1.0
+      ]
+     ],
+     "clarte": 0.48,
+     "ok": true
+    }
+   ]
+  },
+  "13-00": {
+   "id": "13-00",
+   "bloc": 13,
+   "ton": "chaleureux",
+   "text": "Une nouvelle, c'est une information. Pas un ordre. Le marché sera encore là demain.",
+   "tts": "Une nouvelle, c'est une information. Pas un ordre. Le marché sera encore là demain.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "fr-13-00-p1.wav",
+    "seconds": 4.48,
+    "compute": 35,
+    "heard": "Une nouvelle, c'est une information, pas un ordre. Le marché sera encore là demain.",
+    "wer": 0.0,
+    "extra": 0,
+    "speech": [
+     0.0,
+     4.34
+    ],
+    "rate": 19.1,
+    "mots": [
+     [
+      "Une",
+      0.0,
+      0.36,
+      0.87
+     ],
+     [
+      "nouvelle,",
+      0.36,
+      0.68,
+      0.99
+     ],
+     [
+      "c",
+      0.98,
+      0.98,
+      1.0
+     ],
+     [
+      "'est",
+      0.98,
+      1.1,
+      1.0
+     ],
+     [
+      "une",
+      1.1,
+      1.22,
+      1.0
+     ],
+     [
+      "information,",
+      1.22,
+      1.68,
+      1.0
+     ],
+     [
+      "pas",
+      2.14,
+      2.28,
+      0.99
+     ],
+     [
+      "un",
+      2.28,
+      2.52,
+      1.0
+     ],
+     [
+      "ordre.",
+      2.52,
+      2.9,
+      1.0
+     ],
+     [
+      "Le",
+      3.08,
+      3.26,
+      0.99
+     ],
+     [
+      "marché",
+      3.26,
+      3.48,
+      1.0
+     ],
+     [
+      "sera",
+      3.48,
+      3.7,
+      0.99
+     ],
+     [
+      "encore",
+      3.7,
+      3.98,
+      1.0
+     ],
+     [
+      "là",
+      3.98,
+      4.16,
+      0.99
+     ],
+     [
+      "demain.",
+      4.16,
+      4.34,
+      0.9
+     ]
+    ],
+    "clarte": 0.87,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "fr-13-00-p1.wav",
+     "seconds": 4.48,
+     "compute": 35,
+     "heard": "Une nouvelle, c'est une information, pas un ordre. Le marché sera encore là demain.",
+     "wer": 0.0,
+     "extra": 0,
+     "speech": [
+      0.0,
+      4.34
+     ],
+     "rate": 19.1,
+     "mots": [
+      [
+       "Une",
+       0.0,
+       0.36,
+       0.87
+      ],
+      [
+       "nouvelle,",
+       0.36,
+       0.68,
+       0.99
+      ],
+      [
+       "c",
+       0.98,
+       0.98,
+       1.0
+      ],
+      [
+       "'est",
+       0.98,
+       1.1,
+       1.0
+      ],
+      [
+       "une",
+       1.1,
+       1.22,
+       1.0
+      ],
+      [
+       "information,",
+       1.22,
+       1.68,
+       1.0
+      ],
+      [
+       "pas",
+       2.14,
+       2.28,
+       0.99
+      ],
+      [
+       "un",
+       2.28,
+       2.52,
+       1.0
+      ],
+      [
+       "ordre.",
+       2.52,
+       2.9,
+       1.0
+      ],
+      [
+       "Le",
+       3.08,
+       3.26,
+       0.99
+      ],
+      [
+       "marché",
+       3.26,
+       3.48,
+       1.0
+      ],
+      [
+       "sera",
+       3.48,
+       3.7,
+       0.99
+      ],
+      [
+       "encore",
+       3.7,
+       3.98,
+       1.0
+      ],
+      [
+       "là",
+       3.98,
+       4.16,
+       0.99
+      ],
+      [
+       "demain.",
+       4.16,
+       4.34,
+       0.9
+      ]
+     ],
+     "clarte": 0.87,
+     "ok": true
+    }
+   ]
+  },
+  "13-01": {
+   "id": "13-01",
+   "bloc": 13,
+   "ton": "chaleureux",
+   "text": "Votre capital aussi, si vous le protégez. C'était Victor Castel. À demain matin, même heure.",
+   "tts": "Votre capital aussi, si vous le protégez. C'était Victor Castel. À demain matin, même heure.",
+   "gen": {},
+   "prise": {
+    "prise": 1,
+    "file": "fr-13-01-p1.wav",
+    "seconds": 5.44,
+    "compute": 42,
+    "heard": "Votre capital aussi, si vous le protégez. C'était Victor Castel, à demain matin, même heure.",
+    "wer": 0.0,
+    "extra": 0,
+    "speech": [
+     0.0,
+     5.38
+    ],
+    "rate": 17.1,
+    "mots": [
+     [
+      "Votre",
+      0.0,
+      0.56,
+      0.86
+     ],
+     [
+      "capital",
+      0.56,
+      0.84,
+      0.96
+     ],
+     [
+      "aussi,",
+      0.84,
+      1.2,
+      0.99
+     ],
+     [
+      "si",
+      1.52,
+      1.56,
+      1.0
+     ],
+     [
+      "vous",
+      1.56,
+      1.7,
+      1.0
+     ],
+     [
+      "le",
+      1.7,
+      1.92,
+      1.0
+     ],
+     [
+      "protégez.",
+      1.92,
+      2.54,
+      1.0
+     ],
+     [
+      "C",
+      2.68,
+      2.7,
+      0.97
+     ],
+     [
+      "'était",
+      2.7,
+      2.86,
+      1.0
+     ],
+     [
+      "Victor",
+      2.86,
+      3.24,
+      0.98
+     ],
+     [
+      "Castel,",
+      3.24,
+      3.76,
+      0.94
+     ],
+     [
+      "à",
+      4.12,
+      4.24,
+      0.91
+     ],
+     [
+      "demain",
+      4.24,
+      4.4,
+      1.0
+     ],
+     [
+      "matin,",
+      4.4,
+      4.86,
+      0.99
+     ],
+     [
+      "même",
+      5.08,
+      5.2,
+      0.96
+     ],
+     [
+      "heure.",
+      5.2,
+      5.38,
+      1.0
+     ]
+    ],
+    "clarte": 0.86,
+    "ok": true
+   },
+   "toutes": [
+    {
+     "prise": 1,
+     "file": "fr-13-01-p1.wav",
+     "seconds": 5.44,
+     "compute": 42,
+     "heard": "Votre capital aussi, si vous le protégez. C'était Victor Castel, à demain matin, même heure.",
+     "wer": 0.0,
+     "extra": 0,
+     "speech": [
+      0.0,
+      5.38
+     ],
+     "rate": 17.1,
+     "mots": [
+      [
+       "Votre",
+       0.0,
+       0.56,
+       0.86
+      ],
+      [
+       "capital",
+       0.56,
+       0.84,
+       0.96
+      ],
+      [
+       "aussi,",
+       0.84,
+       1.2,
+       0.99
+      ],
+      [
+       "si",
+       1.52,
+       1.56,
+       1.0
+      ],
+      [
+       "vous",
+       1.56,
+       1.7,
+       1.0
+      ],
+      [
+       "le",
+       1.7,
+       1.92,
+       1.0
+      ],
+      [
+       "protégez.",
+       1.92,
+       2.54,
+       1.0
+      ],
+      [
+       "C",
+       2.68,
+       2.7,
+       0.97
+      ],
+      [
+       "'était",
+       2.7,
+       2.86,
+       1.0
+      ],
+      [
+       "Victor",
+       2.86,
+       3.24,
+       0.98
+      ],
+      [
+       "Castel,",
+       3.24,
+       3.76,
+       0.94
+      ],
+      [
+       "à",
+       4.12,
+       4.24,
+       0.91
+      ],
+      [
+       "demain",
+       4.24,
+       4.4,
+       1.0
+      ],
+      [
+       "matin,",
+       4.4,
+       4.86,
+       0.99
+      ],
+      [
+       "même",
+       5.08,
+       5.2,
+       0.96
+      ],
+      [
+       "heure.",
+       5.2,
+       5.38,
+       1.0
+      ]
+     ],
+     "clarte": 0.86,
+     "ok": true
+    }
+   ]
+  }
+ }
+}
