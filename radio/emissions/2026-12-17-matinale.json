@@ -1,0 +1,298 @@
+{
+ "id": "2026-12-17-matinale",
+ "_": "Matinale v2 du jeudi 17 décembre 2026, préparée le 17/12 vers 6 h 30 (Paris). Matière : Radar du 17/12 (point « Le monde des actions ce matin » : Wall Street et Europe du 16/12, Micron-Apple, luxe, Kering, Stellantis) ; calendrier publié du 17/12 (BoE 4 % → 4,25 % attendu, BCE dépôt 2,5 % → 2,75 % attendu, Lagarde ; Australie : chômage 4,8 % contre 4,9 % attendu, source ABS) et du 16/12 (ventes au détail US 0,0 % pour 0,0 % attendu ; IPC UK 3,6 % pour 3,7 % attendu). Dépêches : Reuters (Obayashi/Yap, 17/12) via WTBX : drones sur deux pétroliers près de Bassora (responsables portuaires et de sécurité), revendication non vérifiée des Gardiens de la révolution sur quatre pétroliers en feu à Ormuz, Brent +2,1 % à 87,99 $ ; Reuters via Free Malaysia Today (17/12) : Nikkei +1,6 %, dollar au plus haut de 21 mois, euro 1,0670, bitcoin 43 913 $, BCE quasi certaine, BoE moins certaine ; AP (Pan Pylas, 16/12) : IPC UK 3,6 %, « very close call ». Brief du 17/12 (publié vers 6 h 38, après le premier jet) : Nikkei environ +2,7 %, Taiex environ +3,8 %, dollar au plus haut depuis mars 2025, Brent vers 88 $ (+2,1 %), BoE et BCE, consensus confirmés. Biais du 17/12 non publié dans le dépôt au moment de l'écriture : évoqué sans citer de marché. Nos résultats d'hier : pages publiques /fr/resultats et /fr/soir inaccessibles depuis la session de préparation (réseau) : renvoi à la page, aucun résultat cité. Mot de la salle (jeudi) : faucons et colombes. Terminal : Radar Actions. Rien de la Conviction, aucun niveau, aucun pourcentage de confiance. Aucune heure dite, sauf les signatures.",
+ "date": "2026-12-17",
+ "site": {
+  "genre": "matinale",
+  "titre": {
+   "fr": "BCE et Banque d'Angleterre : le jeudi des faucons",
+   "en": "ECB and Bank of England: hawks' Thursday",
+   "es": "BCE y Banco de Inglaterra: el jueves de los halcones"
+  },
+  "resume": {
+   "fr": "La BCE et la Banque d'Angleterre décident de leurs taux, le pétrole remonte après des attaques contre des pétroliers dans le Golfe, et Wall Street rebondit avec les puces.",
+   "en": "The ECB and the Bank of England decide on rates, oil climbs after attacks on tankers in the Gulf, and Wall Street rebounds with chipmakers.",
+   "es": "El BCE y el Banco de Inglaterra deciden sus tipos, el petróleo repunta tras ataques contra petroleros en el Golfo y Wall Street rebota con los chips."
+  }
+ },
+ "voix": {
+  "fr": "victor-fr",
+  "en": "victor-en",
+  "es": "victor-es"
+ },
+ "parties": 5,
+ "prononciation": {
+  "fr": {
+   "S&P": "S et P",
+   "Micron": "Maïcronne",
+   "Ormuz": "Ormouze"
+  },
+  "en": {},
+  "es": {
+   "S&P": "ese y pe",
+   "Dow Jones": "Dau Yons",
+   "Micron": "Máicron",
+   "Nasdaq": "Násdak"
+  }
+ },
+ "blocs": {
+  "fr": [
+   {
+    "son": "intro",
+    "rubrique": "ouverture",
+    "ton": "energique",
+    "texte": "Huit heures, les marchés se réveillent. Bonjour la salle ! Ici Victor Castel, et vous écoutez MACROARSENAL Radio. Café serré, écrans allumés : on fait le tour du monde en trois minutes."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "titres",
+    "ton": "net",
+    "texte": "Les titres de ce jeudi. La BCE et la Banque d'Angleterre décident de leurs taux. Le pétrole remonte, après des attaques contre des pétroliers dans le Golfe. Et Wall Street rebondit avec les puces."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "monde",
+    "ton": "pose",
+    "texte": "Le monde ce matin. Près de Bassora, en Irak, deux pétroliers ont été touchés par des drones, selon des responsables cités par Reuters ; les équipages ont été évacués. L'Iran affirme que quatre pétroliers sont en feu dans le détroit d'Ormuz, une information que Reuters n'a pas pu vérifier. D'habitude, ce genre de nouvelle soutient le pétrole et les valeurs refuges. Ce matin, le Brent reprend environ deux pour cent, près de quatre-vingt-huit dollars le baril."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "Wall Street rebondit : le S&P cinq cents gagne un virgule deux pour cent. Les puces mènent la danse : Micron prend près de huit pour cent, après un accord de huit milliards et demi de dollars avec Apple."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "L'Europe, elle, recule : le CAC quarante perd un virgule quatre pour cent, sa cinquième baisse de suite. Cette nuit, l'Asie a suivi Wall Street, Tokyo et Taïwan en tête, avec des hausses de près de trois pour cent ou plus."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "La macro. Les ventes au détail américaines de novembre sont stables, comme attendu. Au Royaume-Uni, l'inflation reste à trois virgule six pour cent, un dixième de moins que prévu."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "Le dollar se tient à son plus haut depuis vingt et un mois, selon Reuters. L'euro-dollar reste vers un virgule zéro sept."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "rendez-vous",
+    "ton": "pose",
+    "texte": "Le rendez-vous du jour : deux banques centrales. La Banque d'Angleterre d'abord : le marché attend une hausse d'un quart de point, à quatre virgule vingt-cinq pour cent, mais certains économistes parlent d'une décision très serrée. Puis la BCE : une hausse à deux virgule soixante-quinze pour cent est largement attendue. Le vrai sujet sera le ton de Christine Lagarde. Un discours ferme soutient d'habitude l'euro ; un discours prudent peut le faire reculer."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "biais",
+    "ton": "net",
+    "texte": "Le Biais du jour arrive dans le terminal, avec ses trois marchés offerts à tous. Les quarante lectures complètes attendent les membres."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "resultats",
+    "ton": "net",
+    "texte": "Nos résultats d'hier. Chaque avis terminé, gagnant comme perdant, est sur la page publique « Nos résultats », daté et mesuré en R. Les performances passées ne préjugent pas des performances futures."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "mise-en-garde",
+    "ton": "pose",
+    "texte": "La mise en garde. Deux banques centrales en un jour, ce sont deux moments où les prix sautent et où les spreads s'écartent. Un stop peut alors partir plus loin que prévu. Alors, on s'inquiète ? Non : on se prépare. Une position plus petite avant l'annonce, ou un peu de patience."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "mot",
+    "ton": "complice",
+    "texte": "Le mot de la salle : faucons et colombes. Le faucon veut monter les taux pour combattre l'inflation. La colombe préfère les garder bas pour soutenir la croissance. Aujourd'hui, toute la salle guette les oiseaux. Et les banquiers centraux ont un don : dire peut-être pendant quarante minutes."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "terminal",
+    "ton": "chaleureux",
+    "texte": "Le terminal ce matin : le Radar Actions. Son point « Le monde des actions » est ouvert à tous : les plus fortes hausses et baisses de la veille, et la raison de chacune. De quoi comprendre le marché en deux minutes, café compris."
+   },
+   {
+    "son": "fin",
+    "rubrique": "cloture",
+    "ton": "chaleureux",
+    "texte": "Une nouvelle, c'est une information. Pas un ordre. Le marché sera encore là demain. Votre capital aussi, si vous le protégez. C'était Victor Castel. À demain matin, même heure."
+   }
+  ],
+  "en": [
+   {
+    "son": "intro",
+    "rubrique": "ouverture",
+    "ton": "energique",
+    "texte": "Eight o'clock, and the markets are waking up. Good morning, trading floor! This is Victor Castel, and you're listening to MACROARSENAL Radio. Strong coffee, screens on: three minutes around the world."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "titres",
+    "ton": "net",
+    "texte": "Thursday's headlines. The ECB and the Bank of England decide on rates. Oil climbs after attacks on tankers in the Gulf. And Wall Street bounces back with chipmakers."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "monde",
+    "ton": "pose",
+    "texte": "The world this morning. Near Basra, in Iraq, two tankers were hit by drones, according to officials quoted by Reuters; the crews were evacuated. Iran says four tankers are on fire in the Strait of Hormuz, a claim Reuters could not verify. News like this usually supports oil and safe havens. This morning, Brent is up about two per cent, close to eighty-eight dollars a barrel."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "Wall Street bounces back after five straight declines for the Dow: the S and P five hundred gained one point two per cent. Chipmakers led the way: Micron jumped nearly eight per cent after an eight and a half billion dollar deal with Apple."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "Europe, on the other hand, fell: the CAC forty lost one point four per cent, its fifth drop in a row, and luxury stocks hit a four-year low. Overnight, Asia followed Wall Street, led by Tokyo and Taiwan, with gains of around three per cent or more."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "The macro. American retail sales were flat in November, as expected. In Britain, inflation held at three point six per cent, a tenth below forecasts."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "The dollar is holding at a twenty-one-month high, according to Reuters. The euro-dollar stays around one point zero seven."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "rendez-vous",
+    "ton": "pose",
+    "texte": "Today's big moment: two central banks. The Bank of England first: the market expects a quarter-point hike, to four point two five per cent, but some economists call it a very close call. Then the ECB: a hike to two point seven five per cent is widely expected. The real story will be Christine Lagarde's tone. A firm message usually supports the euro; a cautious one can weigh on it."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "biais",
+    "ton": "net",
+    "texte": "Today's Bias is arriving in the terminal, with its three markets open to everyone. The full forty readings are waiting for members."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "resultats",
+    "ton": "net",
+    "texte": "Our results from yesterday. Every finished call, winner or loser, is on the public Our results page, dated and measured in R. Past performance is no guarantee of future results."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "mise-en-garde",
+    "ton": "pose",
+    "texte": "Word of caution. Two central banks in one day means two moments when prices jump and spreads widen. A stop can then be filled further away than planned. So, should we worry? No: we prepare. A smaller position before the announcement, or a little patience."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "mot",
+    "ton": "complice",
+    "texte": "Floor talk: hawks and doves. The hawk wants higher rates to fight inflation. The dove prefers to keep them low to support growth. Today, the whole floor is bird-watching. And central bankers have a gift: saying maybe for forty minutes."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "terminal",
+    "ton": "chaleureux",
+    "texte": "The terminal this morning: the Stock Radar. Its stock market section is open to everyone: yesterday's biggest gainers and losers, and the reason behind each one. Enough to understand the market in two minutes, coffee included."
+   },
+   {
+    "son": "fin",
+    "rubrique": "cloture",
+    "ton": "chaleureux",
+    "texte": "A headline is information. Not an order. The market will still be here tomorrow. So will your capital, if you protect it. This was Victor Castel. See you tomorrow morning, same time."
+   }
+  ],
+  "es": [
+   {
+    "son": "intro",
+    "rubrique": "ouverture",
+    "ton": "energique",
+    "texte": "Son las ocho, los mercados se despiertan. ¡Buenos días, sala de mercados! Les habla Víctor Castel y esto es MACROARSENAL Radio. Café cargado, pantallas encendidas: la vuelta al mundo en tres minutos."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "titres",
+    "ton": "net",
+    "texte": "Los titulares de este jueves. El BCE y el Banco de Inglaterra deciden sus tipos. El petróleo repunta tras ataques contra petroleros en el Golfo. Y Wall Street rebota con los chips."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "monde",
+    "ton": "pose",
+    "texte": "El mundo esta mañana. Cerca de Basora, en Irak, dos petroleros fueron alcanzados por drones, según responsables citados por Reuters; las tripulaciones fueron evacuadas. Irán afirma que cuatro petroleros arden en el estrecho de Ormuz, algo que Reuters no pudo verificar. Este tipo de noticia suele sostener el petróleo y los valores refugio. Esta mañana, el Brent sube cerca de un dos por ciento, a casi ochenta y ocho dólares el barril."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "Wall Street rebota: el S&P quinientos gana un uno coma dos por ciento. Los chips marcan el paso: Micron sube casi un ocho por ciento, tras un acuerdo de ocho mil quinientos millones de dólares con Apple."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "Europa, en cambio, retrocede: el CAC cuarenta pierde un uno coma cuatro por ciento, su quinta caída seguida. Esta noche, Asia siguió a Wall Street, con Tokio y Taiwán a la cabeza y subidas de cerca del tres por ciento o más."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "La macro. Las ventas minoristas estadounidenses de noviembre se mantienen estables, como se esperaba. En el Reino Unido, la inflación se queda en el tres coma seis por ciento, una décima menos de lo previsto."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "El dólar se mantiene en máximos de veintiún meses, según Reuters. El euro-dólar sigue cerca de uno coma cero siete."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "rendez-vous",
+    "ton": "pose",
+    "texte": "La cita del día: dos bancos centrales. Primero, el Banco de Inglaterra: el mercado espera una subida de un cuarto de punto, hasta el cuatro coma veinticinco por ciento, pero algunos economistas hablan de una decisión muy ajustada. Después, el BCE: se espera ampliamente una subida hasta el dos coma setenta y cinco por ciento. Lo importante será el tono de Christine Lagarde. Un mensaje firme suele sostener el euro; uno prudente puede hacerlo retroceder."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "biais",
+    "ton": "net",
+    "texte": "El Sesgo del día llega al terminal, con sus tres mercados abiertos a todos. Las cuarenta lecturas completas esperan a los miembros."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "resultats",
+    "ton": "net",
+    "texte": "Nuestros resultados de ayer. Cada análisis cerrado, ganador o perdedor, está en la página pública Nuestros resultados, con su fecha y medido en R. Las rentabilidades pasadas no garantizan rentabilidades futuras."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "mise-en-garde",
+    "ton": "pose",
+    "texte": "La advertencia. Dos bancos centrales en un día son dos momentos en los que los precios saltan y los diferenciales se amplían. Un stop puede ejecutarse entonces más lejos de lo previsto. ¿Hay que preocuparse? No: hay que prepararse. Una posición más pequeña antes del anuncio, o un poco de paciencia."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "mot",
+    "ton": "complice",
+    "texte": "Palabra de sala: halcones y palomas. El halcón quiere subir los tipos para combatir la inflación. La paloma prefiere mantenerlos bajos para apoyar el crecimiento. Hoy, toda la sala mira a los pájaros. Y los banqueros centrales tienen un don: decir quizás durante cuarenta minutos."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "terminal",
+    "ton": "chaleureux",
+    "texte": "El terminal esta mañana: el Radar de Acciones. Su sección El mundo de las acciones está abierta a todos: las mayores subidas y caídas del día anterior, y el porqué de cada una. Para entender el mercado en dos minutos, café incluido."
+   },
+   {
+    "son": "fin",
+    "rubrique": "cloture",
+    "ton": "chaleureux",
+    "texte": "Una noticia es información. No una orden. El mercado seguirá aquí mañana. Su capital también, si lo protegen. Les habló Víctor Castel. Hasta mañana, a la misma hora."
+   }
+  ]
+ }
+}
