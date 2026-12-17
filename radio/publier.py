@@ -158,14 +158,24 @@ def main():
         y, m, d = map(int, jour.split('-'))
         sortie = iso(datetime(y, m, d, 8, 0, tzinfo=ZoneInfo('Europe/Paris')))
 
-    sons = {}
+    sons, chapitres = {}, {}
     for l in LANGS:
         mp3 = os.path.join(dossier, f'{ID}-{l}.mp3')
         if os.path.exists(mp3):
             mn = os.path.join(dossier, f'{ID}-{l}-minutage.json')
-            sec = json.load(open(mn, encoding='utf-8'))['seconds'] if os.path.exists(mn) else None
+            mj = json.load(open(mn, encoding='utf-8')) if os.path.exists(mn) else {}
+            sec = mj.get('seconds')
             data = open(mp3, 'rb').read()
             sons[l] = (data, sec, hashlib.sha1(data).hexdigest()[:10])
+            # Rubriques (Kévin, 17/12/2026 : le curseur de la radio permet d'aller directement à une rubrique) : début de chaque
+            # rubrique, en secondes, d'après le minutage du mixage ; la première part de 0 (l'indicatif).
+            ch = []
+            for b in mj.get('blocs') or []:
+                r = b.get('rubrique')
+                if r and (not ch or ch[-1]['r'] != r):
+                    ch.append({'r': r, 't': 0 if not ch else round(float(b.get('start') or 0), 1)})
+            if len(ch) > 1:
+                chapitres[l] = ch
     if not sons:
         raise Refus(f'aucun son dans {dossier} (attendu : {ID}-fr.mp3, {ID}-en.mp3 ou {ID}-es.mp3)')
     manque = [l for l in sons if not (S.get('titre') or {}).get(l) or not (S.get('resume') or {}).get(l)]
@@ -184,6 +194,8 @@ def main():
         'audio': {}, 'duration': {l: round(sec) for l, (_, sec, _) in sons.items()},
         'hash': hashlib.sha1('|'.join(h for _, _, h in sons.values()).encode()).hexdigest()[:10],
     }
+    if chapitres:
+        fiche['chapters'] = chapitres
     if abonnes:
         fiche['access'] = 'subs'
         fiche['format'] = S['format']
