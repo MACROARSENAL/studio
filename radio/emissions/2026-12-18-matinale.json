@@ -1,0 +1,299 @@
+{
+ "id": "2026-12-18-matinale",
+ "_": "Matinale v2 du vendredi 18 décembre 2026, préparée le 18/12 vers 6 h 30 (Paris). Matière : brief du 18/12 (publié vers 6 h 44 : BoJ 1,5 % à 7 contre 2, Micron prévisions sous les attentes, contrats à terme en repli, Brent vers 89 $, échéance trimestrielle des options d'environ 7 600 Md$ selon Citigroup, ventes au détail UK) ; Biais du 18/12 non publié au moment de l'écriture : évoqué sans citer de marché ; Radar du 18/12 (point « Le monde des actions ce matin » : Wall Street du 17/12, S&P 500 +3,19 %, Nasdaq +4,14 %, Nvidia environ +12 % ; Micron environ −7 % hors séance malgré un trimestre record, prévision en ralentissement) ; calendrier publié du 17-18/12 (BCE dépôt 2,75 % ; BoE 4 % contre 4,25 % attendu ; IPC Japon 2,5 % contre 2,6 % attendu ; ventes au détail UK nov. consensus −0,3 % après +0,7 % ; ventes au détail Canada ; Michigan final). Dépêches : Reuters (Helen Clark, 18/12) : au moins huit pétroliers frappés par l'Iran le 17/12 selon des sources de sécurité maritime, record en un jour depuis le début de la guerre en février, deux équipages évacués près de Bassora, Brent 89,49 $ (brief : vers 89 $), plus de 5 % sur la semaine ; Reuters (Ankur Banerjee, 18/12) : BoJ +25 pb à 1,5 %, plus haut depuis 31 ans, yen 161,17, Nikkei +1,2 %, Micron −7 % hors séance ; AP (Yuri Kageyama, 18/12) : S&P +3,2 %, Nasdaq +4,1 %, Nvidia +11,9 %, Nikkei +1,2 % ; Alliance News (17/12) : BoE 5 voix contre 4 pour le maintien. Mise en garde : échéance trimestrielle des options et contrats à terme (troisième vendredi de décembre). Souvenir (vendredi) : 5 août 2024, Nikkei −12,4 % (pire séance depuis 1987), +10,2 % le 6 août, après la hausse de la BoJ du 31 juillet 2024. Rectificatif de la matinale du 17/12 (« trois marchés offerts », Radar « ouvert à tous »). Nos résultats d'hier : pages publiques /fr/resultats et /fr/soir inaccessibles depuis la session de préparation (réseau) : aucun résultat cité. Terminal : page Nos résultats, puis offres (vendredi). Rien de la Conviction, aucun niveau, aucun pourcentage de confiance. Aucune heure dite, sauf les signatures.",
+ "date": "2026-12-18",
+ "site": {
+  "genre": "matinale",
+  "titre": {
+   "fr": "La Banque du Japon monte, le pétrole aussi",
+   "en": "The Bank of Japan hikes, and so does oil",
+   "es": "Sube el Banco de Japón, y también el petróleo"
+  },
+  "resume": {
+   "fr": "La Banque du Japon relève ses taux au plus haut depuis trente et un ans, le pétrole file vers une semaine de hausse après des attaques contre des pétroliers, et Wall Street signe l'une de ses meilleures séances de l'année.",
+   "en": "The Bank of Japan lifts rates to a thirty-one-year high, oil heads for a weekly gain after attacks on tankers, and Wall Street posts one of its best sessions of the year.",
+   "es": "El Banco de Japón sube los tipos a su máximo en treinta y un años, el petróleo va camino de una semana alcista tras ataques contra petroleros y Wall Street firma una de sus mejores sesiones del año."
+  }
+ },
+ "voix": {
+  "fr": "victor-fr",
+  "en": "victor-en",
+  "es": "victor-es"
+ },
+ "parties": 5,
+ "prononciation": {
+  "fr": {
+   "S&P": "S et P",
+   "Micron": "Maïcronne",
+   "Nvidia": "Ènvidia",
+   "Nikkei": "Nikkeï"
+  },
+  "en": {
+   "Nikkei": "Nikkay"
+  },
+  "es": {
+   "S&P": "ese y pe",
+   "Micron": "Máicron",
+   "Nasdaq": "Násdak",
+   "Nvidia": "Envidia",
+   "Nikkei": "Nikéi"
+  }
+ },
+ "blocs": {
+  "fr": [
+   {
+    "son": "intro",
+    "rubrique": "ouverture",
+    "ton": "energique",
+    "texte": "Huit heures, les marchés se réveillent. Bonjour la salle ! Ici Victor Castel, et vous écoutez MACROARSENAL Radio. Café serré, écrans allumés : on fait le tour du monde en trois minutes."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "titres",
+    "ton": "net",
+    "texte": "Les titres de ce vendredi. La Banque du Japon relève ses taux. Le pétrole file vers une semaine de hausse. Et Wall Street signe l'une de ses meilleures séances de l'année. Un rectificatif, d'abord : hier, nous avons mal décrit ce que chaque pack voit. Au Radar, les comptes Découverte voient une action par semaine, avec sa fiche."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "monde",
+    "ton": "pose",
+    "texte": "Le monde ce matin. Selon des sources de sécurité maritime citées par Reuters, l'Iran a frappé hier au moins huit pétroliers au Moyen-Orient, un record en une journée depuis le début de la guerre, en février. D'habitude, ces nouvelles soutiennent le pétrole : le Brent se tient vers quatre-vingt-neuf dollars, en route pour plus de cinq pour cent de hausse sur la semaine."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "Wall Street s'est envolée hier : le S&P cinq cents gagne trois virgule deux pour cent, le Nasdaq plus de quatre, avec Nvidia en tête. Après la clôture, Micron recule d'environ sept pour cent, malgré un trimestre record."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "La BCE a relevé son taux de dépôt à deux virgule soixante-quinze pour cent, comme prévu. Surprise à Londres : la Banque d'Angleterre reste à quatre pour cent, à cinq voix contre quatre. Comme quoi, en salle, la seule certitude, c'est le café."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "Cette nuit, l'inflation japonaise ressort à deux virgule cinq pour cent, un dixième sous l'attendu. Puis la Banque du Japon monte son taux à un virgule cinq pour cent, au plus haut depuis trente et un ans. Le yen bouge peu."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "rendez-vous",
+    "ton": "pose",
+    "texte": "Le rendez-vous du jour : les ventes au détail britanniques. Le marché attend un repli de zéro virgule trois pour cent, après un bond de zéro virgule sept. Un chiffre plus faible que prévu pèse habituellement sur la livre ; un chiffre solide la soutient."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "biais",
+    "ton": "net",
+    "texte": "Le Biais du jour arrive dans le terminal. Le sens des quarante marchés est visible par tous ; l'analyse complète, cinq marchés au choix avec Fondateur, les quarante avec Arsenal."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "resultats",
+    "ton": "net",
+    "texte": "Nos résultats d'hier. Ce matin, nous n'avons pas pu relire la page « Nos résultats » à temps : aucun chiffre cité, plutôt qu'un chiffre approximatif. Les performances passées ne préjugent pas des performances futures."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "mise-en-garde",
+    "ton": "pose",
+    "texte": "La mise en garde. Ce vendredi, options et contrats à terme arrivent à échéance : les quatre sorcières, dit la salle. Les prix peuvent faire des écarts brusques. Alors, on s'inquiète ? Non : on se prépare. Une taille raisonnable, et un stop posé avant d'entrer."
+   },
+   {
+    "son": "souvenir",
+    "rubrique": "souvenir",
+    "ton": "complice",
+    "texte": "Souvenir de salle. Cinq août deux mille vingt-quatre, juste après une hausse de taux de la Banque du Japon. Beaucoup avaient emprunté du yen bon marché pour placer l'argent ailleurs. Le yen remonte, tout le monde rembourse en même temps : le Nikkei perd douze virgule quatre pour cent, sa pire séance depuis mille neuf cent quatre-vingt-sept."
+   },
+   {
+    "rubrique": "souvenir",
+    "ton": "pose",
+    "texte": "La leçon : le levier transforme une vague en tempête. Ce matin, un œil sur le yen."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "terminal",
+    "ton": "chaleureux",
+    "texte": "Le terminal ce matin : la page « Nos résultats », où chaque avis terminé reste daté. Et puisque c'est vendredi : sept jours d'essai gratuit ; ensuite, Découverte reste gratuit, Fondateur coûte vingt-neuf euros par mois, Arsenal trente-neuf."
+   },
+   {
+    "son": "fin",
+    "rubrique": "cloture",
+    "ton": "chaleureux",
+    "texte": "Ce qu'on retient de la semaine : les banques centrales durcissent le ton, et le pétrole retrouve sa prime de risque. Le marché sera encore là demain. Votre capital aussi, si vous le protégez. C'était Victor Castel. À demain matin, même heure."
+   }
+  ],
+  "en": [
+   {
+    "son": "intro",
+    "rubrique": "ouverture",
+    "ton": "energique",
+    "texte": "Eight o'clock, and the markets are waking up. Good morning, trading floor! This is Victor Castel, and you're listening to MACROARSENAL Radio. Strong coffee, screens on: three minutes around the world."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "titres",
+    "ton": "net",
+    "texte": "Friday's headlines. The Bank of Japan raises rates. Oil heads for a weekly gain. And Wall Street posts one of its best sessions of the year. First, a correction: yesterday we described what each plan sees incorrectly. On the Radar, Discovery accounts see one stock a week, with its profile."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "monde",
+    "ton": "pose",
+    "texte": "The world this morning. According to maritime security sources quoted by Reuters, Iran struck at least eight oil tankers across the Middle East yesterday, the most in a single day since the war began in February. News like this usually supports oil: Brent is holding near eighty-nine dollars, on track for a weekly gain of more than five per cent."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "Wall Street took off yesterday: the S and P five hundred gained three point two per cent, the Nasdaq more than four, with Nvidia in the lead. After the close, Micron fell about seven per cent, despite a record quarter."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "The ECB raised its deposit rate to two point seven five per cent, as expected. A surprise in London: the Bank of England held at four per cent, on a five to four vote. Proof that on a trading floor, the only certainty is the coffee."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "Overnight, Japanese inflation came in at two point five per cent, a tenth below forecasts. Then the Bank of Japan lifted its rate to one point five per cent, a thirty-one-year high. The yen barely moved."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "rendez-vous",
+    "ton": "pose",
+    "texte": "Today's big moment: British retail sales. Markets expect a drop of zero point three per cent, after a jump of zero point seven. A weaker figure than expected usually weighs on the pound; a solid one supports it."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "biais",
+    "ton": "net",
+    "texte": "Today's Bias is on its way to the terminal. The direction of all forty markets is visible to everyone; the full analysis covers five markets of your choice with Founder, all forty with Arsenal."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "resultats",
+    "ton": "net",
+    "texte": "Our results from yesterday. This morning we could not check the Results page in time: no figures quoted, rather than rough ones. Past performance is no guarantee of future results."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "mise-en-garde",
+    "ton": "pose",
+    "texte": "Word of caution. This Friday, options and futures expire: triple witching, as the floor calls it. Prices can lurch without warning. So, should we worry? No: we prepare. A sensible size, and a stop set before you enter."
+   },
+   {
+    "son": "souvenir",
+    "rubrique": "souvenir",
+    "ton": "complice",
+    "texte": "From the floor. August the fifth, twenty twenty-four, just after a Bank of Japan rate hike. Many had borrowed cheap yen to invest elsewhere. The yen climbs, everyone pays back at once: the Nikkei loses twelve point four per cent, its worst day since nineteen eighty-seven."
+   },
+   {
+    "rubrique": "souvenir",
+    "ton": "pose",
+    "texte": "The lesson: leverage turns a wave into a storm. This morning, keep an eye on the yen."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "terminal",
+    "ton": "chaleureux",
+    "texte": "The terminal this morning: the Results page, where every closed call stays dated, losses included. And since it's Friday: a seven-day free trial; after that, Discovery stays free, Founder is twenty-nine euros a month, Arsenal thirty-nine."
+   },
+   {
+    "son": "fin",
+    "rubrique": "cloture",
+    "ton": "chaleureux",
+    "texte": "What we take from the week: central banks are getting tougher, and oil has found its risk premium again. The market will still be here tomorrow. So will your capital, if you protect it. This was Victor Castel. See you tomorrow morning, same time."
+   }
+  ],
+  "es": [
+   {
+    "son": "intro",
+    "rubrique": "ouverture",
+    "ton": "energique",
+    "texte": "Son las ocho, los mercados se despiertan. ¡Buenos días, sala de mercados! Les habla Víctor Castel y esto es MACROARSENAL Radio. Café cargado, pantallas encendidas: la vuelta al mundo en tres minutos."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "titres",
+    "ton": "net",
+    "texte": "Los titulares de este viernes. El Banco de Japón sube sus tipos. El petróleo va camino de una semana alcista. Y Wall Street firma una de sus mejores sesiones del año. Primero, una rectificación: ayer describimos mal lo que ve cada plan. En el Radar, las cuentas Descubrimiento ven una acción por semana, con su ficha."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "monde",
+    "ton": "pose",
+    "texte": "El mundo esta mañana. Según fuentes de seguridad marítima citadas por Reuters, Irán atacó ayer al menos ocho petroleros en Oriente Medio, un récord en un solo día desde el inicio de la guerra, en febrero. Por lo general, estas noticias sostienen el petróleo: el Brent se mantiene cerca de ochenta y nueve dólares, camino de subir más de un cinco por ciento en la semana."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "Wall Street despegó ayer: el S&P quinientos sube un tres coma dos por ciento y el Nasdaq más de un cuatro, con Nvidia en cabeza. Tras el cierre, Micron cae cerca de un siete por ciento, pese a un trimestre récord."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "El BCE subió su tipo de depósito al dos coma setenta y cinco por ciento, como se esperaba. Sorpresa en Londres: el Banco de Inglaterra lo deja en el cuatro por ciento, por cinco votos contra cuatro. En la sala, la única certeza es el café."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "Esta noche, la inflación japonesa se sitúa en el dos coma cinco por ciento, una décima por debajo de lo previsto. Después, el Banco de Japón sube su tipo al uno coma cinco por ciento, máximo en treinta y un años. El yen apenas se mueve."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "rendez-vous",
+    "ton": "pose",
+    "texte": "La cita del día: las ventas minoristas británicas. El mercado espera una caída del cero coma tres por ciento, tras un salto del cero coma siete. Un dato más débil de lo previsto suele pesar sobre la libra; un dato sólido la sostiene."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "biais",
+    "ton": "net",
+    "texte": "El Sesgo del día llega al terminal. La dirección de los cuarenta mercados es visible para todos; el análisis completo, cinco mercados a elegir con Fundador, los cuarenta con Arsenal."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "resultats",
+    "ton": "net",
+    "texte": "Nuestros resultados de ayer. Esta mañana no hemos podido revisar a tiempo la página de Resultados: ninguna cifra citada, mejor que una cifra aproximada. Las rentabilidades pasadas no garantizan rentabilidades futuras."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "mise-en-garde",
+    "ton": "pose",
+    "texte": "La advertencia. Este viernes vencen opciones y futuros: el día de las cuatro brujas, como dicen en la sala. Los precios pueden dar saltos bruscos. ¿Nos preocupamos? No: nos preparamos. Un tamaño razonable, y un stop fijado antes de entrar."
+   },
+   {
+    "son": "souvenir",
+    "rubrique": "souvenir",
+    "ton": "complice",
+    "texte": "Recuerdo de la sala. Cinco de agosto de dos mil veinticuatro, justo después de una subida de tipos del Banco de Japón. Muchos se habían endeudado en yenes baratos para invertir en otra parte. El yen sube, todos devuelven a la vez: el Nikkei se hunde un doce coma cuatro por ciento, su peor sesión desde mil novecientos ochenta y siete."
+   },
+   {
+    "rubrique": "souvenir",
+    "ton": "pose",
+    "texte": "La lección: el apalancamiento convierte una ola en tormenta. Esta mañana, un ojo en el yen."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "terminal",
+    "ton": "chaleureux",
+    "texte": "El terminal esta mañana: la página de Resultados, donde cada análisis cerrado queda con su fecha. Y como es viernes: siete días de prueba gratuita; después, Descubrimiento sigue siendo gratuito, Fundador cuesta veintinueve euros al mes y Arsenal treinta y nueve."
+   },
+   {
+    "son": "fin",
+    "rubrique": "cloture",
+    "ton": "chaleureux",
+    "texte": "Lo que nos queda de la semana: los bancos centrales endurecen el tono y el petróleo recupera su prima de riesgo. El mercado seguirá aquí mañana. Su capital también, si lo protegen. Les habló Víctor Castel. Hasta mañana, a la misma hora."
+   }
+  ]
+ }
+}
