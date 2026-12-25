@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-25-matinale",
+ "langue": "fr",
+ "seconds": 209.92,
+ "lufs": -16.1,
+ "peak_dbtp": -1.0,
+ "blocs": [
+  {
+   "bloc": 0,
+   "rubrique": "ouverture",
+   "start": 3.65,
+   "end": 15.25
+  },
+  {
+   "bloc": 1,
+   "rubrique": "titres",
+   "start": 16.68,
+   "end": 26.75
+  },
+  {
+   "bloc": 2,
+   "rubrique": "monde",
+   "start": 28.18,
+   "end": 50.42
+  },
+  {
+   "bloc": 3,
+   "rubrique": "ecrans",
+   "start": 51.32,
+   "end": 63.48
+  },
+  {
+   "bloc": 4,
+   "rubrique": "ecrans",
+   "start": 64.38,
+   "end": 75.02
+  },
+  {
+   "bloc": 5,
+   "rubrique": "ecrans",
+   "start": 75.92,
+   "end": 83.84
+  },
+  {
+   "bloc": 6,
+   "rubrique": "rendez-vous",
+   "start": 85.27,
+   "end": 102.05
+  },
+  {
+   "bloc": 7,
+   "rubrique": "biais",
+   "start": 103.48,
+   "end": 116.04
+  },
+  {
+   "bloc": 8,
+   "rubrique": "resultats",
+   "start": 117.47,
+   "end": 128.99
+  },
+  {
+   "bloc": 9,
+   "rubrique": "mise-en-garde",
+   "start": 130.42,
+   "end": 147.44
+  },
+  {
+   "bloc": 10,
+   "rubrique": "souvenir",
+   "start": 149.44,
+   "end": 166.05
+  },
+  {
+   "bloc": 11,
+   "rubrique": "souvenir",
+   "start": 166.6,
+   "end": 171.8
+  },
+  {
+   "bloc": 12,
+   "rubrique": "terminal",
+   "start": 173.23,
+   "end": 187.74
+  },
+  {
+   "bloc": 13,
+   "rubrique": "cloture",
+   "start": 188.29,
+   "end": 202.07
+  }
+ ]
+}
