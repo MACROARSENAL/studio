@@ -1,0 +1,296 @@
+{
+ "id": "2026-12-25-matinale",
+ "_": "Matinale v2 du vendredi 25 décembre 2026 (Noël), préparée le 25/12 vers 6 h 30 (Paris). Matière : brief du 25/12 (publié 5 h 59 : marchés fermés ; Wall Street du 24/12 séance écourtée, S&P 500 +0,71 %, Dow 50 539,15, deuxième semaine de hausse ; inflation de Tokyo hors produits frais 3,1 % contre 3,2 % attendu, plus haut depuis environ un an et demi ; Nikkei en léger repli ; bitcoin vers 49 500 $, +5 % sur 24 h ; échéance d'options bitcoin Deribit ; aucune statistique au calendrier ; Wall Street rouvre lundi 28/12). Géopolitique : AP (clickondetroit, 24/12) : Trump dit qu'il signera le texte sur les puces ; Pékin promet des « contre-mesures résolues » (brief) ; Al Jazeera (25/12) et brief : deux nouveaux pétroliers en feu selon l'armée iranienne, Bessent rejette ; autorités indiennes : 3 marins blessés, 2 disparus près de Shinas (Oman). Biais du 25/12 non publié au moment de l'écriture : évoqué sans citer de marché. Radar : liste remise à zéro le 24/12, aucune action citée. Calendrier : aucun événement le 25/12. Nos résultats d'hier : pages publiques /fr/resultats et /fr/soir inaccessibles depuis la session de préparation (réseau) : aucun résultat cité. Souvenir (vendredi) : 24/12/2018, Dow −653 points (−2,9 %), pire veille de Noël ; 26/12/2018, +1 086 points, première hausse de plus de 1 000 points. Terminal : calculateur Arsenal, puis offres (vendredi). Rien de la Conviction, aucun niveau, aucun pourcentage de confiance. Aucune heure dite, sauf les signatures.",
+ "date": "2026-12-25",
+ "site": {
+  "genre": "matinale",
+  "titre": {
+   "fr": "Noël sous tension : puces, Ormuz et Tokyo",
+   "en": "A tense Christmas: chips, Hormuz and Tokyo",
+   "es": "Navidad en tensión: chips, Ormuz y Tokio"
+  },
+  "resume": {
+   "fr": "Pékin promet des contre-mesures au texte américain sur les puces, le détroit d'Ormuz reste sous tension et l'inflation de Tokyo repasse les trois pour cent, un jour de Noël où presque tous les marchés sont fermés.",
+   "en": "Beijing promises countermeasures to the US chip bill, the Strait of Hormuz stays tense and Tokyo inflation climbs back above three percent, on a Christmas Day when almost every market is closed.",
+   "es": "Pekín promete contramedidas a la ley estadounidense sobre los chips, el estrecho de Ormuz sigue en tensión y la inflación de Tokio vuelve a superar el tres por ciento, en un día de Navidad con casi todos los mercados cerrados."
+  }
+ },
+ "voix": {
+  "fr": "victor-fr",
+  "en": "victor-en",
+  "es": "victor-es"
+ },
+ "parties": 5,
+ "prononciation": {
+  "fr": {
+   "S&P": "S et P",
+   "Nikkei": "Nikkeï",
+   "Ormuz": "Ormouz"
+  },
+  "en": {
+   "Nikkei": "Nikkay",
+   "Hormuz": "Hor-mooz"
+  },
+  "es": {
+   "S&P": "ese y pe",
+   "Nikkei": "Nikéi"
+  }
+ },
+ "blocs": {
+  "fr": [
+   {
+    "son": "intro",
+    "rubrique": "ouverture",
+    "ton": "energique",
+    "texte": "Huit heures, les marchés se réveillent. Bonjour la salle ! Ici Victor Castel, et vous écoutez MACROARSENAL Radio. Café serré, écrans allumés : on fait le tour du monde en trois minutes."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "titres",
+    "ton": "net",
+    "texte": "Les titres de ce vendredi de Noël. Le texte américain sur les puces fâche Pékin. Le détroit d'Ormuz reste sous tension. Et l'inflation de Tokyo repasse les trois pour cent."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "monde",
+    "ton": "pose",
+    "texte": "Le monde ce matin. Dans le Golfe, l'armée iranienne affirme que deux nouveaux pétroliers ont pris feu près du détroit d'Ormuz ; Washington dément, et la cause reste disputée. Côté Chine, Donald Trump a dit, selon l'agence AP, qu'il signerait le texte qui limite l'accès de Pékin aux puces avancées ; Pékin promet des contre-mesures. D'habitude, ces tensions soutiennent le pétrole et pèsent sur les valeurs de puces."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "Wall Street a fini la veille de Noël en hausse, dans une séance écourtée : plus zéro virgule sept pour cent pour le S&P cinq cents, et le Dow Jones au-dessus de cinquante mille cinq cents points. Deuxième semaine de hausse d'affilée."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "Cette nuit, à Tokyo, l'inflation hors produits frais ressort à trois virgule un pour cent, un dixième sous l'attendu, mais au plus haut depuis environ un an et demi. Le Nikkei cède un peu."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "Le bitcoin, lui, ne connaît pas les jours fériés : il s'approche des cinquante mille dollars, en hausse d'environ cinq pour cent en une journée."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "rendez-vous",
+    "ton": "pose",
+    "texte": "Le rendez-vous du jour : il n'y en a presque pas. Wall Street et l'Europe sont fermées, aucune statistique au calendrier. Le vrai rendez-vous : la réponse de Pékin. Des contre-mesures concrètes pèseraient habituellement sur les valeurs de puces à la réouverture ; de simples déclarations ramèneraient l'attention vers les taux américains et le pétrole."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "biais",
+    "ton": "net",
+    "texte": "Le Biais du jour. Marchés à l'arrêt : aucun marché cité ce matin. Le sens des quarante marchés est visible par tous dans le terminal ; l'analyse complète, cinq marchés au choix avec Fondateur, les quarante avec Arsenal."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "resultats",
+    "ton": "net",
+    "texte": "Nos résultats d'hier. Ce matin, nous n'avons pas pu relire la page « Nos résultats » à temps : aucun chiffre cité, plutôt qu'un chiffre approximatif. Les performances passées ne préjugent pas des performances futures."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "mise-en-garde",
+    "ton": "pose",
+    "texte": "La mise en garde. Un jour férié, ce qui cote encore, les devises et les cryptos, est très peu fourni. Les prix sautent plus facilement et les écarts s'élargissent. Et ce matin, une grosse échéance d'options tombe sur le bitcoin. Une petite taille, un stop posé avant d'entrer : le père Noël ne le posera pas à votre place."
+   },
+   {
+    "son": "souvenir",
+    "rubrique": "souvenir",
+    "ton": "complice",
+    "texte": "Souvenir de salle. Le vingt-quatre décembre deux mille dix-huit, veille de Noël, séance écourtée à New York. Le Dow Jones perd six cent cinquante-trois points, près de trois pour cent : la pire veille de Noël de son histoire. Deux jours plus tard, il reprend plus de mille points en une séance, une première."
+   },
+   {
+    "rubrique": "souvenir",
+    "ton": "pose",
+    "texte": "La leçon : un marché endormi peut être le plus nerveux. Peu de monde, de grands écarts."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "terminal",
+    "ton": "chaleureux",
+    "texte": "Le terminal ce matin : le calculateur Arsenal, qui calcule la taille de votre position à partir de votre risque et de votre stop. Et puisque c'est vendredi : sept jours d'essai gratuit ; ensuite, Découverte reste gratuit, Fondateur coûte vingt-neuf euros par mois, Arsenal trente-neuf."
+   },
+   {
+    "son": "fin",
+    "rubrique": "cloture",
+    "ton": "chaleureux",
+    "texte": "Ce qu'on retient de la semaine : deux semaines de hausse à Wall Street, et le Golfe sous surveillance. Joyeux Noël à toute la salle. Le marché sera encore là demain. Votre capital aussi, si vous le protégez. C'était Victor Castel. À demain matin, même heure."
+   }
+  ],
+  "en": [
+   {
+    "son": "intro",
+    "rubrique": "ouverture",
+    "ton": "energique",
+    "texte": "Eight o'clock, and the markets are waking up. Good morning, trading floor! This is Victor Castel, and you're listening to MACROARSENAL Radio. Strong coffee, screens on: three minutes around the world."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "titres",
+    "ton": "net",
+    "texte": "The headlines this Christmas Friday. America's chip bill angers Beijing. The Strait of Hormuz stays tense. And Tokyo inflation climbs back above three percent."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "monde",
+    "ton": "pose",
+    "texte": "The world this morning. In the Gulf, Iran's military says two more tankers caught fire near the Strait of Hormuz; Washington rejects those claims, and the cause of the incidents remains disputed. On China, Donald Trump said, according to the Associated Press, that he would sign the bill limiting Beijing's access to advanced chips; Beijing promises countermeasures. Usually, tensions like these support oil and weigh on chip stocks."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "Wall Street ended Christmas Eve higher in a shortened session: the S&P five hundred up seven tenths of a percent, and the Dow Jones above fifty thousand five hundred points. A second straight week of gains."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "Overnight in Tokyo, inflation excluding fresh food came in at three point one percent, a tenth below forecasts, but at its highest in about a year and a half. The Nikkei slipped slightly in very quiet trading."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "Bitcoin, meanwhile, doesn't do holidays: it's closing in on fifty thousand dollars, up about five percent in a day."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "rendez-vous",
+    "ton": "pose",
+    "texte": "Today's big moment: there almost isn't one. Wall Street and Europe are closed, and there's no data on the calendar. The real event is Beijing's answer. Concrete countermeasures would usually weigh on chip stocks when markets reopen; words alone would turn attention back to US yields and oil. Wall Street reopens on Monday."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "biais",
+    "ton": "net",
+    "texte": "Today's Bias. With markets at a standstill, I won't single out any market this morning. The direction of all forty markets is open to everyone in the terminal; the full analysis covers five markets of your choice with Founder, all forty with Arsenal."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "resultats",
+    "ton": "net",
+    "texte": "Our results from yesterday. This morning we couldn't check the Our Results page in time, so no figures, rather than approximate ones. Past performance is no guarantee of future results."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "mise-en-garde",
+    "ton": "pose",
+    "texte": "Word of caution. On a holiday, what still trades, currencies and crypto, is very thin. Fewer buyers, fewer sellers: prices jump more easily and spreads widen. This morning, on top of that, a big batch of bitcoin options expires. Trade smaller, and set your stop before you enter: Santa won't set it for you."
+   },
+   {
+    "son": "souvenir",
+    "rubrique": "souvenir",
+    "ton": "complice",
+    "texte": "From the floor. December the twenty-fourth, twenty eighteen: Christmas Eve, a shortened session in New York. The Dow Jones loses six hundred and fifty-three points, nearly three percent, its worst Christmas Eve ever. Two days later, it gains more than a thousand points in a single session, a first."
+   },
+   {
+    "rubrique": "souvenir",
+    "ton": "pose",
+    "texte": "The lesson: a market that looks asleep can be the most nervous one. Few players, big swings."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "terminal",
+    "ton": "chaleureux",
+    "texte": "The terminal this morning: the Arsenal calculator, which works out your position size from your risk and your stop. And since it's Friday: a seven-day free trial; after that, Discovery stays free, Founder costs twenty-nine euros a month, Arsenal thirty-nine."
+   },
+   {
+    "son": "fin",
+    "rubrique": "cloture",
+    "ton": "chaleureux",
+    "texte": "What we take from this week: Wall Street strings together two weeks of gains, and the Gulf remains the big thing to watch. Merry Christmas to the whole floor. The market will still be here tomorrow. So will your capital, if you protect it. This was Victor Castel. See you tomorrow morning, same time."
+   }
+  ],
+  "es": [
+   {
+    "son": "intro",
+    "rubrique": "ouverture",
+    "ton": "energique",
+    "texte": "Son las ocho, los mercados se despiertan. ¡Buenos días, sala de mercados! Les habla Víctor Castel y esto es MACROARSENAL Radio. Café cargado, pantallas encendidas: la vuelta al mundo en tres minutos."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "titres",
+    "ton": "net",
+    "texte": "Los titulares de este viernes de Navidad. La ley estadounidense sobre los chips enfada a Pekín. El estrecho de Ormuz sigue en tensión. Y la inflación de Tokio vuelve a superar el tres por ciento."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "monde",
+    "ton": "pose",
+    "texte": "El mundo esta mañana. En el Golfo, el ejército iraní afirma que otros dos petroleros se incendiaron cerca del estrecho de Ormuz; Washington lo desmiente, y la causa sigue en disputa. Sobre China, Donald Trump dijo, según la agencia AP, que firmará la ley que limita el acceso de Pekín a los chips avanzados; Pekín promete contramedidas. Normalmente, estas tensiones sostienen el petróleo y pesan sobre los valores de chips."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "Wall Street cerró la víspera de Navidad al alza, en sesión reducida: el S&P quinientos sube siete décimas, y el Dow Jones supera los cincuenta mil quinientos puntos. Segunda semana seguida de subidas."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "En Tokio, la inflación sin alimentos frescos se sitúa en el tres coma uno por ciento, una décima por debajo de lo esperado, pero en máximos de un año y medio. El Nikkei cede algo."
+   },
+   {
+    "son": "carillon",
+    "rubrique": "ecrans",
+    "ton": "net",
+    "texte": "El bitcóin, en cambio, no conoce festivos: se acerca a los cincuenta mil dólares, tras subir cerca de un cinco por ciento en un día."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "rendez-vous",
+    "ton": "pose",
+    "texte": "La cita del día: casi no la hay. Wall Street y Europa están cerradas, y no hay datos en el calendario. La verdadera cita es la respuesta de Pekín. Unas contramedidas concretas pesarían normalmente sobre los valores de chips en la reapertura; simples declaraciones devolverían la atención a los tipos estadounidenses y al petróleo."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "biais",
+    "ton": "net",
+    "texte": "El Sesgo del día. Mercados parados: hoy no cito ningún mercado. La dirección de los cuarenta mercados es visible para todos; el análisis completo, cinco mercados a elegir con Fundador, los cuarenta con Arsenal."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "resultats",
+    "ton": "net",
+    "texte": "Nuestros resultados de ayer. Esta mañana no hemos podido revisar a tiempo la página Nuestros resultados: ninguna cifra, mejor que una cifra aproximada. Las rentabilidades pasadas no garantizan rentabilidades futuras."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "mise-en-garde",
+    "ton": "pose",
+    "texte": "La advertencia. En un día festivo, lo que sigue cotizando, las divisas y las criptomonedas, tiene muy poca liquidez. Los precios saltan con más facilidad y los diferenciales se amplían. Y esta mañana vence un gran paquete de opciones sobre el bitcóin. Una posición pequeña y un stop puesto antes de entrar: Papá Noel no lo pondrá por ustedes."
+   },
+   {
+    "son": "souvenir",
+    "rubrique": "souvenir",
+    "ton": "complice",
+    "texte": "Recuerdo de la sala. Veinticuatro de diciembre de dos mil dieciocho, Nochebuena, sesión reducida en Nueva York. El Dow Jones pierde seiscientos cincuenta y tres puntos, casi un tres por ciento: la peor Nochebuena de su historia. Dos días después, recupera más de mil puntos en una sola sesión, por primera vez."
+   },
+   {
+    "rubrique": "souvenir",
+    "ton": "pose",
+    "texte": "La lección: un mercado que parece dormido puede ser el más nervioso. Poca gente, grandes movimientos."
+   },
+   {
+    "son": "virgule",
+    "rubrique": "terminal",
+    "ton": "chaleureux",
+    "texte": "El terminal esta mañana: la calculadora Arsenal, que calcula el tamaño de su posición a partir de su riesgo y de su stop. Y como es viernes: siete días de prueba gratis; después, Descubrimiento sigue siendo gratuito, Fundador cuesta veintinueve euros al mes y Arsenal treinta y nueve."
+   },
+   {
+    "son": "fin",
+    "rubrique": "cloture",
+    "ton": "chaleureux",
+    "texte": "Lo que nos llevamos de la semana: dos semanas de subidas en Wall Street, y el Golfo como gran punto de vigilancia. Feliz Navidad a toda la sala. El mercado seguirá aquí mañana. Su capital también, si lo protegen. Les habló Víctor Castel. Hasta mañana, a la misma hora."
+   }
+  ]
+ }
+}
