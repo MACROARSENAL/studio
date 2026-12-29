@@ -1,5 +1,5 @@
 name: Victor, nouvelle voix
-# Lancement : git push -f origin HEAD:victor2-run. Résultat : branche victor3-ecoute.
+# Lancement : git push -f origin HEAD:victor2-run. Résultat : branche victor3-annonce.
 on:
   push:
     branches: [victor2-run]
@@ -13,18 +13,12 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { m: suite, v: recit, p: 1 }
-          - { m: suite, v: recit, p: 2 }
-          - { m: suite, v: lecon, p: 1 }
-          - { m: suite, v: lecon, p: 2 }
-          - { m: fin, v: recit, p: 1 }
-          - { m: fin, v: lecon, p: 1 }
-          - { m: native, v: en, p: 1 }
-          - { m: native, v: en, p: 2 }
-          - { m: native, v: en, p: 3 }
-          - { m: native, v: es, p: 1 }
-          - { m: native, v: es, p: 2 }
-          - { m: native, v: es, p: 3 }
+          - { m: annonce, v: recit, p: 1 }
+          - { m: annonce, v: recit, p: 2 }
+          - { m: annonce, v: recit, p: 3 }
+          - { m: annonce, v: lecon, p: 1 }
+          - { m: annonce, v: lecon, p: 2 }
+          - { m: annonce, v: lecon, p: 3 }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -53,7 +47,7 @@ jobs:
       - uses: actions/download-artifact@v4
         with: { path: /tmp/all, merge-multiple: true }
       - run: |
-          cd /tmp/all && ls -la && git init -q -b victor3-ecoute
+          cd /tmp/all && ls -la && git init -q -b victor3-annonce
           git config user.name "studio-bot"; git config user.email "studio-bot@users.noreply.github.com"
           git add . && git commit -qm "Victor, nouvelle voix : essais ${GITHUB_SHA::7}"
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" victor3-ecoute
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" victor3-annonce

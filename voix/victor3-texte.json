@@ -3,11 +3,31 @@
   "recit": "Quinze janvier deux mille quinze. Je suis au micro, tranquille, j'ai même pas fini mon café. Et là, une dépêche tombe. Une ligne : la Banque nationale suisse laisse tomber son plancher.",
   "lecon": "Il avait pas mis de stop. Voilà. Tout son compte. Et ce jour-là, moi, j'ai compris un truc tout bête : c'est pas la nouvelle qui vous fait mal. C'est de pas avoir de plan."
  },
- "fr": ["Bonjour la salle, c'est Victor. Alors… entre Noël et le jour de l'An, vous savez comment c'est : la moitié des bureaux sont vides, et le marché, lui, il fait un peu ce qu'il veut.", "Moi, j'aime pas trop ça. Un ordre un peu gros, et hop, ça bouge pour rien. Donc aujourd'hui, on fait simple.", "On regarde d'abord le dollar. Tant qu'il est calme, bon, on respire. S'il se réveille, l'or, lui, il va le sentir passer, dans un sens ou dans l'autre.", "Ah, et jeudi, y a les inscriptions au chômage américaines. Un trente et un décembre, oui, je sais. Ils ont le sens de la fête.", "Allez. Un café, vos niveaux, et surtout… votre plan. Prenez soin de vous, la salle. À demain."],
- "en": ["Morning, everyone. So… I'm going to tell you a story today. January the fifteenth, twenty fifteen. I'm at the microphone, nice and quiet, I haven't even finished my coffee. And then a headline drops. One line: the Swiss National Bank is scrapping its floor.", "I read it out. And… nobody says a word. Within minutes, the franc's up nearly thirty percent. Thirty! Can you imagine? There was this lad on the floor. Brilliant, he was, really. Hadn't put a stop in. And that was it. His whole account.", "And that day, I understood something ever so simple: it's not the news that hurts you. It's not having a plan. Right. Let's see what's waiting for us."],
- "es": ["Buenos días a todos. Bueno… hoy les voy a contar una cosa. Quince de enero de dos mil quince. Estoy al micrófono, tan tranquilo, ni siquiera me había terminado el café. Y de repente, cae un teletipo. Una línea: el Banco Nacional Suizo abandona su suelo.", "Lo leo. Y… nadie dice nada. En pocos minutos, el franco sube casi un treinta por ciento. ¡Treinta! ¿Se lo imaginan? Había un chaval en la sala. Brillante, ¿eh?, de verdad. No había puesto el stop. Y ya está. Toda su cuenta.", "Y ese día, yo entendí una cosa muy sencilla: no es la noticia lo que te hace daño. Es no tener un plan. Venga. Vamos a ver qué nos espera."],
+ "fr": [
+  "Bonjour la salle, c'est Victor. Alors… entre Noël et le jour de l'An, vous savez comment c'est : la moitié des bureaux sont vides, et le marché, lui, il fait un peu ce qu'il veut.",
+  "Moi, j'aime pas trop ça. Un ordre un peu gros, et hop, ça bouge pour rien. Donc aujourd'hui, on fait simple.",
+  "On regarde d'abord le dollar. Tant qu'il est calme, bon, on respire. S'il se réveille, l'or, lui, il va le sentir passer, dans un sens ou dans l'autre.",
+  "Ah, et jeudi, y a les inscriptions au chômage américaines. Un trente et un décembre, oui, je sais. Ils ont le sens de la fête.",
+  "Allez. Un café, vos niveaux, et surtout… votre plan. Prenez soin de vous, la salle. À demain."
+ ],
+ "en": [
+  "Morning, everyone. So… I'm going to tell you a story today. January the fifteenth, twenty fifteen. I'm at the microphone, nice and quiet, I haven't even finished my coffee. And then a headline drops. One line: the Swiss National Bank is scrapping its floor.",
+  "I read it out. And… nobody says a word. Within minutes, the franc's up nearly thirty percent. Thirty! Can you imagine? There was this lad on the floor. Brilliant, he was, really. Hadn't put a stop in. And that was it. His whole account.",
+  "And that day, I understood something ever so simple: it's not the news that hurts you. It's not having a plan. Right. Let's see what's waiting for us."
+ ],
+ "es": [
+  "Buenos días a todos. Bueno… hoy les voy a contar una cosa. Quince de enero de dos mil quince. Estoy al micrófono, tan tranquilo, ni siquiera me había terminado el café. Y de repente, cae un teletipo. Una línea: el Banco Nacional Suizo abandona su suelo.",
+  "Lo leo. Y… nadie dice nada. En pocos minutos, el franco sube casi un treinta por ciento. ¡Treinta! ¿Se lo imaginan? Había un chaval en la sala. Brillante, ¿eh?, de verdad. No había puesto el stop. Y ya está. Toda su cuenta.",
+  "Y ese día, yo entendí una cosa muy sencilla: no es la noticia lo que te hace daño. Es no tener un plan. Venga. Vamos a ver qué nos espera."
+ ],
  "design": {
   "en": "A British man around fifty, natural speaking voice, medium-low pitch, clear and warm with a light grain. An old hand of the London trading floor chatting over a strong coffee: spontaneous, ordinary everyday speech, wry humour, moderate energy, tender when he mentions the young man, plain and sincere at the end. Real conversational British English from London, native, no foreign accent, as recorded in an interview, breaths and little hesitations kept, no radio jingle tone, never shouting, never sing-song.",
   "es": "A Spanish man around fifty from Madrid, natural speaking voice, medium-low pitch, clear and warm with a light grain. An old hand of the trading floor chatting calmly over a strong coffee: spontaneous, ordinary everyday speech, wry humour, calm unhurried energy, tender when he mentions the young man, plain and sincere at the end. Real conversational Castilian Spanish from Spain, native, no foreign accent, as recorded in an interview, breaths and little hesitations kept, no radio jingle tone, never excited, never shouting, never sing-song."
- }
+ },
+ "tag": [
+  "Macro Arsenal Radio.",
+  "Vous êtes sur Macro Arsenal Radio.",
+  "Macro Arsenal. Ne tradez plus jamais seul.",
+  "Bonjour la salle !"
+ ]
 }
