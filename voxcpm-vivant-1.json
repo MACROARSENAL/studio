@@ -1,0 +1,21 @@
+{
+ "moteur": "voxcpm",
+ "voix": "vivant",
+ "prise": 1,
+ "sr": 48000,
+ "secondes": 26.4,
+ "calcul": 229,
+ "entendu": "Bonjour la salle, bon ce matin je vais vous raconter un truc, 15 janvier 2015, je suis au micro tranquille, j'ai même pas fini mon café, et là une dépêche tombe, une ligne, la banque nationale suisse laisse tomber son plancher, je la lis et plus personne ne parle, en quelques minutes le franc prend presque 30%, 30 vous imaginez il y avait un gamin dans la salle, brillant vraiment, il avait pas mis de stop, voilà tout son compte, et ce jour là moi j'ai compris un truc tout bête, c'est pas la nouvelle qui vous fait mal, c'est de pas avoir de plan, allez on regarde ce qui nous",
+ "justesse": 0.992,
+ "silences": [
+  0.62,
+  0.26,
+  0.34,
+  0.4,
+  0.28,
+  0.26,
+  0.28,
+  0.3,
+  0.28
+ ]
+}
