@@ -1,0 +1,44 @@
+[
+ {
+  "passage": 0,
+  "prise": "i1",
+  "secondes": 4.16,
+  "justesse": 0.75,
+  "entendu": "Bonjour la salle, c'est Victor et on attaque Café serré, écran allumé, c'est parti !"
+ },
+ {
+  "passage": 1,
+  "prise": "i1",
+  "secondes": 10.08,
+  "justesse": 1.0,
+  "entendu": "Entre Noël et le jour de l'an, la moitié des bureaux sont vides. Alors attention, un gros ordre et hop, le marché part dans tous les sens."
+ },
+ {
+  "passage": 2,
+  "prise": "i1",
+  "secondes": 6.4,
+  "justesse": 1.0,
+  "entendu": "Premier réflexe ce matin, le dollar, il est calme, on respire, il se réveille. Alors là, on regarde l'or tout de suite."
+ },
+ {
+  "passage": 3,
+  "prise": "i1",
+  "secondes": 10.24,
+  "justesse": 0.889,
+  "entendu": "Et je dis rendez-vous avec les inscriptions au chômage américaine. Un 31 décembre, oui, ils ont vraiment le sens de la fête."
+ },
+ {
+  "passage": 4,
+  "prise": "i1",
+  "secondes": 5.12,
+  "justesse": 1.0,
+  "entendu": "votre café vos niveaux votre plan et on y va bonne journée la salle à demain"
+ },
+ {
+  "passage": 5,
+  "prise": "i1",
+  "secondes": 3.2,
+  "justesse": 1.0,
+  "entendu": "Vous êtes sur Macro Arsenal Radio."
+ }
+]
