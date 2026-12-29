@@ -1,0 +1,17 @@
+{
+ "fr": "Bonjour la salle. Bon… ce matin, je vais vous raconter un truc. Quinze janvier deux mille quinze. Je suis au micro, tranquille, j'ai même pas fini mon café. Et là, une dépêche tombe. Une ligne : la Banque nationale suisse laisse tomber son plancher. Je la lis. Et… plus personne ne parle. En quelques minutes, le franc prend presque trente pour cent. Trente ! Vous imaginez ? Y avait un gamin, dans la salle. Brillant, hein, vraiment. Il avait pas mis de stop. Voilà. Tout son compte. Et ce jour-là, moi, j'ai compris un truc tout bête : c'est pas la nouvelle qui vous fait mal. C'est de pas avoir de plan. Allez. On regarde ce qui nous attend.",
+ "voix": {
+  "grain": {
+   "label": "Chaude, au grain de radio",
+   "en": "A French man, fifty-three, veteran radio host. Warm, slightly husky baritone, a little worn by years at the microphone. He is not reading: he is telling a true story to one person he likes, close to the microphone, in a quiet studio early in the morning. Relaxed, unhurried, irregular rhythm, small hesitations, audible breaths, a faint smile, sentence endings that drop naturally. Native Parisian French. Never theatrical, never announcer-like, no exaggerated enthusiasm."
+  },
+  "confident": {
+   "label": "Grave et proche, la confidence",
+   "en": "A French man in his mid-fifties with a deep, low, soft-spoken voice, very close to the microphone, almost a confidence at dawn. Dry chest resonance, slight rasp, calm and lived-in. Speaks as in a real conversation, thinking while he talks: uneven pauses, some words thrown away quickly, others slowed down, quiet amusement, then real gravity. Native French, no accent, no broadcast intonation, not acting."
+  },
+  "vivant": {
+   "label": "Naturelle et vivante, le copain de la salle",
+   "en": "A French man around fifty, natural speaking voice, medium-low pitch, clear and warm with a light grain. An old hand of the trading floor chatting over a strong coffee: spontaneous, ordinary everyday speech, wry humour, moderate energy, tender when he mentions the young man, plain and sincere at the end. Real conversational French as recorded in an interview, breaths and little hesitations kept, no radio jingle tone, never shouting, never sing-song."
+  }
+ }
+}
