@@ -16,9 +16,7 @@ jobs:
           - { m: annonce, v: recit, p: 1 }
           - { m: annonce, v: recit, p: 2 }
           - { m: annonce, v: recit, p: 3 }
-          - { m: annonce, v: lecon, p: 1 }
-          - { m: annonce, v: lecon, p: 2 }
-          - { m: annonce, v: lecon, p: 3 }
+          - { m: annonce, v: recit, p: 4 }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -28,7 +26,7 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox libsndfile1 > /dev/null
           python -m venv /tmp/asr && /tmp/asr/bin/pip install -q faster-whisper
           case "${{ matrix.m }}" in
-            fin) pip install -q --index-url https://download.pytorch.org/whl/cpu torch==2.8.0 torchaudio==2.8.0; pip install -q 'torchcodec==0.7.*'; pip install -q voxcpm soundfile ;;
+            fin|annonce) pip install -q --index-url https://download.pytorch.org/whl/cpu torch==2.8.0 torchaudio==2.8.0; pip install -q 'torchcodec==0.7.*'; pip install -q voxcpm soundfile ;;
             *) pip install -q --index-url https://download.pytorch.org/whl/cpu torch torchaudio; pip install -q -U qwen-tts soundfile ;;
           esac
       - name: Voix

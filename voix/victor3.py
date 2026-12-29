@@ -17,16 +17,16 @@ def join(parts, sr, pause=.62):
         f = int(.03 * sr); w[:f] *= np.linspace(0, 1, f); w[-f:] *= np.linspace(1, 0, f); out += [w, np.zeros(int(pause * sr), np.float32)]
     return np.concatenate(out[:-1])
 lang = 'fr' if MODE != 'native' else KEY; paras = T['tag' if MODE == 'annonce' else lang]
-if MODE in ('suite', 'annonce'):
+if MODE == 'suite':
     from qwen_tts import Qwen3TTSModel
     m = Qwen3TTSModel.from_pretrained('Qwen/Qwen3-TTS-12Hz-1.7B-Base', device_map='cpu', dtype=torch.float32, attn_implementation='sdpa')
     p = m.create_voice_clone_prompt(ref_audio=os.path.join(REF, KEY + '.wav'), ref_text=T['refs'][KEY]); parts = []
     for t in paras: w, sr = m.generate_voice_clone(text=t, language='French', voice_clone_prompt=p); parts.append(w[0])
-    wav = join(parts, sr, 1.0)
-elif MODE == 'fin':
+    wav = join(parts, sr)
+elif MODE in ('fin', 'annonce'):
     from voxcpm import VoxCPM
     m = VoxCPM.from_pretrained('openbmb/VoxCPM2', load_denoiser=False, optimize=False); sr = m.tts_model.sample_rate
-    wav = join([m.generate(text=t, prompt_wav_path=os.path.join(REF, KEY + '.wav'), prompt_text=T['refs'][KEY], reference_wav_path=os.path.join(REF, KEY + '.wav'), cfg_value=2.0, inference_timesteps=10) for t in paras], sr)
+    wav = join([m.generate(text=t, prompt_wav_path=os.path.join(REF, KEY + '.wav'), prompt_text=T['refs'][KEY], reference_wav_path=os.path.join(REF, KEY + '.wav'), cfg_value=2.0, inference_timesteps=16) for t in paras], sr, 1.0 if MODE == 'annonce' else .62)
 else:
     from qwen_tts import Qwen3TTSModel
     m = Qwen3TTSModel.from_pretrained('Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign', device_map='cpu', dtype=torch.float32, attn_implementation='sdpa')
