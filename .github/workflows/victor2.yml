@@ -8,18 +8,19 @@ permissions:
 jobs:
   musique:
     runs-on: ubuntu-24.04
-    timeout-minutes: 90
+    timeout-minutes: 100
     strategy:
       fail-fast: false
       matrix:
         s: [boucle, organique, piano, nocturne]
-        g: [21, 22, 23]
+        g: [21, 22]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.11' }
       - name: Outils
         run: |
+          sudo swapoff -a; sudo fallocate -l 20G /mnt/sw2 && sudo chmod 600 /mnt/sw2 && sudo mkswap /mnt/sw2 > /dev/null && sudo swapon /mnt/sw2; free -g
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libsndfile1 > /dev/null
           git clone -q --depth 1 https://github.com/ace-step/ACE-Step-1.5 /tmp/ace

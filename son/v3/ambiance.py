@@ -16,7 +16,7 @@ from acestep.llm_inference import LLMHandler
 from acestep.inference import GenerationParams, GenerationConfig, generate_music
 h = AceStepHandler(); msg, ok = h.initialize_service(project_root='/tmp/ace', config_path='acestep-v15-turbo', device='cpu', offload_to_cpu=False); print(msg, ok, flush=True)
 if not ok: raise SystemExit(msg)
-l = LLMHandler(); msg, ok = l.initialize(checkpoint_dir='/tmp/ace/checkpoints', lm_model_path='acestep-5Hz-lm-1.7B', backend='pt', device='cpu', dtype=torch.float32); print(msg, ok, round(time.time() - t0), flush=True)
+l = LLMHandler(); msg, ok = l.initialize(checkpoint_dir='/tmp/ace/checkpoints', lm_model_path='acestep-5Hz-lm-1.7B', backend='pt', device='cpu', dtype=torch.bfloat16); print(msg, ok, round(time.time() - t0), flush=True)
 if not ok: raise SystemExit(msg)
 p = GenerationParams(task_type='text2music', thinking=True, use_cot_caption=False, use_cot_language=False, use_cot_metas=False, caption=cap, lyrics='[Instrumental]', instrumental=True, bpm=bpm, keyscale=key, timesignature='4', duration=80, inference_steps=8, shift=3.0, seed=seed)
 r = generate_music(h, l, p, GenerationConfig(batch_size=1, audio_format='wav', use_random_seed=False, seeds=[seed]), save_dir='/tmp/o'); print(r.success, r.error, round(time.time() - t0), flush=True)
