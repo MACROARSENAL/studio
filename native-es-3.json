@@ -1,0 +1,33 @@
+{
+ "mode": "native",
+ "cle": "es",
+ "prise": 3,
+ "langue": "es",
+ "texte": "Buenos días a todos. Bueno… hoy les voy a contar una cosa. Quince de enero de dos mil quince. Estoy al micrófono, tan tranquilo, ni siquiera me había terminado el café. Y de repente, cae un teletipo. Una línea: el Banco Nacional Suizo abandona su suelo. Lo leo. Y… nadie dice nada. En pocos minutos, el franco sube casi un treinta por ciento. ¡Treinta! ¿Se lo imaginan? Había un chaval en la sala. Brillante, ¿eh?, de verdad. No había puesto el stop. Y ya está. Toda su cuenta. Y ese día, yo entendí una cosa muy sencilla: no es la noticia lo que te hace daño. Es no tener un plan. Venga. Vamos a ver qué nos espera.",
+ "sr": 24000,
+ "secondes": 45.8,
+ "calcul": 356,
+ "entendu": "Buenos días a todos. Bueno, hoy les voy a contar una cosa. 15 de enero de 2015. Estoy al micrófono tan tranquilo. Ni siquiera me había terminado el café. Y de repente cae un teletipo. Una línea. El Banco Nacional Suizo abandona su suelo. Lo leo. Y nadie dice nada. En pocos minutos, el Franco sube casi un 30%. ¿30? ¿Se lo imaginan? Había un chaval en la sala. Brillante, ¿eh? De verdad. No había puesto el stop. Y ya está. Toda su cuenta. Y ese día yo entendí una cosa muy sencilla. No es la noticia lo que te hace daño. Es no tener un plan. Venga, vamos a ver qué nos espera.",
+ "justesse": 0.948,
+ "silences": [
+  0.68,
+  0.46,
+  0.62,
+  0.32,
+  0.46,
+  0.66,
+  0.5,
+  0.94,
+  0.64,
+  0.6,
+  0.9,
+  0.58,
+  0.82,
+  0.6,
+  0.84,
+  0.44,
+  0.6,
+  0.76,
+  0.46
+ ]
+}

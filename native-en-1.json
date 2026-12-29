@@ -1,0 +1,33 @@
+{
+ "mode": "native",
+ "cle": "en",
+ "prise": 1,
+ "langue": "en",
+ "texte": "Morning, everyone. So… I'm going to tell you a story today. January the fifteenth, twenty fifteen. I'm at the microphone, nice and quiet, I haven't even finished my coffee. And then a headline drops. One line: the Swiss National Bank is scrapping its floor. I read it out. And… nobody says a word. Within minutes, the franc's up nearly thirty percent. Thirty! Can you imagine? There was this lad on the floor. Brilliant, he was, really. Hadn't put a stop in. And that was it. His whole account. And that day, I understood something ever so simple: it's not the news that hurts you. It's not having a plan. Right. Let's see what's waiting for us.",
+ "sr": 24000,
+ "secondes": 54.6,
+ "calcul": 425,
+ "entendu": "Morning, everyone. So I'm going to tell you a story today. January the 15th, 2015. I'm at the microphone, nice and quiet. I haven't even finished my coffee. And then a headline drops. One line, the Swiss National Bank is scrapping its floor. I read it out and nobody says a word. Within minutes, the Frank's up nearly 30%. 30, can you imagine? There was this lad on the floor. Brilliant he was, really. Hadn't put a stop in. And that was it. His whole account. And that day, I understood something ever so simple. It's not the news that hurts you. It's not having a plan. Right. Let's see what's waiting for us.",
+ "justesse": 0.952,
+ "silences": [
+  0.9,
+  0.64,
+  0.8,
+  0.62,
+  0.8,
+  0.26,
+  0.84,
+  0.28,
+  0.36,
+  1.1,
+  0.78,
+  0.34,
+  0.28,
+  0.34,
+  0.78,
+  0.38,
+  0.5,
+  0.98,
+  0.72
+ ]
+}
