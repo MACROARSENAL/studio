@@ -1,0 +1,15 @@
+{
+ "moteur": "ming",
+ "voix": "vivant",
+ "prise": 1,
+ "sr": 44100,
+ "secondes": 14.9,
+ "calcul": 73,
+ "entendu": "Bonjour la salle, bon jet c'est janvier, 2000 coincés, je suis au micro, tranquillis, j'ai même pas fini mon café, elle a une dépêche tombée, une ligne à la Banque Nationale Suisse, les standers sont planchés, je la lis, et pla...",
+ "justesse": 0.346,
+ "silences": [
+  0.36,
+  0.36,
+  0.48
+ ]
+}

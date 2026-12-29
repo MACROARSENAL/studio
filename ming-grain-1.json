@@ -1,0 +1,15 @@
+{
+ "moteur": "ming",
+ "voix": "grain",
+ "prise": 1,
+ "sr": 44100,
+ "secondes": 14.1,
+ "calcul": 61,
+ "entendu": "Bonjour la salle. Bonne, c'est ma taine. Je vais vous raconter un truc. Quincy Jean-Micro, tranquille, j'ai même pas fini mon café. Et là, une dépêche Tambus. Un chute-pontier-step-on-et-step-on-et-step-on-et-step-on-et-step-on-et-step-on-et-step-on-et-step-on-et-step-on-et-step-on-et-step-on-et-step-on-et-step...",
+ "justesse": 0.263,
+ "silences": [
+  0.4,
+  0.32,
+  0.36
+ ]
+}

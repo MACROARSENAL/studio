@@ -1,0 +1,21 @@
+{
+ "moteur": "ming",
+ "voix": "confident",
+ "prise": 1,
+ "sr": 44100,
+ "secondes": 15.2,
+ "calcul": 129,
+ "entendu": "Bonjour la salle, bon, sineau janvier, 2000 coincés, je suis au micro, tranquille, j'ai même pas fini mon café, et là, une dépêche tombe, une ligne, la Banque Nationale suis céleste.",
+ "justesse": 0.358,
+ "silences": [
+  0.36,
+  0.36,
+  0.3,
+  0.54,
+  0.28,
+  0.48,
+  0.28,
+  0.3,
+  0.4
+ ]
+}

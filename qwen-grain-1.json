@@ -1,0 +1,32 @@
+{
+ "moteur": "qwen",
+ "voix": "grain",
+ "prise": 1,
+ "sr": 24000,
+ "secondes": 49.1,
+ "calcul": 482,
+ "entendu": "Bon, ce matin, je vais vous raconter un truc. 15 janvier 2015. Je suis au micro, tranquille, j'ai même pas fini mon café. Et là, une dépêche tombe. Une ligne. La Banque nationale suisse laisse tomber son plancher. Je la lis. Et plus personne ne parle. En quelques minutes, le franc prend presque 30%. 30 ? Vous imaginez ? Y'avait un gamin dans la salle. Brilliant, hein ? Vraiment. Il avait pas mis de stop. Voilà. Tout son compte. Et ce jour-là, moi, j'ai compris un truc tout bête. C'est pas la nouvelle qui vous fait mal. C'est de pas aller. On regarde ce qui nous attend.",
+ "justesse": 0.957,
+ "silences": [
+  1.74,
+  0.4,
+  0.58,
+  0.66,
+  0.42,
+  0.9,
+  0.42,
+  0.62,
+  0.48,
+  0.64,
+  1.08,
+  0.74,
+  0.66,
+  1.1,
+  0.42,
+  1.08,
+  0.58,
+  0.72,
+  1.06,
+  0.56
+ ]
+}
