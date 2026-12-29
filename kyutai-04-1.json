@@ -1,0 +1,40 @@
+{
+ "moteur": "kyutai",
+ "rang": 4,
+ "don": {
+  "fichier": "voice-donations/L_Roy_enhanced.wav",
+  "hauteur": 145,
+  "etendue": 6.0,
+  "nettete": 55.7,
+  "secondes": 10.0,
+  "texte": "Cela a causé une valeur réellement réelle pour décliner les investisseurs de cette secteur. Une année après la banque a formé, ils ont recordé 5 songs."
+ },
+ "langue": "fr",
+ "texte": "Bonjour la salle, c'est Victor. Alors… entre Noël et le jour de l'An, vous savez comment c'est : la moitié des bureaux sont vides, et le marché, lui, il fait un peu ce qu'il veut. Moi, j'aime pas trop ça. Un ordre un peu gros, et hop, ça bouge pour rien. Donc aujourd'hui, on fait simple. On regarde d'abord le dollar. Tant qu'il est calme, bon, on respire. S'il se réveille, l'or, lui, il va le sentir passer, dans un sens ou dans l'autre. Ah, et jeudi, y a les inscriptions au chômage américaines. Un trente et un décembre, oui, je sais. Ils ont le sens de la fête. Allez. Un café, vos niveaux, et surtout… votre plan. Prenez soin de vous, la salle. À demain.",
+ "secondes": 44.6,
+ "calcul": 283,
+ "entendu": "Bonjour la salle, c'est Victor. Alors, entre Noël et le jour de l'an, vous savez comment c'est la moitié des bureaux sont vides et le marché, lui, il fait un peu ce qu'il veut. Moi, j'aime pas trop ça. Un ordre un peu gros et hop, ça bouge pour rien. Donc aujourd'hui, on fait simple. On regarde d'abord le dollar. Tant qu'il est calme, bon, on respire. S'il se réveille, l'or, lui, il va le sentir passer dans un sens ou dans l'autre. Ah, et jeudi, il y a les inscriptions au chômage américaine. Un 31 décembre, oui, je sais, ils ont le sens de la fête. Allez, un café, vos niveaux et surtout votre plan. Prenez soin de vous, la salle.",
+ "justesse": 0.967,
+ "silences": [
+  0.26,
+  0.82,
+  0.48,
+  0.64,
+  0.28,
+  0.38,
+  0.34,
+  0.56,
+  0.4,
+  0.46,
+  0.28,
+  0.38,
+  0.44,
+  0.5,
+  0.34,
+  0.44,
+  0.56,
+  0.32,
+  0.52,
+  0.26
+ ]
+}

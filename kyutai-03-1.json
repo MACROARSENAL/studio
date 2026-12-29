@@ -1,0 +1,19 @@
+{
+ "moteur": "kyutai",
+ "rang": 3,
+ "don": {
+  "fichier": "voice-donations/Erick_enhanced.wav",
+  "hauteur": 101,
+  "etendue": 6.6,
+  "nettete": 36.6,
+  "secondes": 10.0,
+  "texte": "en vol au-dessus de l'eau et des champs. Généralement à basse altitude c'était un concours de talent pour trouver un chanteur pop."
+ },
+ "langue": "fr",
+ "texte": "Bonjour la salle, c'est Victor. Alors… entre Noël et le jour de l'An, vous savez comment c'est : la moitié des bureaux sont vides, et le marché, lui, il fait un peu ce qu'il veut. Moi, j'aime pas trop ça. Un ordre un peu gros, et hop, ça bouge pour rien. Donc aujourd'hui, on fait simple. On regarde d'abord le dollar. Tant qu'il est calme, bon, on respire. S'il se réveille, l'or, lui, il va le sentir passer, dans un sens ou dans l'autre. Ah, et jeudi, y a les inscriptions au chômage américaines. Un trente et un décembre, oui, je sais. Ils ont le sens de la fête. Allez. Un café, vos niveaux, et surtout… votre plan. Prenez soin de vous, la salle. À demain.",
+ "secondes": 45.4,
+ "calcul": 365,
+ "entendu": "bonjour la salle c'est victor alors entre noël et le jour de l'an vous savez commencer la moitié des bureaux sont vides et le marché lui il fait un peu ce qu'il veut moi j'aime pas trop ça un ordre un peu gros et hop ça bouge pour rien donc aujourd'hui on fait simple on regarde d'abord le dollar tant qu'il est calme bon on respire s'il se passait dans un sens ou dans l'autre à et je dis il ya les inscriptions au chômage américaine un 31 décembre oui je sais ils ont le sens de la fête allez un café vos niveaux et surtout votre plan prenez soin de vous la salle",
+ "justesse": 0.88,
+ "silences": []
+}

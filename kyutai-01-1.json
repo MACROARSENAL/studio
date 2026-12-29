@@ -1,0 +1,40 @@
+{
+ "moteur": "kyutai",
+ "rang": 1,
+ "don": {
+  "fichier": "voice-donations/2181_enhanced.wav",
+  "hauteur": 122,
+  "etendue": 7.3,
+  "nettete": 57.4,
+  "secondes": 10.0,
+  "texte": "security parameter. Je suis d'accord pour que ma voie soit utilisée pour le clenage local. Il y avait un électeur inscrit dans l'autre partie, l'avantage est spécifié en fonction du paramètre de sécurité."
+ },
+ "langue": "fr",
+ "texte": "Bonjour la salle, c'est Victor. Alors… entre Noël et le jour de l'An, vous savez comment c'est : la moitié des bureaux sont vides, et le marché, lui, il fait un peu ce qu'il veut. Moi, j'aime pas trop ça. Un ordre un peu gros, et hop, ça bouge pour rien. Donc aujourd'hui, on fait simple. On regarde d'abord le dollar. Tant qu'il est calme, bon, on respire. S'il se réveille, l'or, lui, il va le sentir passer, dans un sens ou dans l'autre. Ah, et jeudi, y a les inscriptions au chômage américaines. Un trente et un décembre, oui, je sais. Ils ont le sens de la fête. Allez. Un café, vos niveaux, et surtout… votre plan. Prenez soin de vous, la salle. À demain.",
+ "secondes": 41.4,
+ "calcul": 337,
+ "entendu": "Bonjour la salle, c'est Victor, alors, entre Noël et le jour de l'an, vous savez comment c'est la moitié des bureaux sont vides et le marché, lui, il fait un peu ce qu'il veut. Moi, j'aime pas trop ça. Un ordre un peu gros et hop, ça bouge pour rien. Donc aujourd'hui, on fait simple. On regarde d'abord le dollar. Tant qu'il est calme, bon, on respire. S'il se réveille, l'or, lui, il va le sentir passer dans un sens ou dans l'autre. À et jeudi, il y a les inscriptions au chômage américain. Un 30 et un décembre, oui, je sais. Ils ont le sens de la fête. Allez, un café, vos niveaux et surtout, votre plan. Prenez soin de vous, la salle.",
+ "justesse": 0.967,
+ "silences": [
+  0.32,
+  0.58,
+  0.26,
+  0.38,
+  0.54,
+  0.44,
+  0.5,
+  0.38,
+  0.5,
+  0.46,
+  0.4,
+  0.28,
+  0.42,
+  0.44,
+  0.36,
+  0.6,
+  0.6,
+  0.4,
+  0.4,
+  0.46
+ ]
+}
