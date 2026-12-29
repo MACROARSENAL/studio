@@ -1,0 +1,18 @@
+{
+ "mode": "annonce",
+ "cle": "recit",
+ "prise": 4,
+ "langue": "fr",
+ "texte": "Macro Arsenal Radio. Vous êtes sur Macro Arsenal Radio. Macro Arsenal. Ne tradez plus jamais seul. Bonjour la salle !",
+ "sr": 48000,
+ "secondes": 10.3,
+ "calcul": 169,
+ "entendu": "Macro-Arsenal Radio. Vous êtes sur Macro-Arsenal Radio. Macro-Arsenal, ne traitez plus jamais seul. Bonjour la salle.",
+ "justesse": 0.947,
+ "silences": [
+  1.2,
+  1.1,
+  0.34,
+  1.34
+ ]
+}
