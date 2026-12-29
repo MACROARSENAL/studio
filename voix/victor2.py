@@ -26,6 +26,18 @@ elif ENGINE == 'voxcpm':
     from voxcpm import VoxCPM
     m = VoxCPM.from_pretrained('openbmb/VoxCPM2', load_denoiser=False, optimize=False)
     wav = m.generate(text=f'({DESIGN}){TEXT}', cfg_value=2.0, inference_timesteps=10); sr = m.tts_model.sample_rate
+elif ENGINE == 'voxpose':
+    # Deuxième passe : la même voix, phrase par phrase, avec de vrais silences entre les phrases (aucun étirement du son).
+    from voxcpm import VoxCPM
+    m = VoxCPM.from_pretrained('openbmb/VoxCPM2', load_denoiser=False, optimize=False); sr = m.tts_model.sample_rate
+    ref = os.path.join(HERE, 'victor2-refs', VOICE + '.flac'); parts = []
+    for text, how, pause in T['phrases']:
+        w = np.asarray(m.generate(text=f'({how}){text}', reference_wav_path=ref, cfg_value=2.0, inference_timesteps=16), dtype=np.float32).squeeze()
+        loud = np.where(np.abs(w) > .012 * max(1e-6, float(np.abs(w).max())))[0]
+        w = w[max(0, loud[0] - int(.06 * sr)):loud[-1] + int(.14 * sr)]
+        f = int(.03 * sr); w[:f] *= np.linspace(0, 1, f); w[-f:] *= np.linspace(1, 0, f)
+        parts += [w, np.zeros(int(pause * sr), np.float32)]
+    wav = np.concatenate(parts[:-1])
 elif ENGINE == 'ming':
     sys.path.insert(0, '/tmp/ming'); os.chdir('/tmp/ming')
     from ming_tts import MingTTS

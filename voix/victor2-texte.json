@@ -13,5 +13,87 @@
    "label": "Naturelle et vivante, le copain de la salle",
    "en": "A French man around fifty, natural speaking voice, medium-low pitch, clear and warm with a light grain. An old hand of the trading floor chatting over a strong coffee: spontaneous, ordinary everyday speech, wry humour, moderate energy, tender when he mentions the young man, plain and sincere at the end. Real conversational French as recorded in an interview, breaths and little hesitations kept, no radio jingle tone, never shouting, never sing-song."
   }
- }
+ },
+ "phrases": [
+  [
+   "Bonjour la salle.",
+   "calm, slow, warm, natural conversation",
+   0.55
+  ],
+  [
+   "Bon… ce matin, je vais vous raconter un truc.",
+   "slightly amused, relaxed, slow",
+   0.6
+  ],
+  [
+   "Quinze janvier deux mille quinze.",
+   "calm, slow, warm, natural conversation",
+   0.45
+  ],
+  [
+   "Je suis au micro, tranquille, j'ai même pas fini mon café.",
+   "slightly amused, relaxed, slow",
+   0.5
+  ],
+  [
+   "Et là, une dépêche tombe.",
+   "low voice, slow, grave, quiet",
+   0.5
+  ],
+  [
+   "Une ligne : la Banque nationale suisse laisse tomber son plancher.",
+   "low voice, slow, grave, quiet",
+   0.55
+  ],
+  [
+   "Je la lis. Et… plus personne ne parle.",
+   "low voice, slow, grave, quiet",
+   0.85
+  ],
+  [
+   "En quelques minutes, le franc prend presque trente pour cent.",
+   "calm, slow, warm, natural conversation",
+   0.35
+  ],
+  [
+   "Trente ! Vous imaginez ?",
+   "surprised, sincere, not shouting",
+   0.75
+  ],
+  [
+   "Y avait un gamin, dans la salle. Brillant, hein, vraiment.",
+   "tender, slow, remembering",
+   0.55
+  ],
+  [
+   "Il avait pas mis de stop.",
+   "low voice, slow, grave, quiet",
+   0.6
+  ],
+  [
+   "Voilà. Tout son compte.",
+   "low voice, slow, grave, quiet",
+   0.9
+  ],
+  [
+   "Et ce jour-là, moi, j'ai compris un truc tout bête :",
+   "calm, slow, warm, natural conversation",
+   0.4
+  ],
+  [
+   "c'est pas la nouvelle qui vous fait mal.",
+   "calm, slow, warm, natural conversation",
+   0.4
+  ],
+  [
+   "C'est de pas avoir de plan.",
+   "sincere, slow, firm",
+   0.85
+  ],
+  [
+   "Allez. On regarde ce qui nous attend.",
+   "warm, a smile, relaxed",
+   0
+  ]
+ ]
 }

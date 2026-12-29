@@ -1,5 +1,5 @@
 name: Victor, nouvelle voix
-# Lancement : git push -f origin HEAD:victor2-run. Résultat : branche victor2-ecoute-vox.
+# Lancement : git push -f origin HEAD:victor2-run. Résultat : branche victor2-ecoute-pose.
 on:
   push:
     branches: [victor2-run]
@@ -13,12 +13,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { m: voxcpm, v: grain, p: 1 }
-          - { m: voxcpm, v: grain, p: 2 }
-          - { m: voxcpm, v: confident, p: 1 }
-          - { m: voxcpm, v: confident, p: 2 }
-          - { m: voxcpm, v: vivant, p: 1 }
-          - { m: voxcpm, v: vivant, p: 2 }
+          - { m: voxpose, v: confident-1, p: 1 }
+          - { m: voxpose, v: confident-2, p: 1 }
+          - { m: voxpose, v: grain-2, p: 1 }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -33,7 +30,7 @@ jobs:
               pip install -q --index-url https://download.pytorch.org/whl/cpu torch==2.6.0 torchaudio==2.6.0
               grep -v -i -E '^(torch|torchaudio|pynini|--)' /tmp/ming/requirements.txt > /tmp/r.txt; pip install -q -r /tmp/r.txt
               sed -i "s/device_type='cuda'/device_type='cpu'/" /tmp/ming/modeling_bailingmm.py ;;
-            voxcpm) pip install -q --index-url https://download.pytorch.org/whl/cpu torch==2.8.0 torchaudio==2.8.0; pip install -q 'torchcodec==0.7.*'; pip install -q voxcpm soundfile ;;
+            voxpose) pip install -q --index-url https://download.pytorch.org/whl/cpu torch==2.8.0 torchaudio==2.8.0; pip install -q 'torchcodec==0.7.*'; pip install -q voxcpm soundfile ;;
             *) pip install -q --index-url https://download.pytorch.org/whl/cpu torch torchaudio; pip install -q -U qwen-tts soundfile ;;
           esac
       - name: Voix
@@ -52,7 +49,7 @@ jobs:
       - uses: actions/download-artifact@v4
         with: { path: /tmp/all, merge-multiple: true }
       - run: |
-          cd /tmp/all && ls -la && git init -q -b victor2-ecoute-vox
+          cd /tmp/all && ls -la && git init -q -b victor2-ecoute-pose
           git config user.name "studio-bot"; git config user.email "studio-bot@users.noreply.github.com"
           git add . && git commit -qm "Victor, nouvelle voix : essais ${GITHUB_SHA::7}"
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" victor2-ecoute-vox
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" victor2-ecoute-pose
