@@ -1,0 +1,39 @@
+name: Victor, réalisme total
+# Kévin, 31/12/2026 : nouvelle voix, « réalisme total ». Cinq voix données (CC0), le même texte parlé, deux prises chacune.
+# Lancement : git push -f origin HEAD:victor4-run. Résultat : branche victor-reel.
+on:
+  push:
+    branches: [victor4-run]
+permissions:
+  contents: write
+jobs:
+  voix:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix: { d: [0, 1, 2, 3, 4], k: [1, 2] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libsndfile1 > /dev/null
+          pip install -q --index-url https://download.pytorch.org/whl/cpu torch==2.8.0 torchaudio==2.8.0; pip install -q 'torchcodec==0.7.*' soundfile faster-whisper voxcpm
+          git fetch -q origin radio-essais3-voix && mkdir /tmp/dons && git archive FETCH_HEAD | tar x -C /tmp/dons
+      - env: { DON: '${{ matrix.d }}', TEXTE: reel }
+        run: timeout 25m python voix/choisie.py ${{ matrix.k }} /tmp/dons /tmp/out/d${{ matrix.d }} a || test -f /tmp/out/d${{ matrix.d }}/res-a${{ matrix.k }}.json
+      - uses: actions/upload-artifact@v4
+        with: { name: 'c-${{ matrix.d }}-${{ matrix.k }}', path: /tmp/out }
+  ranger:
+    needs: voix
+    if: always()
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: /tmp/all, merge-multiple: true }
+      - run: |
+          cd /tmp/all && ls -la && git init -q -b victor-reel
+          git config user.name "studio-bot"; git config user.email "studio-bot@users.noreply.github.com"
+          git add . && git commit -qm "Victor, réalisme total : ${GITHUB_SHA::7}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" victor-reel
