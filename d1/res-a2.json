@@ -1,0 +1,30 @@
+[
+ {
+  "passage": 0,
+  "prise": "a2",
+  "secondes": 4.96,
+  "justesse": 1.0,
+  "entendu": "Bonjour la salle, Victor Castel. Bon, installez-vous, prenez votre café, le mien est déjà serré."
+ },
+ {
+  "passage": 1,
+  "prise": "a2",
+  "secondes": 9.44,
+  "justesse": 0.973,
+  "entendu": "Alors ce matin, une seule chose à retenir, une seule, la banque centrale américaine parle ce soir. Et vous savez ce que j'en dis hein, un banquier central ça peut dire peut-être pendant 40 minutes."
+ },
+ {
+  "passage": 2,
+  "prise": "a2",
+  "secondes": 8.48,
+  "justesse": 1.0,
+  "entendu": "Donc on ne devine pas. On se prépare. Si le ton est plus dur que prévu, le dollar aime ça, en général. S'il est plus doux, c'est l'inverse. Voilà, c'est tout ce qu'il y a à savoir."
+ },
+ {
+  "passage": 3,
+  "prise": "a2",
+  "secondes": 4.8,
+  "justesse": 1.0,
+  "entendu": "Et avant de toucher à quoi que ce soit votre stop, il est posé ? Bien ! Alors on y va !"
+ }
+]
